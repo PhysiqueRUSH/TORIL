@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='toril-pwa-v064-combat-gauges';
+const CACHE='toril-pwa-v065-refined-interface';
 const ASSETS=['./index.html','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png','./icon-512.png?v=4','./ui-action-back.svg','./ui-action-next.svg','./ui-action-close.svg','./ui-action-check.svg','./ui-action-add.svg','./ui-action-remove.svg','./ui-action-search.svg','./ui-action-filter.svg','./ui-action-sort.svg','./ui-action-info.svg','./ui-action-refresh.svg','./ui-action-lock.svg','./ui-action-unlock.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('toril-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
