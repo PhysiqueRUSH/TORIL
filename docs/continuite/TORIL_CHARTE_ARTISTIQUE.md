@@ -1,0 +1,34 @@
+# TORIL — Charte artistique et méthode obligatoire
+Date de synthèse : 8 décembre 2026. Jeu : TORIL — Les guerres d’allégeance.
+
+## Priorités non négociables
+- Lore d’abord : sources officielles D&D / Royaumes oubliés, priorité aux éditions et à l’époque de la carte (souvent 3.5, mais les personnages existent à diverses dates). Distinguer faits documentés, hypothèses et créations originales TORIL. Ne pas inventer une référence, une page ou une description.
+- Lire le registre ET le catalogue actuel. En cas de conflit, vérifier la source primaire ; consigner la correction, sans modifier les règles du jeu sans autorisation. Ne pas copier le portrait proposé si le canon ou une validation ultérieure le contredit.
+- Respecter exactement espèce, anatomie, sexe si attesté, morphologie, équipement, culture, lieu, époque, métier et personnalité. Ne jamais humaniser une créature pour simplifier la mise en scène. Rechercher ses capacités fonctionnelles (p. ex. pattes préhensiles des néogis).
+- Un personnage à la fois, portrait vertical individuel. Les planches multiportraits ont été rejetées. Présenter l’analyse et la direction artistique avant la génération, puis une image. Pas d’intégration avant validation explicite.
+
+## Identité visuelle
+Peinture fantasy de qualité, esprit des illustrations AD&D / D&D 3.5 et Baldur’s Gate II, avec matière maîtrisée, volumes cohérents, lumière naturelle, couleurs nuancées, ombres continues, transitions douces. Éviter le photoréalisme d’acteur, le glamour, le rendu plastique, le coloriage en petites taches, le moucheté, les textures de peau artificiellement surchargées et les effets lumineux envahissants. Aucun texte, cadre, statistique ou interface dans le portrait ; le jeu les applique lui-même.
+
+Chaque image doit raconter un instant de vie : émotion précise, activité intelligible et cohérente, interaction avec environnement ou autre créature si pertinente. Ono Sabero est l’étalon de présence émotionnelle : pas de pose de mannequin. Varier les regards, angles de vue, sens gauche/droite, cadrages, expressions, silhouettes, âges, corpulences, traits et lumières ; ne pas tout orienter à droite. Les humains n’ont pas tous à être séduisants, symétriques ou héroïques. Les personnages d’une même espèce ne partagent pas le même visage ni la même expression. Ne pas confondre intensité et agressivité : compassion, amusement, doute, vigilance, etc. selon l’individu.
+
+## Décors, symboles et équipement
+Lieu identifiable et compatible avec la géographie et l’architecture officielles. Éviter les ruines ou pyramides génériques (pyramides maztiques interdites pour le port de Tashluta sans justification). Aucun emblème inventé. Un emblème officiel n’est pas obligatoire : si non vérifiable, ne pas le représenter. Pas de répétition systématique d’insignes ; vérifier aussi les bannières, bijoux, armes et vêtements. Équipement adapté à l’anatomie réelle, au rang et à la biographie. Les détails non documentés sont des propositions artistiques et doivent être identifiés comme tels.
+
+## Anatomies à surveiller
+- Tressym : vrai chat quadrupède ailé, pas de membres humains.
+- Pixie : petite créature féerique, ailes visibles, intactes, non trouées, ne jamais les supprimer.
+- Naga gardien D&D 3.5 : corps serpentin continu, sans bras ni épaules humaines, visage humanoïde éventuellement reptilien, crête et couleurs conformes au type. Ne pas confondre avec yuan-ti à torse humanoïde. Vessira : visage semi-reptilien bienveillant, différent de Medusanna.
+- Medusanna : corps serpentin, tête humaine, serpents en guise de cheveux, pas de bras. Sarsor : quasi humain avec indices reptiliens discrets, conformément au choix de l’utilisateur.
+- Garou-lion de Zakhara (Aziz) : vérifier le type ; forme humaine retenue, pas de forme hybride générique.
+- Néogi : abdomen ovoïde velu, huit pattes articulées, long cou sinueux, petite tête de murène ; seules les deux pattes avant ont la fonction manipulatrice selon Lords of Madness. Pas de mains ou de bras humains, ni de tête de dragon. Brassons doit exercer son métier et non être exposé comme un objet. L’image validée est conservée ; la cohérence des futurs néogis doit être contrôlée avant validation.
+
+## Format standard définitif
+504 × 768 px (21:32), WebP qualité 90 %, nom `portrait-XX-XX.webp` (identifiant unique). Ne pas étirer, déformer, recadrer destructivement. Prévoir dès la génération une zone sûre pour les superpositions du jeu. Adapter le décor aux marges si nécessaire ; préférer un original au bon ratio. Conserver l’original validé et sa version d’intégration ; une modification substantielle impose une nouvelle validation. Ne pas renormaliser les anciens portraits sans demande. Nim, Pell et Brassons ont été ajustés par complément des bords lors du lot 1.
+
+## Procédure de validation
+1. Vérifier l’ID, la biographie, les sources et les caractéristiques actuelles ; annoncer les incertitudes.
+2. Concevoir une scène singulière et la comparer aux portraits déjà validés ; vérifier les emblèmes et les décors.
+3. Générer une seule image. Contrôler anatomie, expression, composition et ratio. Corriger si nécessaire. Ne pas déclarer une image réussie si elle contredit les consignes.
+4. Attendre « Validé » ; conserver exactement la version choisie et son identifiant de fichier, mettre le registre à jour immédiatement. Ne pas compter les essais rejetés.
+5. En fin de lot : WebP, noms corrects, vérifier visuellement les conversions, transférer fichiers et correspondances, préserver les autres assets et sauvegardes. Vérifier empreintes, version, service worker, déploiement et si possible affichage réel. Un fichier référencé mais absent n’est pas intégré ; un déploiement réussi n’est pas un test sur téléphone.
