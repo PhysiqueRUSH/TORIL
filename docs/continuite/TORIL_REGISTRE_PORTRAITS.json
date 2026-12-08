@@ -4,7 +4,7 @@
   "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
   "total": 312,
   "integresDepot": 17,
-  "aCreerOuVerifier": 289,
+  "aCreerOuVerifier": 288,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot. Rethnor épique validé en supplément du lot 2 des communes, original archivé ; intégration à réaliser avec le lot. Rool commun validé et original archivé ; intégration en fin de lot.",
+  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot. Rethnor épique validé en supplément du lot 2 des communes, original archivé ; intégration à réaliser avec le lot. Rool commun validé et original archivé ; intégration en fin de lot. Khaspere Drylund validé et original archivé ; intégration en fin de lot.",
   "portraits": [
     {
       "id": "01-01",
@@ -544,11 +544,21 @@
       "nom": "Khaspere Drylund",
       "faction": "Société du Kraken",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-04-08.webp",
+      "validation": "Utilisateur : « Validé », 2026-12-08, dernière version avec doigts corrigés",
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Aristocrate humain vieillissant, barbe grise bien taillée, moustaches enroulées, yeux ouverts et plissés, coiffe et vêtements luxueux bleu-vert et pourpre, fourrure, bagues serties aux doigts. Assis dans sa cabine du Grand Dame, une main propre posée sur la tempe, l’autre tenant une coupe de vin qui se renverse ; pieuvre rouge-orangée sur l’épaule, aquarium de coraux, rideaux violets, chandelles, pièces, documents et jetons à l’oie dorée, Yartar nocturne visible. La scène de migraine télépathique et les détails de parure sont une interprétation artistique validée.",
+      "formatCible": "WebP 504 × 768, qualité 90 %",
+      "originalValide": {
+        "nom": "a_highly_detailed_richly_lit_realistic_fantasy_o.png",
+        "fileId": "file_000000004884821097d2fdab0c273866",
+        "generationId": "56d71c21-de95-4ecc-a0f4-053435852ee3",
+        "bibliotheque": "/TORIL/Portraits valides/Lot 02/portrait-04-08-drylund.png",
+        "libraryFileId": "libfile_f5b9b132cab4819199aaddea95b0e470",
+        "fileIdArchive": "file_0000000032108210a334f5101078a8b0"
+      }
     },
     {
       "id": "04-09",
@@ -3603,5 +3613,5 @@
       "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp"
     }
   ],
-  "validesAIntegrer": 6
+  "validesAIntegrer": 7
 }
