@@ -186,19 +186,40 @@
         },
         {
           "id": "01-10",
-          "name": "Finder Wyvernspur",
+          "name": "Thwip Ironbottom",
           "factionId": 1,
           "faction": "Ménestrels",
           "statusCatalogue": "C",
-          "socle": "Barde autrefois condamné à l’oubli, lié à la création d’Alias ; il obtient ensuite un statut divin associé au renouvellement artistique. TORIL représente une manifestation de cette figure.",
-          "enrichissementTORIL": "Son incarnation évoque le prix de l’orgueil créateur et la possibilité de se réinventer.",
-          "portraitTORIL": "Humain à l’allure de troubadour mûr, cheveux gris rejetés en arrière, barbe taillée, manteau multicolore, instrument ancien, notes lumineuses en suspension ; expression mélancolique et fière.",
-          "referencesIndividuelles": [],
+          "socle": "Gnome des roches, inventeur et agent des Ménestrels à Hundelstone, en relation avec Beldora par pierre de communication. Dans Storm King’s Thunder, il dispose d’un petit chien mécanique de cuivre et d’étain à remontoir et du profil de roturier.",
+          "enrichissementTORIL": "Pour TORIL, Thwip expérimente également un petit automate inspiré des myconides, invention originale expressément demandée par l’utilisateur, distincte du chien mécanique canonique.",
+          "portraitTORIL": "Gnome des roches masculin âgé, nez proéminent, sourcils épais, cheveux grisonnants ébouriffés, expression de joie et de curiosité, tablier d'artisan et broche à harpe. Dans son atelier de Hundelstone, il tient la clé de remontoir d'un petit automate entièrement métallique en forme de myconide, plaques de cuivre rivetées, lamelles métalliques, engrenages et articulations, croquis assemblé et éclaté correspondant à l'automate. Lumière chaude et village enneigé à la fenêtre. La broche et le sceau sont des interprétations graphiques validées, non des reproductions certifiées du symbole officiel.",
+          "referencesIndividuelles": [
+            "https://forgottenrealms.fandom.com/wiki/Thwip_Ironbottom",
+            "https://www.dndbeyond.com/sources/dnd/skt"
+          ],
           "jeu_v0643": {
             "rarete": "Commun",
             "pouvoir": 3,
             "letalite": 5,
             "prixPO": 250
+          },
+          "documentationPortrait": "Storm King’s Thunder (2016), Hundelstone. Visage, atelier précis, automate myconide, croquis et accessoires : interprétation TORIL.",
+          "remplacementCatalogue": {
+            "ancienNom": "Finder Wyvernspur",
+            "motif": "Demi-dieu incompatible avec la rareté commune ; l’utilisateur demande un remplaçant canonique des Ménestrels.",
+            "statut": "remplacement retenu, en attente d’intégration au jeu",
+            "jeuPropose": {
+              "rarete": "Commun",
+              "pouvoir": 4,
+              "letalite": 3,
+              "prixPO": 250,
+              "talent": {
+                "nom": "Ressort de récupération",
+                "effet": "Si Thwip perd son duel avec un écart d’attaque inférieur ou égal à 3 points, il récupère 2 points d’énergie (maximum 15).",
+                "rulesProposees": "L&gap<=3:e2",
+                "statut": "proposé et retenu pour préparation ; tests d’équilibrage et intégration à réaliser en fin de lot"
+              }
+            }
           }
         },
         {

@@ -4,7 +4,7 @@
   "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
   "total": 312,
   "integresDepot": 17,
-  "aCreerOuVerifier": 293,
+  "aCreerOuVerifier": 292,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot.",
+  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot.",
   "portraits": [
     {
       "id": "01-01",
@@ -167,14 +167,24 @@
     },
     {
       "id": "01-10",
-      "nom": "Finder Wyvernspur",
+      "nom": "Thwip Ironbottom",
       "faction": "Ménestrels",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-01-10.webp",
+      "validation": "Utilisateur : « Je valide », 2026-12-08, lot 2, dernière version au myconide entièrement métallique",
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Gnome des roches masculin âgé, nez proéminent, sourcils épais, cheveux grisonnants ébouriffés, expression de joie et de curiosité, tablier d'artisan et broche à harpe. Dans son atelier de Hundelstone, il tient la clé de remontoir d'un petit automate entièrement métallique en forme de myconide, plaques de cuivre rivetées, lamelles métalliques, engrenages et articulations, croquis assemblé et éclaté correspondant à l'automate. Lumière chaude et village enneigé à la fenêtre. La broche et le sceau sont des interprétations graphiques validées, non des reproductions certifiées du symbole officiel.",
+      "formatCible": "WebP 504 × 768, qualité 90 %",
+      "originalValide": {
+        "nom": "a_richly_detailed_fantasy_realist_painting_warm.png",
+        "fileId": "file_00000000f0dc820aa26af86b808b0741",
+        "generationId": "739e74ac-e4b7-400b-be07-bc3c69dceeb1",
+        "bibliotheque": "/TORIL/Portraits valides/Lot 02/01-10-Thwip-Ironbottom-original.png",
+        "libraryFileId": "libfile_f98a7e206b4c8191b323e9413b8b411d",
+        "fileIdArchive": "file_000000009b58820abdf231aed5c2c82e"
+      }
     },
     {
       "id": "01-11",
@@ -3561,5 +3571,5 @@
       "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp"
     }
   ],
-  "validesAIntegrer": 2
+  "validesAIntegrer": 3
 }
