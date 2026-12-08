@@ -1,0 +1,18 @@
+{
+  "version": "0.6.39",
+  "games": 750,
+  "duels": 2937,
+  "comparisons": 2937,
+  "uses": 1523,
+  "dual": 228,
+  "lossUses": 767,
+  "recoveries": 9,
+  "aiGames": 24,
+  "aiUses": 70,
+  "aiDuels": 94,
+  "deities": 312,
+  "distinctDeities": 77,
+  "method": "750 seeded simulated games with randomized bids and divine favors; paired each duel against identical no-favor duel; 24 normal/expert AI games. No equipment in these simulations.",
+  "cost": 2,
+  "lethality": 2
+}
