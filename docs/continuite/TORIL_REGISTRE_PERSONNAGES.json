@@ -133,14 +133,18 @@
           "statusCatalogue": "C",
           "socle": "Explorateur humain qui retrouve l’Anneau de l’Hiver à Chult. Son lien avec Mezro et Alisanda Rayburton le rattache profondément à cette terre.",
           "enrichissementTORIL": "Il évite de montrer son anneau aux étrangers, même au risque de passer pour un aventurier ordinaire.",
-          "portraitTORIL": "Homme robuste d’âge mûr, barbe courte, cheveux bruns, cuir de jungle, manteau poussiéreux, sac de cartes, anneau argenté couvert de givre ; doigts rougis par le froid surnaturel.",
-          "referencesIndividuelles": [],
+          "portraitTORIL": "Explorateur humain brun, barbe courte, visage marqué et vigilant, accroupi sur une dalle gravée dans les ruines humides de Mezro ; carte en main, Anneau de l’Hiver et givre localisé, dague Bookmark à gemme bleue au côté. Scène et détails vestimentaires interprétés pour TORIL, d’après la référence visuelle fournie par l’utilisateur.",
+          "referencesIndividuelles": [
+            "https://www.dndbeyond.com/sources/dnd/toa",
+            "https://forgottenrealms.fandom.com/wiki/Artus_Cimber"
+          ],
           "jeu_v0643": {
             "rarete": "Commun",
             "pouvoir": 4,
             "letalite": 4,
             "prixPO": 200
-          }
+          },
+          "documentationPortrait": "Tomb of Annihilation (2017), Lost City of Mezro (2018, supplément DMs Guild Adept, pp. 91 et 112) : ancien Ménestrel, Anneau de l’Hiver, attachement à Alisanda, prudence, préservation du savoir, dague Bookmark à gemme bleue. La scène de Mezro en ruines évoque l’époque postérieure à la Magepeste ; ne pas la présenter comme une scène de 1372 CV. Illustration de référence wiki fournie par l’utilisateur. Les traits et la mise en scène ne constituent pas une description canonique exhaustive."
         },
         {
           "id": "01-08",

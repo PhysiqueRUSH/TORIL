@@ -22,3 +22,6 @@ Synthèse au 8 décembre 2026. Les décisions utilisateur priment sur les propos
 
 ## Continuité
 - Cinq registres à conserver et actualiser au fil des validations ; nouvelle conversation par lot de dix possible. Aucun automatisme de synchronisation n’est établi. Prochaine liste de communes proposée dans TORIL_CONTINUITE.md, non validée à cette date.
+
+## 8 décembre 2026 — lot 2
+- Artus Cimber (01-07) : validation explicite du portrait individuel, explorateur accroupi à Mezro, carte, givre, anneau et Bookmark. Original 1016 × 1548 archivé en bibliothèque, ID libfile_fbef03943fa481918be1cf2de834477a. Ne pas régénérer. Intégration prévue en fin de lot, sans modification des mécaniques. La scène est une interprétation située après la Magepeste ; l’utilisateur a fourni une illustration wiki comme référence visuelle. Prochain personnage proposé : Olive Ruskettle (01-09).

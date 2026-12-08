@@ -4,7 +4,7 @@
   "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
   "total": 312,
   "integresDepot": 17,
-  "aCreerOuVerifier": 295,
+  "aCreerOuVerifier": 294,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées.",
+  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé.",
   "portraits": [
     {
       "id": "01-01",
@@ -112,11 +112,26 @@
       "nom": "Artus Cimber",
       "faction": "Ménestrels",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-01-07.webp",
+      "validation": "Utilisateur : « Validé », 2026-12-08, lot 2",
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Explorateur humain brun, barbe courte, visage marqué et vigilant, accroupi sur une dalle gravée dans les ruines humides de Mezro ; carte en main, Anneau de l’Hiver et givre localisé, dague Bookmark à gemme bleue au côté. Scène et détails vestimentaires interprétés pour TORIL, d’après la référence visuelle fournie par l’utilisateur.",
+      "formatCible": "WebP 504 × 768, qualité 90 %",
+      "originalValide": {
+        "nom": "artus_cimber_explore_les_ruines_de_mezro.png",
+        "fileId": "file_000000005ec8820aac4d3a576c3b2708",
+        "generationId": "35496593-618e-4d0e-a4ea-76fe1eda9774",
+        "bibliotheque": "/TORIL/Portraits valides/Lot 02/01-07-Artus-Cimber-original.png",
+        "libraryFileId": "libfile_fbef03943fa481918be1cf2de834477a",
+        "fileIdArchive": "file_0000000021c482109906199e012ff273",
+        "dimensions": [
+          1016,
+          1548
+        ],
+        "sha256": "365fae49ab59944a4713230cf82386579f0a0fa7d425b715c42ee5ba7d886116"
+      }
     },
     {
       "id": "01-08",
@@ -3535,5 +3550,6 @@
       "dimensionsVerifiees": "504 × 768 (conversion du lot)",
       "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp"
     }
-  ]
+  ],
+  "validesAIntegrer": 1
 }
