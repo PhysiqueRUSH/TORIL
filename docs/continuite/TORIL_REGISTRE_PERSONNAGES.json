@@ -733,8 +733,8 @@
           "faction": "Société du Kraken",
           "statusCatalogue": "C",
           "socle": "Haut Capitaine humain de Luskan, loyal mauvais, guerrier 16/roublard 7 selon Lords of Darkness ; supervise les opérations côtières de la Société du Kraken au nord du Marais des Morts. Complot contre Ruathym en 1361 CV ; main gauche restaurée magiquement par Shakti Hunzrin, qui peut la contrôler.",
-          "enrichissementTORIL": "La main de Shakti : échange conditionnel des pouvoirs finaux, inspiration libre de l’emprise magique sur sa main restaurée.",
-          "portraitTORIL": "Haut capitaine massif, longue barbe noire, yeux bleus, sourcils broussailleux ; résidence des Dix Chênes à Luskan, main gauche sur pommeau, rapport confidentiel. Vêtements et cicatrice : interprétation à valider.",
+          "enrichissementTORIL": "Échange de pouvoir V0.6.45 explicitement rejeté par l’utilisateur, trop favorable. Nouvelle proposition inspirée du commandement et des réseaux de Rethnor : Blocus de Luskan.",
+          "portraitTORIL": "Haut Capitaine humain massif, longue barbe noire, cheveux sombres, sourcils épais, yeux bleus et regard sévère. Manteau maritime sombre, lettre scellée en main droite, main gauche cicatrisée sur le pommeau de l’épée. Résidence des Dix Chênes à Luskan, arbres dépérissants visibles derrière l’arcade, chandelle et carte maritime. Étendard bleu portant l’emblème violet de la Société du Kraken fourni par l’utilisateur, en remplacement du bateau. Dernière version validée ; ne pas régénérer.",
           "referencesIndividuelles": [
             "https://forgottenrealms.fandom.com/wiki/Rethnor",
             "https://forgottenrealms.fandom.com/wiki/Tangled_Webs"
@@ -789,6 +789,13 @@
               "hands": true,
               "role": "martial"
             }
+          },
+          "propositionTalent": {
+            "nom": "Blocus de Luskan",
+            "effet": "Si Rethnor est joué au premier duel de la partie et que son talent n’est pas neutralisé, à l’issue du duel, son joueur désigne l’une des trois cartes adverses non jouées. Cette carte ne peut être engagée qu’au quatrième duel, si la partie se poursuit jusque-là.",
+            "narratif": "Le Haut Capitaine fait intercepter les renforts ennemis par son réseau maritime et retarde l’arrivée du combattant désigné.",
+            "statut": "Proposition à confirmer ; portrait seul validé. Nécessite gestion du choix de cible, IA, mode local, état de partie, neutralisation, fin anticipée et affichage ; à tester avant intégration.",
+            "talentActuelRejete": "La main de Shakti (échange de pouvoir) reste techniquement dans la V0.6.45 tant que le remplacement n’est pas intégré."
           }
         },
         {

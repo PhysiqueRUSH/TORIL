@@ -4,7 +4,7 @@
   "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
   "total": 312,
   "integresDepot": 17,
-  "aCreerOuVerifier": 291,
+  "aCreerOuVerifier": 290,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot.",
+  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot. Rethnor épique validé en supplément du lot 2 des communes, original archivé ; intégration à réaliser avec le lot.",
   "portraits": [
     {
       "id": "01-01",
@@ -489,11 +489,21 @@
       "nom": "Rethnor",
       "faction": "Société du Kraken",
       "rarete": "Épique",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-04-05.webp",
+      "validation": "Utilisateur : « Validé », 2026-12-08, portrait épique hors liste des communes du lot 2",
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Haut Capitaine humain massif, longue barbe noire, cheveux sombres, sourcils épais, yeux bleus et regard sévère. Manteau maritime sombre, lettre scellée en main droite, main gauche cicatrisée sur le pommeau de l’épée. Résidence des Dix Chênes à Luskan, arbres dépérissants visibles derrière l’arcade, chandelle et carte maritime. Étendard bleu portant l’emblème violet de la Société du Kraken fourni par l’utilisateur, en remplacement du bateau. Dernière version validée ; ne pas régénérer.",
+      "formatCible": "WebP 504 × 768, qualité 90 %",
+      "originalValide": {
+        "nom": "seigneur_au_kraken_lumineux.png",
+        "fileId": "file_00000000605c820abfbedb94fa38ef4e",
+        "generationId": "e8971fb7-0153-4879-8fe6-ece0b7a35dda",
+        "bibliotheque": "/TORIL/Portraits valides/Lot 02/04-05-Rethnor-original.png",
+        "libraryFileId": "libfile_c8976543185881919b7a90104bfa2286",
+        "fileIdArchive": "file_00000000a7e8820aa7ee7c7165d1d366"
+      }
     },
     {
       "id": "04-06",
@@ -3581,5 +3591,5 @@
       "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp"
     }
   ],
-  "validesAIntegrer": 4
+  "validesAIntegrer": 5
 }
