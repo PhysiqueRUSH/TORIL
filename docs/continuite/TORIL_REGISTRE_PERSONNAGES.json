@@ -732,15 +732,41 @@
           "factionId": 4,
           "faction": "Société du Kraken",
           "statusCatalogue": "C",
-          "socle": "Haut Capitaine de Luskan, chargé d’opérations côtières de la Société jusqu’aux environs du Marais des Morts.",
-          "enrichissementTORIL": "Il conserve des cartes de criques clandestines et entretient la crainte de ses équipages.",
-          "portraitTORIL": "Capitaine à large carrure, barbe grisonnante, nez cassé, veste de cuir de mer, épée d’abordage, anneau de capitaine ; embruns sur la peau.",
-          "referencesIndividuelles": [],
+          "socle": "Haut Capitaine humain de Luskan, loyal mauvais, guerrier 16/roublard 7 selon Lords of Darkness ; supervise les opérations côtières de la Société du Kraken au nord du Marais des Morts. Complot contre Ruathym en 1361 CV ; main gauche restaurée magiquement par Shakti Hunzrin, qui peut la contrôler.",
+          "enrichissementTORIL": "La main de Shakti : talent à double effet original, inspiré de sa maîtrise de l’épée et de l’emprise magique sur sa main restaurée.",
+          "portraitTORIL": "Haut capitaine massif, longue barbe noire, yeux bleus, sourcils broussailleux ; résidence des Dix Chênes à Luskan, main gauche sur pommeau, rapport confidentiel. Vêtements et cicatrice : interprétation à valider.",
+          "referencesIndividuelles": [
+            "https://forgottenrealms.fandom.com/wiki/Rethnor",
+            "https://forgottenrealms.fandom.com/wiki/Tangled_Webs"
+          ],
           "jeu_v0643": {
             "rarete": "Commun",
             "pouvoir": 5,
             "letalite": 3,
             "prixPO": 250
+          },
+          "documentationPortrait": "Lords of Darkness (2001), p. 155 ; Volo’s Guide to the North, Ten Oaks ; Tangled Webs. Texte de Lords of Darkness consulté, capture de la page indisponible.",
+          "jeu_v0644": {
+            "rarete": "Épique",
+            "pouvoir": 5,
+            "letalite": 5,
+            "prixPO": 7550,
+            "talent": "La main de Shakti",
+            "rules": "W&m<om:lpost2;L&m>=om&m>=1:reflect3",
+            "effet": "Si vous remportez ce duel en investissant moins d’énergie que l’adversaire, votre létalité augmente de 2 après la comparaison des attaques (maximum 10). Si vous perdez ce duel en investissant au moins autant d’énergie que l’adversaire et au moins 1 point, vous infligez 3 PV de riposte à l’adversaire, sans pouvoir l’achever ainsi (minimum 1 PV restant).",
+            "equipement": {
+              "humanoid": true,
+              "neck": true,
+              "arcane": false,
+              "martial": true,
+              "monk": false,
+              "living": true,
+              "livingneck": true,
+              "any": true,
+              "bodyForm": "humanoid",
+              "hands": true,
+              "role": "martial"
+            }
           }
         },
         {
@@ -749,15 +775,40 @@
           "factionId": 4,
           "faction": "Société du Kraken",
           "statusCatalogue": "C",
-          "socle": "Membre nommé de la Société du Kraken.",
-          "enrichissementTORIL": "Dans TORIL, il surveille les tunnels de contrebande entre les quais et les réserves de marchandises interdites.",
-          "portraitTORIL": "Silhouette trapue, visage rugueux, cheveux ras, capuche de toile goudronnée, crochet de quai, lanterne voilée ; regard constamment à l’affût.",
-          "referencesIndividuelles": [],
+          "socle": "Rool est un assassin demi-orque neutre mauvais, mercenaire du Kraken associé à la détention du roi Hekaton à bord du Morkoth (Storm King’s Thunder, chapitre 11). Dans Icewind Mail, il a perdu son contrat après une défaite en mer.",
+          "enrichissementTORIL": "Rareté commune retenue relativement à la hiérarchie du réseau, et non au sens du profil D&D commoner.",
+          "portraitTORIL": "Demi-orque masculin, assassin maritime, traits précis à rechercher avant création. Ne pas utiliser l’ancienne description humaine générique.",
+          "referencesIndividuelles": [
+            "https://www.dndbeyond.com/posts/837-encounter-of-the-week-icewind-mail?page=3",
+            "https://forgottenrealms.fandom.com/wiki/Morkoth_(ship)"
+          ],
           "jeu_v0643": {
             "rarete": "Épique",
             "pouvoir": 6,
             "letalite": 3,
             "prixPO": 7550
+          },
+          "jeu_v0644": {
+            "rarete": "Commun",
+            "pouvoir": 4,
+            "letalite": 3,
+            "prixPO": 250,
+            "talent": "Agent insaisissable",
+            "rules": "om>m:st",
+            "effet": "Si l’adversaire investit plus d’énergie que vous, vous neutralisez le pouvoir adverse.",
+            "equipement": {
+              "humanoid": true,
+              "neck": true,
+              "arcane": false,
+              "martial": true,
+              "monk": false,
+              "living": true,
+              "livingneck": true,
+              "any": true,
+              "bodyForm": "humanoid",
+              "hands": true,
+              "role": "martial"
+            }
           }
         },
         {
