@@ -25,3 +25,5 @@ Synthèse au 8 décembre 2026. Les décisions utilisateur priment sur les propos
 
 ## 8 décembre 2026 — lot 2
 - Artus Cimber (01-07) : validation explicite du portrait individuel, explorateur accroupi à Mezro, carte, givre, anneau et Bookmark. Original 1016 × 1548 archivé en bibliothèque, ID libfile_fbef03943fa481918be1cf2de834477a. Ne pas régénérer. Intégration prévue en fin de lot, sans modification des mécaniques. La scène est une interprétation située après la Magepeste ; l’utilisateur a fourni une illustration wiki comme référence visuelle. Prochain personnage proposé : Olive Ruskettle (01-09).
+
+- Olive Ruskettle (01-09) : portrait individuel explicitement validé, halfeline adulte auburn, luth, sourire malicieux et écoute discrète des marchands à la taverne. Correction documentaire : voleuse et chanteuse se faisant passer pour une barde, non barde de formation ; source rapportée Heroes’ Lorebook. Original archivé en bibliothèque, ID libfile_87004ace2f40819197eb4c4845adadf2. Ne pas régénérer. Conversion et intégration en fin de lot ; aucun changement des mécaniques ou de la bio du jeu à ce stade. Prochain personnage : Finder Wyvernspur (01-10).

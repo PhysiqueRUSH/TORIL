@@ -169,16 +169,20 @@
           "factionId": 1,
           "faction": "Ménestrels",
           "statusCatalogue": "C",
-          "socle": "Halfeline barde et aventurière, associée aux aventures de la chanteuse Alias et de Finder Wyvernspur. Son talent pour se tirer d’affaire dépasse sa réputation musicale.",
+          "socle": "Halfeline voleuse et aventurière, chanteuse qui se fait passer pour une barde sans formation bardique, associée à Alias et Finder Wyvernspur. Elle gagne le nom du barde Olav Ruskettle aux dés. Son courage et son ingéniosité servent notamment les siens.",
           "enrichissementTORIL": "Elle transforme les rumeurs de taverne en renseignements utiles, quitte à broder ses propres exploits.",
-          "portraitTORIL": "Petite halfeline vive, boucles brunes, joues rondes, yeux pétillants, gilet coloré rapiécé, luth disproportionné, sac de babioles, bottines souples ; sourire conspirateur.",
-          "referencesIndividuelles": [],
+          "portraitTORIL": "Halfeline adulte aux cheveux auburn ondulés, visage expressif aux joues charnues, sourire asymétrique et regard oblique malicieux, assise de côté sur une table de taverne, pieds nus, jouant du luth tout en écoutant deux marchands. Vêtements de voyage terre cuite et vert olive, dague à la ceinture, boucle d’oreille, lumière chaude. Scène de Port-Ponant interprétée pour TORIL.",
+          "referencesIndividuelles": [
+            "https://forgottenrealms.fandom.com/wiki/Olive_Ruskettle",
+            "https://forgottenrealms.fandom.com/wiki/Heroes%27_Lorebook"
+          ],
           "jeu_v0643": {
             "rarete": "Commun",
             "pouvoir": 5,
             "letalite": 3,
             "prixPO": 250
-          }
+          },
+          "documentationPortrait": "Analyse documentaire précédente : Heroes’ Lorebook (1996), pp. 93–95, voleuse niveau 8, moins de 91 cm, cheveux auburn ondulés, yeux noisette, chanteuse sans formation bardique. Les vêtements, la scène de taverne et les traits précis sont des interprétations artistiques. La bio du jeu reste inchangée à ce stade."
         },
         {
           "id": "01-10",
