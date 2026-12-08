@@ -442,18 +442,25 @@
           "factionId": 2,
           "faction": "Enclave d'Émeraude",
           "statusCatalogue": "C",
-          "socle": "Nain vétéran de l’Enclave et élève de Morista Malkin à Gauntlgrym ; associé à un refuge zoologique souterrain entre Mantol-Derith et Gravenhollow.",
-          "enrichissementTORIL": "Dans TORIL, ses enclos préservent les animaux capturés ou déplacés par les bouleversements de l’Outreterre. Il se sert de champignons lumineux pour signaler les passages sûrs.",
-          "portraitTORIL": "Nain vétéran aux cheveux cuivrés tressés, nez retroussé, cuir renforcé, sac de spores, martelet, lueur de champignons bleus sur les joues ; expression protectrice.",
+          "socle": "Naine d’écu, vétérane de l’Enclave d’Émeraude et ancienne élève de Morista Malkin à Gauntlgrym. Elle tient une ménagerie souterraine entre Mantol-Derith et Gravenhollow, avec un monstre rouilleur, un kobold ailé et un serpent de feu ; elle demande trois pièces de cuivre pour la visite.",
+          "enrichissementTORIL": "La scène de nourrissage du rouilleur, l’apparence exacte d’Amarith et les champignons lumineux sont des interprétations artistiques TORIL.",
+          "portraitTORIL": "Naine d’écu mature et trapue, chevelure cuivrée tressée avec mèches grises, expression amusée et prudente, manteau vert sobre, cuir, marteau de guerre, corde et filet. Dans sa ménagerie de l’Outreterre, elle nourrit un monstre rouilleur à la pince ; dans deux enclos rocheux à barreaux, kobold ailé à anatomie reptilienne et serpent de feu à corps écailleux incandescent. Champignons bioluminescents bleus. Dernière version sans ajouts ostentatoires de faction, créatures des enclos retouchées à la demande de l’utilisateur.",
           "referencesIndividuelles": [
             "https://forgottenrealms.fandom.com/wiki/Amarith_Coppervein",
-            "https://andrewjluther.com/2018/10/14/factions-in-dd-5e-the-emerald-enclave/"
+            "https://andrewjluther.com/2018/10/14/factions-in-dd-5e-the-emerald-enclave/",
+            "https://www.dndbeyond.com/sources/dnd/oota"
           ],
           "jeu_v0643": {
             "rarete": "Commun",
             "pouvoir": 3,
             "letalite": 4,
             "prixPO": 300
+          },
+          "documentationPortrait": "Analyse documentaire précédente : Out of the Abyss (2015), p. 142, ménagerie d’Amarith. Sexe féminin et race naine d’écu corrigés. Biographie du jeu à mettre à jour lors de l’intégration ; ne pas présenter la ménagerie comme un refuge de sauvetage attesté.",
+          "propositionTalent": {
+            "nom": "Corrosion chitineuse",
+            "effet": "Neutralise les bonus d’attaque, de pouvoir et de létalité provenant de l’équipement adverse durant ce duel.",
+            "statut": "proposition non validée séparément ; nécessite adaptation du moteur et tests, conserver le talent actuel tant que non confirmé"
           }
         }
       ]
