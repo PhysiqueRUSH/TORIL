@@ -828,7 +828,7 @@
           "statusCatalogue": "C",
           "socle": "Rool est un assassin demi-orque neutre mauvais, mercenaire du Kraken associé à la détention du roi Hekaton à bord du Morkoth (Storm King’s Thunder, chapitre 11). Dans Icewind Mail, il a perdu son contrat après une défaite en mer.",
           "enrichissementTORIL": "Rareté commune retenue relativement à la hiérarchie du réseau, et non au sens du profil D&D commoner.",
-          "portraitTORIL": "Demi-orque masculin, assassin maritime, traits précis à rechercher avant création. Ne pas utiliser l’ancienne description humaine générique.",
+          "portraitTORIL": "Demi-orque masculin à peau gris olive, visage asymétrique cicatrisé, canine inférieure visible, cheveux noirs rasés sur les côtés, regard de haine contenue. Au gouvernail du Morkoth sous ciel orageux, une main sur la roue, l’autre sur la garde de son arme courte ; manteau goudronné, broche au kraken violet, Hekaton enchaîné en arrière-plan, silhouette du capitaine et merrow près de la coque. Scène et détails physiques interprétés pour TORIL, validés par l’utilisateur.",
           "referencesIndividuelles": [
             "https://www.dndbeyond.com/posts/837-encounter-of-the-week-icewind-mail?page=3",
             "https://forgottenrealms.fandom.com/wiki/Morkoth_(ship)"
@@ -882,7 +882,8 @@
               "hands": true,
               "role": "martial"
             }
-          }
+          },
+          "portraitValidation": "Validé explicitement le 8 décembre 2026 ; original archivé, ne pas régénérer."
         },
         {
           "id": "04-07",
