@@ -1,0 +1,514 @@
+{
+  "version": "0.6.33",
+  "method": "All 465 faction pairings, reversed seats, seeded mono-faction random hands, random and heuristic card selection; no gear. Win + half draw. Trace checked on every duel.",
+  "random": {
+    "games": 7440,
+    "duels": 29330,
+    "draw": 611,
+    "ko": 1424,
+    "rates": [
+      0.5208333333333334,
+      0.4895833333333333,
+      0.5479166666666667,
+      0.521875,
+      0.5145833333333333,
+      0.5375,
+      0.4322916666666667,
+      0.4510416666666667,
+      0.4739583333333333,
+      0.5260416666666666,
+      0.5177083333333333,
+      0.465625,
+      0.5364583333333334,
+      0.5208333333333334,
+      0.528125,
+      0.5052083333333334,
+      0.43125,
+      0.4666666666666667,
+      0.47291666666666665,
+      0.440625,
+      0.484375,
+      0.5364583333333334,
+      0.5,
+      0.45208333333333334,
+      0.525,
+      0.5135416666666667,
+      0.5020833333333333,
+      0.5458333333333333,
+      0.5083333333333333,
+      0.5291666666666667,
+      0.5020833333333333
+    ]
+  },
+  "heuristic": {
+    "games": 4650,
+    "duels": 18268,
+    "draw": 378,
+    "ko": 866,
+    "rates": [
+      0.45,
+      0.4716666666666667,
+      0.545,
+      0.5133333333333333,
+      0.51,
+      0.5183333333333333,
+      0.41833333333333333,
+      0.44333333333333336,
+      0.5083333333333333,
+      0.5233333333333333,
+      0.5116666666666667,
+      0.53,
+      0.6,
+      0.545,
+      0.51,
+      0.5833333333333334,
+      0.4166666666666667,
+      0.44166666666666665,
+      0.46166666666666667,
+      0.485,
+      0.5166666666666667,
+      0.4816666666666667,
+      0.515,
+      0.43,
+      0.4816666666666667,
+      0.48833333333333334,
+      0.46,
+      0.6083333333333333,
+      0.5166666666666667,
+      0.4766666666666667,
+      0.5383333333333333
+    ]
+  },
+  "unique": 343,
+  "changes": [
+    [
+      1,
+      "m<=2:sb",
+      "sb"
+    ],
+    [
+      "01-01",
+      "ob:sb",
+      "p2"
+    ],
+    [
+      "01-11",
+      "L:ns1",
+      "hp<=9:h2"
+    ],
+    [
+      "01-05",
+      "op>=5:a3",
+      "op>=5:p1"
+    ],
+    [
+      "01-08",
+      "r>=3:l2",
+      "r>=2:rd2"
+    ],
+    [
+      "09-02",
+      "om<=1:l2",
+      "om<=2:l2"
+    ],
+    [
+      "09-07",
+      "m=1:l1",
+      "m>=1:a3"
+    ],
+    [
+      "09-08",
+      "ahead:pp",
+      "om>=1:rd2"
+    ],
+    [
+      "09-10",
+      "loss:a2",
+      "a2"
+    ],
+    [
+      "17-05",
+      "opo>0:a4",
+      "opo>0:p2"
+    ],
+    [
+      "17-03",
+      "low:clean",
+      "low:rd3"
+    ],
+    [
+      "17-08",
+      "loss:pa",
+      "m<=1:rd2"
+    ],
+    [
+      "17-09",
+      "m=0:a4",
+      "m<=1:a5"
+    ],
+    [
+      24,
+      "L:ns4",
+      "L:ns5"
+    ],
+    [
+      "24-03",
+      "L:clean",
+      "low:h2"
+    ],
+    [
+      "24-04",
+      "first:pl",
+      "m<=1:rd3"
+    ],
+    [
+      "24-08",
+      "loss:pl",
+      "m=0:ns2"
+    ],
+    [
+      28,
+      "W:na4",
+      "W:na6"
+    ],
+    [
+      "28-05",
+      "W:rd3",
+      "m>=1:rd2"
+    ],
+    [
+      "28-08",
+      "W:clean",
+      "hp<=8:h2"
+    ],
+    [
+      25,
+      "op1min3",
+      "m<=3:op2"
+    ],
+    [
+      "25-09",
+      "loss:pp",
+      "om>=2:rd2"
+    ],
+    [
+      "25-10",
+      "m=1:a2",
+      "m=1:a5"
+    ],
+    [
+      10,
+      "en>=oe:a4",
+      "en>=oe:a6"
+    ],
+    [
+      "10-10",
+      "!first:ns1",
+      "low:rd2"
+    ],
+    [
+      13,
+      "L:rd1",
+      "hp<=8:rd1"
+    ],
+    [
+      "13-01",
+      "L:rd3",
+      "hp<=8:rd3"
+    ],
+    [
+      "13-03",
+      "L:h3",
+      "hp<=7:h3"
+    ],
+    [
+      "13-09",
+      "m<=1:st",
+      "m=1:st"
+    ],
+    [
+      22,
+      "om>=2:ol1",
+      "om>=3:ol1"
+    ],
+    [
+      "22-01",
+      "m>=3:l2",
+      "m>=4:l3"
+    ],
+    [
+      2,
+      "W:h2",
+      "low:h1"
+    ],
+    [
+      "02-01",
+      "W:h4",
+      "hp<=9:h3"
+    ],
+    [
+      "07-04",
+      "m=0:pe",
+      "m=0:e1"
+    ],
+    [
+      "05-05",
+      "W:rd2",
+      "m>=2:rd2"
+    ],
+    [
+      "18-04",
+      "W:rd1",
+      "m>=1:rd1"
+    ],
+    [
+      13,
+      "hp<=8:rd1",
+      "L:rd1"
+    ],
+    [
+      17,
+      "op1",
+      "op2"
+    ],
+    [
+      22,
+      "om>=3:ol1",
+      "om>=4:ol1"
+    ],
+    [
+      23,
+      "r>=2:p1",
+      "p1"
+    ],
+    [
+      24,
+      "L:ns5",
+      "L:ns6"
+    ],
+    [
+      25,
+      "m<=3:op2",
+      "op1min3"
+    ],
+    [
+      17,
+      "op2",
+      "op1"
+    ],
+    [
+      19,
+      "L:ns2",
+      "L:ns1"
+    ]
+  ],
+  "invalid": [
+    [
+      "05-05",
+      "W:rd2"
+    ],
+    [
+      "18-04",
+      "W:rd1"
+    ]
+  ],
+  "table": [
+    {
+      "faction": "Ménestrels",
+      "bonus": "sb",
+      "random": 0.5208333333333334,
+      "heuristic": 0.45
+    },
+    {
+      "faction": "Enclave d'Émeraude",
+      "bonus": "low:h1",
+      "random": 0.4895833333333333,
+      "heuristic": 0.4716666666666667
+    },
+    {
+      "faction": "Eldreth Veluuthra",
+      "bonus": "!elf:a3",
+      "random": 0.5479166666666667,
+      "heuristic": 0.545
+    },
+    {
+      "faction": "Société du Kraken",
+      "bonus": "W:dr2",
+      "random": 0.521875,
+      "heuristic": 0.5133333333333333
+    },
+    {
+      "faction": "Shadovars",
+      "bonus": "!first:oa4",
+      "random": 0.5145833333333333,
+      "heuristic": 0.51
+    },
+    {
+      "faction": "Zhentarim",
+      "bonus": "W:e1",
+      "random": 0.5375,
+      "heuristic": 0.5183333333333333
+    },
+    {
+      "faction": "Voleurs de l'Ombre",
+      "bonus": "L:e2",
+      "random": 0.4322916666666667,
+      "heuristic": 0.41833333333333333
+    },
+    {
+      "faction": "Masques de la Nuit",
+      "bonus": "W:h1",
+      "random": 0.4510416666666667,
+      "heuristic": 0.44333333333333336
+    },
+    {
+      "faction": "Guilde de Xanathar",
+      "bonus": "st",
+      "random": 0.4739583333333333,
+      "heuristic": 0.5083333333333333
+    },
+    {
+      "faction": "Rundeen",
+      "bonus": "en>=oe:a6",
+      "random": 0.5260416666666666,
+      "heuristic": 0.5233333333333333
+    },
+    {
+      "faction": "Magiciens Rouges de Thay",
+      "bonus": "a3",
+      "random": 0.5177083333333333,
+      "heuristic": 0.5116666666666667
+    },
+    {
+      "faction": "Confrérie des Arcanes",
+      "bonus": "m>=3:p1",
+      "random": 0.465625,
+      "heuristic": 0.53
+    },
+    {
+      "faction": "Rune Tordue",
+      "bonus": "L:rd1",
+      "random": 0.5364583333333334,
+      "heuristic": 0.6
+    },
+    {
+      "faction": "Culte du Dragon",
+      "bonus": "r>=3:l1",
+      "random": 0.5208333333333334,
+      "heuristic": 0.545
+    },
+    {
+      "faction": "Najara",
+      "bonus": "om>=2:op1min3",
+      "random": 0.528125,
+      "heuristic": 0.51
+    },
+    {
+      "faction": "Maison Se'Sehen",
+      "bonus": "W:poi2",
+      "random": 0.5052083333333334,
+      "heuristic": 0.5833333333333334
+    },
+    {
+      "faction": "Maison Extaminos",
+      "bonus": "op1",
+      "random": 0.43125,
+      "heuristic": 0.4166666666666667
+    },
+    {
+      "faction": "Poing Enflammé",
+      "bonus": "m<=2:a4",
+      "random": 0.4666666666666667,
+      "heuristic": 0.44166666666666665
+    },
+    {
+      "faction": "Dragons Pourpres",
+      "bonus": "L:ns1",
+      "random": 0.47291666666666665,
+      "heuristic": 0.46166666666666667
+    },
+    {
+      "faction": "Bregan D'aerthe",
+      "bonus": "om>m:a4",
+      "random": 0.440625,
+      "heuristic": 0.485
+    },
+    {
+      "faction": "Maison Baenre",
+      "bonus": "l1",
+      "random": 0.484375,
+      "heuristic": 0.5166666666666667
+    },
+    {
+      "faction": "Clan Battlehammer",
+      "bonus": "om>=4:ol1",
+      "random": 0.5364583333333334,
+      "heuristic": 0.4816666666666667
+    },
+    {
+      "faction": "Tribu du Loup Gris",
+      "bonus": "p1",
+      "random": 0.5,
+      "heuristic": 0.515
+    },
+    {
+      "faction": "Crocs-Boucliers (Fangshields)",
+      "bonus": "L:ns6",
+      "random": 0.45208333333333334,
+      "heuristic": 0.43
+    },
+    {
+      "faction": "Ono Kumi",
+      "bonus": "op1min3",
+      "random": 0.525,
+      "heuristic": 0.4816666666666667
+    },
+    {
+      "faction": "Confrérie de la Flamme Véritable",
+      "bonus": "m>=2:a4",
+      "random": 0.5135416666666667,
+      "heuristic": 0.48833333333333334
+    },
+    {
+      "faction": "Les Éternels (Everlasting)",
+      "bonus": "!first:a5",
+      "random": 0.5020833333333333,
+      "heuristic": 0.46
+    },
+    {
+      "faction": "Légion Dorée",
+      "bonus": "W:na6",
+      "random": 0.5458333333333333,
+      "heuristic": 0.6083333333333333
+    },
+    {
+      "faction": "Main de Vipère",
+      "bonus": "low:l1",
+      "random": 0.5083333333333333,
+      "heuristic": 0.5166666666666667
+    },
+    {
+      "faction": "Flotte Impériale Elfique",
+      "bonus": "first:a4",
+      "random": 0.5291666666666667,
+      "heuristic": 0.4766666666666667
+    },
+    {
+      "faction": "Néogis",
+      "bonus": "om>=3:oa4",
+      "random": 0.5020833333333333,
+      "heuristic": 0.5383333333333333
+    }
+  ],
+  "note": "Fangshields shield 6 corrected to 5 (already capped at 5 in prior league). Additional tests use real normal/expert AI and equipment; trace comparison includes numerical playback totals.",
+  "additional": {
+    "games": 124,
+    "duels": 487,
+    "comparisons": 3010,
+    "damageChecks": 3010,
+    "traceChecks": 3010,
+    "coverage": 2523,
+    "activated": 312,
+    "missing": []
+  }
+}
