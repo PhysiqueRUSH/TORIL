@@ -733,7 +733,7 @@
           "faction": "Société du Kraken",
           "statusCatalogue": "C",
           "socle": "Haut Capitaine humain de Luskan, loyal mauvais, guerrier 16/roublard 7 selon Lords of Darkness ; supervise les opérations côtières de la Société du Kraken au nord du Marais des Morts. Complot contre Ruathym en 1361 CV ; main gauche restaurée magiquement par Shakti Hunzrin, qui peut la contrôler.",
-          "enrichissementTORIL": "Échange de pouvoir V0.6.45 explicitement rejeté par l’utilisateur, trop favorable. Nouvelle proposition inspirée du commandement et des réseaux de Rethnor : Blocus de Luskan.",
+          "enrichissementTORIL": "Blocus de Luskan : le Haut Capitaine fait intercepter les renforts ennemis par son réseau maritime et retarde le combattant désigné. Effet original TORIL validé.",
           "portraitTORIL": "Haut Capitaine humain massif, longue barbe noire, cheveux sombres, sourcils épais, yeux bleus et regard sévère. Manteau maritime sombre, lettre scellée en main droite, main gauche cicatrisée sur le pommeau de l’épée. Résidence des Dix Chênes à Luskan, arbres dépérissants visibles derrière l’arcade, chandelle et carte maritime. Étendard bleu portant l’emblème violet de la Société du Kraken fourni par l’utilisateur, en remplacement du bateau. Dernière version validée ; ne pas régénérer.",
           "referencesIndividuelles": [
             "https://forgottenrealms.fandom.com/wiki/Rethnor",
@@ -794,8 +794,30 @@
             "nom": "Blocus de Luskan",
             "effet": "Si Rethnor est joué au premier duel de la partie et que son talent n’est pas neutralisé, à l’issue du duel, son joueur désigne l’une des trois cartes adverses non jouées. Cette carte ne peut être engagée qu’au quatrième duel, si la partie se poursuit jusque-là.",
             "narratif": "Le Haut Capitaine fait intercepter les renforts ennemis par son réseau maritime et retarde l’arrivée du combattant désigné.",
-            "statut": "Proposition à confirmer ; portrait seul validé. Nécessite gestion du choix de cible, IA, mode local, état de partie, neutralisation, fin anticipée et affichage ; à tester avant intégration.",
-            "talentActuelRejete": "La main de Shakti (échange de pouvoir) reste techniquement dans la V0.6.45 tant que le remplacement n’est pas intégré."
+            "statut": "Validé explicitement par l’utilisateur, intégré en V0.6.46",
+            "talentActuelRejete": "Échange de pouvoir supprimé du catalogue et du moteur en V0.6.46."
+          },
+          "jeu_v0646": {
+            "rarete": "Épique",
+            "pouvoir": 5,
+            "letalite": 5,
+            "prixPO": 7550,
+            "talent": "Blocus de Luskan",
+            "rules": "r=1:blockLast",
+            "effet": "Si Rethnor est joué au premier duel et que son talent n’est pas neutralisé, à l’issue du duel, désignez une carte adverse non jouée. Elle ne pourra être engagée qu’au quatrième duel, si la partie se poursuit jusque-là.",
+            "equipement": {
+              "humanoid": true,
+              "neck": true,
+              "arcane": false,
+              "martial": true,
+              "monk": false,
+              "living": true,
+              "livingneck": true,
+              "any": true,
+              "bodyForm": "humanoid",
+              "hands": true,
+              "role": "martial"
+            }
           }
         },
         {
