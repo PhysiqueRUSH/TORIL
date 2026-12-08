@@ -4,7 +4,7 @@
   "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
   "total": 312,
   "integresDepot": 17,
-  "aCreerOuVerifier": 290,
+  "aCreerOuVerifier": 289,
   "lot1": [
     "24-08",
     "24-10",
@@ -22,7 +22,7 @@
     "01-09",
     "01-10",
     "02-10",
-    "04-05",
+    "04-06",
     "04-08",
     "04-10",
     "05-08",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot. Rethnor épique validé en supplément du lot 2 des communes, original archivé ; intégration à réaliser avec le lot.",
+  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot. Rethnor épique validé en supplément du lot 2 des communes, original archivé ; intégration à réaliser avec le lot. Rool commun validé et original archivé ; intégration en fin de lot.",
   "portraits": [
     {
       "id": "01-01",
@@ -510,11 +510,23 @@
       "nom": "Rool",
       "faction": "Société du Kraken",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-04-06.webp",
+      "validation": "Utilisateur : « Validé », 2026-12-08, lot 2 des communes",
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Demi-orque masculin à peau gris olive, visage asymétrique cicatrisé, canine inférieure visible, cheveux noirs rasés sur les côtés, regard de haine contenue. Au gouvernail du Morkoth sous ciel orageux, une main sur la roue, l’autre sur la garde de son arme courte ; manteau goudronné, broche au kraken violet, Hekaton enchaîné en arrière-plan, silhouette du capitaine et merrow près de la coque. Scène et détails physiques interprétés pour TORIL, validés par l’utilisateur.",
+      "formatCible": "WebP 504 × 768, qualité 90 %",
+      "originalValide": {
+        "nom": "le_regard_de_mutinerie_sur_le_morkoth.png",
+        "fileId": "file_0000000052d48210b481dc31f3059125",
+        "generationId": "e8fa5b55-7198-4443-96a3-50ea17be80ae",
+        "bibliotheque": "/TORIL/Portraits valides/Lot 02/portrait-04-06-rool.png",
+        "libraryFileId": "libfile_4fa5b8289ba88191b8c33dcf2e8b1c19",
+        "fileIdArchive": "file_0000000092e082108b9b43a0dcb7c882",
+        "dimensions": "1016 × 1548",
+        "sha256": "ae3b2654a6a777e44714f13ce58c28d6eadbbbdb49679ca8e4ffbb1abbd7d392"
+      }
     },
     {
       "id": "04-07",
@@ -3591,5 +3603,5 @@
       "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp"
     }
   ],
-  "validesAIntegrer": 5
+  "validesAIntegrer": 6
 }
