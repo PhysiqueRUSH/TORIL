@@ -1,13 +1,13 @@
 {
-  "version": "0.6.22",
+  "version": "0.6.23",
   "before": {
     "C": 187,
     "A": 11,
     "O": 114
   },
   "after": {
-    "A": 12,
-    "C": 265,
+    "A": 11,
+    "C": 266,
     "O": 35
   },
   "changes": [
@@ -1550,14 +1550,6 @@
       "renameOnly": true
     },
     {
-      "id": "17-07",
-      "faction": "Maison Extaminos",
-      "before": "Extaminaar",
-      "after": "Ssibalentanamas",
-      "status": "A",
-      "renameOnly": true
-    },
-    {
       "id": "27-01",
       "faction": "Les Éternels (Everlasting)",
       "before": "Marwan al-Jabal al-Hiyali",
@@ -1577,7 +1569,7 @@
       "id": "29-12",
       "faction": "Main de Vipère",
       "before": "Darien — la Traîtresse",
-      "after": "Darien (Zaltec)",
+      "after": "Darien",
       "status": "C",
       "renameOnly": true
     },
@@ -1660,6 +1652,14 @@
       "after": "Tebryn Dhialael",
       "status": "C",
       "renameOnly": true
+    },
+    {
+      "id": "17-05",
+      "faction": "Maison Extaminos",
+      "before": "Premier Consort Ssibalentanamas",
+      "after": "Ssibalentanamas",
+      "status": "C",
+      "renameOnly": true
     }
   ],
   "notes": [
@@ -1667,6 +1667,7 @@
     "Historical and later-edition characters coexist, as in previous TORIL versions.",
     "Remaining original cards have explicit original-lore notes. Some canon characters have unspecified race or role; artistic details remain adaptations.",
     "Sources: indexed wiki and bibliography; full primary publications were not all accessible.",
-    "Darien has two deliberate variants; existing ids and collection ownership are retained."
+    "Darien has two deliberate variants; existing ids and collection ownership are retained.",
+    "Correction des identifiants 17-05 et 17-07 : Ssibalentanamas est le naga canonique, Extaminaar le représentant générique. Darien garde le même nom dans ses deux factions. Restrictions anatomiques et normalisation des équipements testées sans retirer les objets de l’inventaire."
   ]
 }
