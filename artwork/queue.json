@@ -5016,5 +5016,8 @@
       "scene": "Derrière le comptoir d’une auberge de Dragon Rock, le néogi sert une tasse à un visiteur hors champ, symbole de Torm visible, lumière ambrée chaleureuse.",
       "existing": null
     }
-  ]
+  ],
+  "artDirection": {
+    "heraldry": "Les emblèmes de faction sont facultatifs. Ne jamais inventer un emblème. Si présent, reproduire l'emblème validé ui-faction-XX.webp ; si doute, omettre. Les emblèmes religieux doivent correspondre à la divinité. Les agents infiltrés ne portent pas publiquement leur allégeance secrète. Aucun logo artificiellement superposé."
+  }
 }

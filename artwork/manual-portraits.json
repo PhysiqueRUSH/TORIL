@@ -1,59 +1,98 @@
 {
-  "version": 1,
+  "version": 2,
   "method": "manual",
+  "sourceCommit": "4858fbade587c93d4eea49c50c297f7185e245b0",
   "validatedPendingUpload": [
-    {
-      "id": "24-08",
-      "name": "Nim",
-      "path": "portrait-24-08.webp"
-    },
     {
       "id": "24-10",
       "name": "Pell",
-      "path": "portrait-24-10.webp"
-    },
-    {
-      "id": "28-09",
-      "name": "Grabert",
-      "path": "portrait-28-09.webp"
+      "path": "portrait-24-10.webp",
+      "note": "Aucun emblème de faction identifiable à corriger."
     },
     {
       "id": "25-10",
       "name": "Ono Sabero",
-      "path": "portrait-25-10.webp"
-    },
-    {
-      "id": "27-03",
-      "name": "Aziz al-Asra",
-      "path": "portrait-27-03.webp"
-    },
-    {
-      "id": "21-10",
-      "name": "Nauzhror Baenre",
-      "path": "portrait-21-10.webp"
-    },
-    {
-      "id": "16-03",
-      "name": "Medusanna Mhairdaul",
-      "path": "portrait-16-03.webp"
-    }
-  ],
-  "correctionsPending": [
-    {
-      "id": "16-07",
-      "name": "Sarsor yi Tashluta",
-      "physical": "Homme d’apparence entièrement humaine, yuan-ti sang-pur à la souplesse anormale, crâne entièrement chauve, visage étroit, peau hâlée, yeux naturels, manteau de quai, corde en bandoulière et coutelas ; attitude méfiante."
+      "path": "portrait-25-10.webp",
+      "note": "Motifs décoratifs de rue et sceau de lettre ; aucun insigne de faction clairement identifiable sur le personnage."
     },
     {
       "id": "24-07",
       "name": "Vessira",
-      "physical": "Naga gardienne : immense corps uniquement serpentin sans bras ni torse humanoïde, écailles vert et or, frange dorsale dorée, tête à visage humain féminin directement au bout du cou serpentin, yeux jaunes à pupilles verticales, regard déterminé et menaçant envers les intrus ; collier de sanctuaire."
+      "path": "portrait-24-07.webp",
+      "note": "Nouvelle version individuelle : corps serpentin sans membres, écailles vert et or, crête dorée, yeux jaunes à pupilles verticales, attitude défensive ; aucun blason visible."
+    }
+  ],
+  "portraits": [
+    {
+      "id": "24-10",
+      "name": "Pell",
+      "rarity": "Commun",
+      "status": "ready",
+      "note": "Aucun emblème de faction identifiable à corriger."
+    },
+    {
+      "id": "25-10",
+      "name": "Ono Sabero",
+      "rarity": "Commun",
+      "status": "ready",
+      "note": "Motifs décoratifs de rue et sceau de lettre ; aucun insigne de faction clairement identifiable sur le personnage."
+    },
+    {
+      "id": "24-07",
+      "name": "Vessira",
+      "rarity": "Peu commun",
+      "status": "corrected_ready",
+      "note": "Nouvelle version individuelle : corps serpentin sans membres, écailles vert et or, crête dorée, yeux jaunes à pupilles verticales, attitude défensive ; aucun blason visible."
+    },
+    {
+      "id": "16-07",
+      "name": "Sarsor yi Tashluta",
+      "rarity": "Légendaire",
+      "status": "heraldry_review",
+      "note": "Crâne chauve conforme. La broche serpentine du nouveau portrait n'est pas le blason validé de Se'Sehen ; retirer les indices d'allégeance publique du portrait de cet infiltré."
     },
     {
       "id": "31-10",
       "name": "Brassons",
-      "physical": "Néogi adulte : corps bas d’araignée-loup couvert de poils bruns raides, huit pattes articulées fines dont paire antérieure préhensile, long cou nu en S terminé par une petite tête étroite de murène, deux yeux, dents fines visibles, aucun pédoncule oculaire, aucun visage humain ni torse humanoïde ; tablier adapté au corps, symbole de Torm, tasse tenue par une patte."
+      "rarity": "Commun",
+      "status": "anatomy_and_heraldry_review",
+      "note": "Ancien portrait anatomiquement faux ; les essais en triptyque ne satisfont pas simultanément le format, la morphologie néogie et la justesse du symbole religieux."
+    },
+    {
+      "id": "16-03",
+      "name": "Medusanna Mhairdaul",
+      "rarity": "Épique",
+      "status": "heraldry_review",
+      "note": "Bannières au caducée serpentin et motif monumental différents du pendentif aux deux crocs de Se'Sehen ; conserver les ornements religieux légitimes mais éliminer les faux blasons."
+    },
+    {
+      "id": "21-10",
+      "name": "Nauzhror Baenre",
+      "rarity": "Commun",
+      "status": "heraldry_review",
+      "note": "Araignée sur la bannière et la broche ; motif de Lolth compatible mais non identique au glyphe rouge de la Maison Baenre utilisé par TORIL."
+    },
+    {
+      "id": "24-08",
+      "name": "Nim",
+      "rarity": "Commun",
+      "status": "heraldry_review",
+      "note": "Bannière à l'arbre doré différente du bouclier de bois griffé des Crocs-Boucliers."
+    },
+    {
+      "id": "27-03",
+      "name": "Aziz al-Asra",
+      "rarity": "Peu commun",
+      "status": "heraldry_review",
+      "note": "Insignes solaires et bannières non authentifiés ; ne pas les présenter comme l'emblème des Éternels (cimeterre)."
+    },
+    {
+      "id": "28-09",
+      "name": "Grabert",
+      "rarity": "Peu commun",
+      "status": "heraldry_review",
+      "note": "Soleil sur le tabard et les bannières au lieu de l'aigle doré portant le gantelet à l'œil de Heaum."
     }
   ],
-  "note": "Validated portraits will display once corresponding WebP files are uploaded at repository root; the original seven remain mapped separately. No binary upload has occurred in this commit."
+  "note": "Aucun nouveau fichier binaire n'est ajouté par ce commit. Les portraits en révision restent protégés et leurs images originales sont conservées hors dépôt."
 }
