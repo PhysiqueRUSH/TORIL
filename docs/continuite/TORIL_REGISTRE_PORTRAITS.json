@@ -4,7 +4,7 @@
   "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
   "total": 312,
   "integresDepot": 17,
-  "aCreerOuVerifier": 288,
+  "aCreerOuVerifier": 287,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot. Rethnor épique validé en supplément du lot 2 des communes, original archivé ; intégration à réaliser avec le lot. Rool commun validé et original archivé ; intégration en fin de lot. Khaspere Drylund validé et original archivé ; intégration en fin de lot.",
+  "note": "17 fichiers présents et référencés ; affichage individuel sur téléphone non confirmé. a_creer signifie non retenu dans le registre des portraits intégrés, pas absence de tout essai. Ne jamais régénérer les validés. Mettre à jour après chaque validation, et noter le SHA à chaque intégration. Les images historiques restent inchangées. Lot 2 : Artus validé, original archivé en bibliothèque ; fichier WebP cible non encore installé. Olive Ruskettle validée et original archivé en bibliothèque ; intégration en fin de lot. Thwip remplace Finder au même ID 01-10 dans le registre des portraits ; portrait validé et archivé, substitution du catalogue vivant à effectuer en fin de lot. Amarith Coppervein : dernière version validée, original archivé ; intégration en fin de lot. Rethnor épique validé en supplément du lot 2 des communes, original archivé ; intégration à réaliser avec le lot. Rool commun validé et original archivé ; intégration en fin de lot. Khaspere Drylund validé et original archivé ; intégration en fin de lot. Vestress validée et original archivé ; intégration en fin de lot.",
   "portraits": [
     {
       "id": "01-01",
@@ -576,11 +576,21 @@
       "nom": "Vestress",
       "faction": "Société du Kraken",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-04-10.webp",
+      "validation": "Utilisateur : « Validé », 2026-12-08, dernière version avec poitrine atténuée",
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Illithid à identité féminine, peau mauve, yeux blancs, tentacules buccaux préhensiles, silhouette élancée à poitrine atténuée sur demande de l’utilisateur. Robe lavande brodée, diadème et bagues d’améthyste. Assise à un métier à tisser dans un palais d’Ascarle, elle manipule les fils et la navette ; la tapisserie représente des elfes marins aux visages tourmentés, âmes captives. Architecture de cristal et corail rouge, vue sous-marine, intérieur en air, éclairage doux. Scène précise et parures détaillées interprétées pour TORIL, d’après les éléments rapportés dans les sources de lore.",
+      "formatCible": "WebP 504 × 768, qualité 90 %",
+      "originalValide": {
+        "nom": "a_highly_detailed_realistic_fantasy_illustration.png",
+        "fileId": "file_00000000b244820ab51b44e14c9a49a7",
+        "generationId": "3a418b13-30aa-4f0f-b578-2d68b85cce57",
+        "bibliotheque": "/TORIL/Portraits valides/Lot 02/portrait-04-10-vestress.png",
+        "libraryFileId": "libfile_cb4b74c57aac8191a08209a9224ab79f",
+        "fileIdArchive": "file_000000008bb8820a9bce2b9830195edf"
+      }
     },
     {
       "id": "05-01",
@@ -3613,5 +3623,5 @@
       "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp"
     }
   ],
-  "validesAIntegrer": 7
+  "validesAIntegrer": 8
 }
