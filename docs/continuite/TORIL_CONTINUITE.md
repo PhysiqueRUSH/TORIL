@@ -12,6 +12,9 @@ Dernier HEAD vérifié avant l’enregistrement de Vestress : `5aa2ffb05db541ab4
 - `TORIL_REGISTRE_PORTRAITS.json` : suivi de tous les ID, noms, chemins, état, version validée et empreintes des fichiers présents.
 - `TORIL_JOURNAL_DECISIONS.md` : décisions et corrections, en distinguant propositions et validations.
 
+## Refonte économique validée — V0.7.0 à développer
+L’utilisateur a validé toutes les propositions de La lampe de Malaaq : rareté indépendante de puissance, reclassement global, prime de prestige, poudre de saphir gagnée sur KO IA, invocation sans doublon, nouveaux prix, suppression et remboursement des équipements, adaptation IA et collection initiale. Voir `docs/propositions/REFONTE_RARETES_PRIX_312.md` et journal. Ajouter dans Paramètres « Recommencer une partie » : effacer progression, cartes et ressources après confirmation et recréer la collection initiale, sans effacer les préférences. Ne pas réinitialiser une sauvegarde existante sans action explicite du joueur. Équilibrage inter-factions à concevoir et tester sans équipement avant calibration finale. Les propositions sont validées dans leur principe et leurs valeurs initiales, pas encore intégrées ; V0.6.46 reste en jeu. Huit cartes supplémentaires à documenter pour atteindre 320. Les portraits validés restent intacts.
+
 ## Prochaine étape
 Lot 2 en cours : 7/10 communes validées, plus Rethnor épique validé hors liste (8 nouveaux portraits au total). Ordre proposé pour les personnages suivants :
 1. 01-07 — Artus Cimber (Ménestrels) — VALIDÉ, original archivé, à intégrer
