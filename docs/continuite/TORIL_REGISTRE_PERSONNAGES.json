@@ -945,9 +945,9 @@
           "factionId": 4,
           "faction": "Société du Kraken",
           "statusCatalogue": "C",
-          "socle": "Vestress est un illithid de Gauntlgrym lié à la Société du Kraken depuis la découverte de la cité naine et de sa communauté de flagelleurs mentaux en 1278 CV. Il reçoit notamment des rapports du roi Selger des Roches Pourpres.",
-          "enrichissementTORIL": "Son autorité s’exerce par les réseaux d’information et le poids de sa présence psionique plutôt que par une apparence humaine trompeuse.",
-          "portraitTORIL": "Flagelleur mental à peau mauve-grise, quatre tentacules buccaux longs, yeux pâles, doigts fins, robe bleu-noir et broches de tentacules, tablettes d’ardoise et halo mental ; éclairage abyssal.",
+          "socle": "Vestress, illithid à identité féminine capturée à Gauntlgrym en 1278 CV selon les sources secondaires consultées, est liée à la Société du Kraken et devient régente d’Ascarle. Elle reçoit notamment des rapports du roi Selger des Roches Pourpres. Elle pratique le tissage et emprisonne des âmes dans ses tapisseries. Sources rapportées : Tangled Webs et Cloak & Dagger ; passages originaux du roman non consultés directement.",
+          "enrichissementTORIL": "La tisseuse des âmes : le raffinement artistique et la cruauté détachée de Vestress se manifestent dans son travail au métier à tisser. La scène est une interprétation artistique, pas une scène attestée du roman.",
+          "portraitTORIL": "Illithid à identité féminine, peau mauve, yeux blancs, tentacules buccaux préhensiles, silhouette élancée à poitrine atténuée sur demande de l’utilisateur. Robe lavande brodée, diadème et bagues d’améthyste. Assise à un métier à tisser dans un palais d’Ascarle, elle manipule les fils et la navette ; la tapisserie représente des elfes marins aux visages tourmentés, âmes captives. Architecture de cristal et corail rouge, vue sous-marine, intérieur en air, éclairage doux. Scène précise et parures détaillées interprétées pour TORIL, d’après les éléments rapportés dans les sources de lore.",
           "referencesIndividuelles": [
             "https://forgottenrealms.fandom.com/wiki/Vestress",
             "https://forgottenrealms.fandom.com/wiki/Kraken_Society"
@@ -957,7 +957,8 @@
             "pouvoir": 3,
             "letalite": 5,
             "prixPO": 200
-          }
+          },
+          "portraitValidation": "Validé explicitement le 8 décembre 2026 ; original archivé, ne pas régénérer."
         }
       ]
     },
