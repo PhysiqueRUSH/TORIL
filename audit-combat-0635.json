@@ -1219,5 +1219,16 @@
         0.4999999999999999
       ]
     }
-  ]
+  ],
+  "additional": {
+    "games": 310,
+    "duels": 1223,
+    "comparisons": 3728,
+    "damageChecks": 3728,
+    "traceChecks": 3728,
+    "coverage": 2505,
+    "activated": 312,
+    "missing": []
+  },
+  "additionalMethod": "310 complete actual normal/expert AI games, mixed hands and compatible equipment; independent targeted coverage and comparison of actual state with/without live trace."
 }
