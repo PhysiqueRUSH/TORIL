@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "method": "manual",
+  "validatedPendingUpload": [
+    {
+      "id": "24-08",
+      "name": "Nim",
+      "path": "portrait-24-08.webp"
+    },
+    {
+      "id": "24-10",
+      "name": "Pell",
+      "path": "portrait-24-10.webp"
+    },
+    {
+      "id": "28-09",
+      "name": "Grabert",
+      "path": "portrait-28-09.webp"
+    },
+    {
+      "id": "25-10",
+      "name": "Ono Sabero",
+      "path": "portrait-25-10.webp"
+    },
+    {
+      "id": "27-03",
+      "name": "Aziz al-Asra",
+      "path": "portrait-27-03.webp"
+    },
+    {
+      "id": "21-10",
+      "name": "Nauzhror Baenre",
+      "path": "portrait-21-10.webp"
+    },
+    {
+      "id": "16-03",
+      "name": "Medusanna Mhairdaul",
+      "path": "portrait-16-03.webp"
+    }
+  ],
+  "correctionsPending": [
+    {
+      "id": "16-07",
+      "name": "Sarsor yi Tashluta",
+      "physical": "Homme d’apparence entièrement humaine, yuan-ti sang-pur à la souplesse anormale, crâne entièrement chauve, visage étroit, peau hâlée, yeux naturels, manteau de quai, corde en bandoulière et coutelas ; attitude méfiante."
+    },
+    {
+      "id": "24-07",
+      "name": "Vessira",
+      "physical": "Naga gardienne : immense corps uniquement serpentin sans bras ni torse humanoïde, écailles vert et or, frange dorsale dorée, tête à visage humain féminin directement au bout du cou serpentin, yeux jaunes à pupilles verticales, regard déterminé et menaçant envers les intrus ; collier de sanctuaire."
+    },
+    {
+      "id": "31-10",
+      "name": "Brassons",
+      "physical": "Néogi adulte : corps bas d’araignée-loup couvert de poils bruns raides, huit pattes articulées fines dont paire antérieure préhensile, long cou nu en S terminé par une petite tête étroite de murène, deux yeux, dents fines visibles, aucun pédoncule oculaire, aucun visage humain ni torse humanoïde ; tablier adapté au corps, symbole de Torm, tasse tenue par une patte."
+    }
+  ],
+  "note": "Validated portraits will display once corresponding WebP files are uploaded at repository root; the original seven remain mapped separately. No binary upload has occurred in this commit."
+}
