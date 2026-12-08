@@ -1,0 +1,300 @@
+{
+  "version": "experiment-5",
+  "source": "0baa68273a32eeba9e42427ca098f57ba132d78e",
+  "result": {
+    "level": "easy",
+    "seed": 727397,
+    "reps": 12,
+    "duels": 1291,
+    "st": [
+      {
+        "id": 1,
+        "n": 12,
+        "w": 3,
+        "l": 9,
+        "d": 0,
+        "ko": 1,
+        "kod": 4
+      },
+      {
+        "id": 2,
+        "n": 12,
+        "w": 8,
+        "l": 3,
+        "d": 1,
+        "ko": 0,
+        "kod": 1
+      },
+      {
+        "id": 3,
+        "n": 12,
+        "w": 9,
+        "l": 3,
+        "d": 0,
+        "ko": 6,
+        "kod": 0
+      },
+      {
+        "id": 4,
+        "n": 12,
+        "w": 9,
+        "l": 1,
+        "d": 2,
+        "ko": 7,
+        "kod": 1
+      },
+      {
+        "id": 5,
+        "n": 12,
+        "w": 8,
+        "l": 4,
+        "d": 0,
+        "ko": 4,
+        "kod": 0
+      },
+      {
+        "id": 6,
+        "n": 12,
+        "w": 10,
+        "l": 2,
+        "d": 0,
+        "ko": 7,
+        "kod": 1
+      },
+      {
+        "id": 7,
+        "n": 12,
+        "w": 7,
+        "l": 4,
+        "d": 1,
+        "ko": 2,
+        "kod": 2
+      },
+      {
+        "id": 8,
+        "n": 12,
+        "w": 4,
+        "l": 7,
+        "d": 1,
+        "ko": 1,
+        "kod": 2
+      },
+      {
+        "id": 9,
+        "n": 12,
+        "w": 6,
+        "l": 4,
+        "d": 2,
+        "ko": 1,
+        "kod": 2
+      },
+      {
+        "id": 10,
+        "n": 12,
+        "w": 6,
+        "l": 5,
+        "d": 1,
+        "ko": 3,
+        "kod": 1
+      },
+      {
+        "id": 11,
+        "n": 12,
+        "w": 9,
+        "l": 3,
+        "d": 0,
+        "ko": 9,
+        "kod": 1
+      },
+      {
+        "id": 12,
+        "n": 12,
+        "w": 10,
+        "l": 2,
+        "d": 0,
+        "ko": 5,
+        "kod": 0
+      },
+      {
+        "id": 13,
+        "n": 12,
+        "w": 10,
+        "l": 2,
+        "d": 0,
+        "ko": 4,
+        "kod": 0
+      },
+      {
+        "id": 14,
+        "n": 12,
+        "w": 7,
+        "l": 4,
+        "d": 1,
+        "ko": 5,
+        "kod": 3
+      },
+      {
+        "id": 15,
+        "n": 12,
+        "w": 7,
+        "l": 5,
+        "d": 0,
+        "ko": 5,
+        "kod": 0
+      },
+      {
+        "id": 16,
+        "n": 12,
+        "w": 10,
+        "l": 2,
+        "d": 0,
+        "ko": 7,
+        "kod": 1
+      },
+      {
+        "id": 17,
+        "n": 12,
+        "w": 8,
+        "l": 4,
+        "d": 0,
+        "ko": 6,
+        "kod": 1
+      },
+      {
+        "id": 18,
+        "n": 12,
+        "w": 5,
+        "l": 7,
+        "d": 0,
+        "ko": 4,
+        "kod": 2
+      },
+      {
+        "id": 19,
+        "n": 12,
+        "w": 9,
+        "l": 1,
+        "d": 2,
+        "ko": 4,
+        "kod": 0
+      },
+      {
+        "id": 20,
+        "n": 12,
+        "w": 10,
+        "l": 1,
+        "d": 1,
+        "ko": 6,
+        "kod": 0
+      },
+      {
+        "id": 21,
+        "n": 12,
+        "w": 9,
+        "l": 3,
+        "d": 0,
+        "ko": 9,
+        "kod": 0
+      },
+      {
+        "id": 22,
+        "n": 12,
+        "w": 6,
+        "l": 5,
+        "d": 1,
+        "ko": 3,
+        "kod": 2
+      },
+      {
+        "id": 23,
+        "n": 12,
+        "w": 10,
+        "l": 1,
+        "d": 1,
+        "ko": 5,
+        "kod": 0
+      },
+      {
+        "id": 24,
+        "n": 12,
+        "w": 10,
+        "l": 1,
+        "d": 1,
+        "ko": 4,
+        "kod": 0
+      },
+      {
+        "id": 25,
+        "n": 12,
+        "w": 7,
+        "l": 3,
+        "d": 2,
+        "ko": 5,
+        "kod": 1
+      },
+      {
+        "id": 26,
+        "n": 12,
+        "w": 9,
+        "l": 3,
+        "d": 0,
+        "ko": 7,
+        "kod": 2
+      },
+      {
+        "id": 27,
+        "n": 12,
+        "w": 6,
+        "l": 5,
+        "d": 1,
+        "ko": 2,
+        "kod": 1
+      },
+      {
+        "id": 28,
+        "n": 12,
+        "w": 7,
+        "l": 4,
+        "d": 1,
+        "ko": 3,
+        "kod": 1
+      },
+      {
+        "id": 29,
+        "n": 12,
+        "w": 8,
+        "l": 3,
+        "d": 1,
+        "ko": 4,
+        "kod": 1
+      },
+      {
+        "id": 30,
+        "n": 12,
+        "w": 9,
+        "l": 3,
+        "d": 0,
+        "ko": 4,
+        "kod": 2
+      },
+      {
+        "id": 31,
+        "n": 12,
+        "w": 6,
+        "l": 5,
+        "d": 1,
+        "ko": 3,
+        "kod": 2
+      }
+    ],
+    "total": {
+      "n": 372,
+      "w": 242,
+      "l": 109,
+      "d": 21,
+      "ko": 136,
+      "kod": 34
+    }
+  },
+  "harness": "function anonymous(api,fs,rng,level,seed,reps\n) {\nlet rnd=rng(seed),evals=0;function clone(g){return {...g,s:g.s.map(s=>({...s,used:[...s.used]})),log:[],pendingBlockade:[]}}\nfunction move(g,i,known=null){const me=g.s[i],opp=g.s[1-i],left=4-g.round,cs=api.playableCards(g,i),os=known?[known]:api.shuffle(api.playableCards(g,1-i),rnd).slice(0,2);const predictions=[];for(const c of os){const mid=Math.round(opp.en/left);for(const bid of [...new Set(left===1?[opp.en]:[Math.max(0,mid-1),Math.min(opp.en,mid+2)])]){predictions.push({c,m:bid,favor:false});if(left===1&&c.deity&&opp.en>=2)predictions.push({c,m:opp.en-2,favor:true});}}\nlet best;for(const c of cs)for(const favor of (c.deity&&me.en>=2?[false,true]:[false])){const budget=me.en-(favor?2:0),mid=Math.floor(budget/left);for(const m of [...new Set(left===1?[budget]:[0,Math.max(0,mid-1),mid,Math.min(budget,mid+2),budget])]){let value=0;for(const o of predictions){let g2=clone(g),a=i===0?{c,m,favor}:o,b=i===1?{c,m,favor}:o;const res=api.duel(g2,a.c,a.m,b.c,b.m,false,a.favor,b.favor);evals++;const x=g2.s[i],y=g2.s[1-i];let sc=2*(x.hp-y.hp);if(g2.ended)sc+=x.hp>y.hp?30:x.hp<y.hp?-30:0;else sc+=1.35*(x.en-y.en)+(res.winner===i?1:-1)+api.tacticalStateValue(x,4-g2.round)-api.tacticalStateValue(y,4-g2.round);value+=sc;}value=value/predictions.length+rnd()*.15;if(!best||value>best.value)best={c,m,favor,value};}}return best;}\n\nconst st=fs.map(f=>({id:f.id,n:0,w:0,l:0,d:0,ko:0,kod:0}));let duels=0;for(let i=0;i<fs.length;i++)for(let k=0;k<reps;k++){rnd=rng(seed+i*100000+k*100);const j=(i+1+Math.floor(rnd()*30))%31;const ha=api.shuffle(fs[i].cards,rnd).slice(0,4),hb=api.shuffle(fs[j].cards,rnd).slice(0,4);let g={s:[api.side(ha),api.side(hb)],round:0,first:k%2,arena:(k%2?hb:ha)[0].f,arenaOwner:k%2,log:[],ended:false};while(!g.ended){let a,b;if(g.first===0){a=move(g,0);b=api.aiMove(g,level,rnd,a.c);}else{b=api.aiMove(g,level,rnd);a=move(g,0,b.c);}api.duel(g,a.c,a.m,b.c,b.m,false,a.favor,b.favor);duels++;for(let n=0;n<2;n++)if(g.s[n].hp<0||g.s[n].hp>15||g.s[n].en<0||g.s[n].en>15)throw Error(\"bounds\");for(const n of [...(g.pendingBlockade||[])]){const target=api.blockTargets(g,n).sort((a,b)=>(b.p+b.l)-(a.p+a.l)||b.p-a.p||a.id.localeCompare(b.id))[0];api.resolveBlockade(g,n,target.id);}}\nconst x=g.s[0].hp,y=g.s[1].hp,t=st[i];t.n++;if(x===y)t.d++;else if(x>y){t.w++;if(y===0)t.ko++;}else{t.l++;if(x===0)t.kod++;}}\nreturn {level,seed,reps,duels,st,total:st.reduce((a,b)=>{for(const k of [\"n\",\"w\",\"l\",\"d\",\"ko\",\"kod\"])a[k]+=b[k];return a;},{n:0,w:0,l:0,d:0,ko:0,kod:0})}\n}"
+}
