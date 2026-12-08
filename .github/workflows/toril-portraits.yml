@@ -1,0 +1,73 @@
+name: TORIL — Atelier des portraits
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Action à effectuer
+        required: true
+        type: choice
+        default: pilot
+        options:
+          - pilot
+          - generate
+          - approve
+          - reject
+          - retry
+          - protect
+          - preview
+      ids:
+        description: Identifiants séparés par des virgules (obligatoires pour valider/refuser/protéger/relancer)
+        required: false
+        type: string
+      batch:
+        description: Maximum de portraits par lot (1 à 10)
+        default: '10'
+        type: string
+  schedule:
+    - cron: '15 7 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: toril-portrait-production
+  cancel-in-progress: false
+jobs:
+  atelier:
+    if: github.event_name == 'workflow_dispatch' || vars.TORIL_AUTO == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.TORIL_PUBLISH_TOKEN || github.token }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Produire ou valider le lot
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TORIL_IMAGE_MODEL: ${{ vars.TORIL_IMAGE_MODEL }}
+          MODE: ${{ github.event_name == 'schedule' && 'daily' || inputs.mode }}
+          IDS: ${{ inputs.ids }}
+          BATCH: ${{ github.event_name == 'schedule' && '10' || inputs.batch }}
+        run: node artwork/produce.cjs
+      - name: Sauvegarder la progression même en cas d'erreur
+        if: always()
+        run: |
+          git config user.name "TORIL Atelier"
+          git config user.email "toril-atelier@users.noreply.github.com"
+          git add artwork index.html
+          if [ -d portraits ]; then git add portraits; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "TORIL — progression de l'atelier des portraits"
+            git push origin HEAD:main
+          fi
+      - name: Récupération des brouillons en cas d'échec
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: toril-brouillons-${{ github.run_id }}
+          path: |
+            artwork/drafts/
+            artwork/progress.json
+          if-no-files-found: ignore
