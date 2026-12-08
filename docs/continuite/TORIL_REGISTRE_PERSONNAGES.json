@@ -908,16 +908,17 @@
           "factionId": 4,
           "faction": "Société du Kraken",
           "statusCatalogue": "C",
-          "socle": "Noble de Yartar et agent de la Société au XVe siècle, lié aux intrigues politiques de la ville.",
-          "enrichissementTORIL": "Il utilise les fêtes fluviales et le jeu pour recueillir des secrets sans jamais paraître pressé.",
-          "portraitTORIL": "Humain élégant, cheveux châtains lissés, moustache fine, veste de soie turquoise, bagues et jetons, coupe de vin ; sourire mondain peu rassurant.",
+          "socle": "Noble de Yartar, propriétaire du casino flottant Grand Dame, agent de la Société du Kraken, ambitieux candidat au pouvoir politique local et détenteur du secret de la captivité d’Hekaton. Lié télépathiquement à Slarkrethel. Source rapportée : Storm King’s Thunder, chapitre 11.",
+          "enrichissementTORIL": "Le prix de l’ambition : l’opulence et l’autorité affichées contrastent avec la douleur d’une intrusion télépathique de Slarkrethel. Scène et parure interprétées pour TORIL.",
+          "portraitTORIL": "Aristocrate humain vieillissant, barbe grise bien taillée, moustaches enroulées, yeux ouverts et plissés, coiffe et vêtements luxueux bleu-vert et pourpre, fourrure, bagues serties aux doigts. Assis dans sa cabine du Grand Dame, une main propre posée sur la tempe, l’autre tenant une coupe de vin qui se renverse ; pieuvre rouge-orangée sur l’épaule, aquarium de coraux, rideaux violets, chandelles, pièces, documents et jetons à l’oie dorée, Yartar nocturne visible. La scène de migraine télépathique et les détails de parure sont une interprétation artistique validée.",
           "referencesIndividuelles": [],
           "jeu_v0643": {
             "rarete": "Commun",
             "pouvoir": 4,
             "letalite": 4,
             "prixPO": 300
-          }
+          },
+          "portraitValidation": "Validé explicitement le 8 décembre 2026 ; original archivé, ne pas régénérer."
         },
         {
           "id": "04-09",
