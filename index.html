@@ -61,7 +61,7 @@ body.in-battle{overflow:hidden;overscroll-behavior:none;height:100dvh}body.in-ba
 .tools select{background-image:url("./ui-action-filter.svg");background-repeat:no-repeat;background-size:14px;background-position:8px center;padding-left:27px}
 .playedmark .action-art{width:15px;height:15px}
 
-/* TORIL v0.6.19 — original raster action glyphs */
+/* TORIL v0.6.20 — original raster action glyphs */
 .action-real{object-fit:contain;filter:drop-shadow(0 1px 1px #0008);width:1.35em;height:1.35em;vertical-align:-.28em}
 .action-mirror{transform:scaleX(-1)}
 .action-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
@@ -232,7 +232,7 @@ body.modal-open{overflow:hidden}
 @media(max-height:650px){.decor-energy-thumb #bidrange{height:28px}.decor-energy-thumb #bidrange::-webkit-slider-thumb{height:28px;width:21px;margin-top:-11px}.decor-energy-thumb #bidrange::-moz-range-thumb{height:28px;width:21px}.decor-rounds .roundtag{width:100px}}
 @media(max-width:350px){.decor-dialog .dialog{border-width:12px;padding-inline:6px}.decor-rounds .roundtag{width:89px}}
 
-/* TORIL v0.6.19 — faction insignia placed within the actual cloth, above the color mask. */
+/* TORIL v0.6.20 — faction insignia placed within the actual cloth, above the color mask. */
 .toril-ui .card-face>.faction-banner{aspect-ratio:228/240}
 .toril-ui .duelcard .card-face>.faction-banner{width:28%;left:3%;top:3%}
 .toril-ui .faction-banner>.faction-art-banner{position:absolute;inset:auto;left:50%;top:46%;transform:translate(-50%,-50%);width:var(--emblem-width,57%);height:auto;aspect-ratio:1;object-fit:contain;display:block;max-width:none;max-height:none;z-index:2;opacity:1;filter:drop-shadow(0 1px 1px #000b);pointer-events:none}
@@ -262,6 +262,12 @@ body.modal-open{overflow:hidden}
 .faction-art-23{--emblem-width:65%}
 .faction-art-24{--emblem-width:51%}
 .faction-art-25{--emblem-width:60%}
+.faction-art-26{--emblem-width:55%}
+.faction-art-27{--emblem-width:77%}
+.faction-art-28{--emblem-width:65%}
+.faction-art-29{--emblem-width:60%}
+.faction-art-30{--emblem-width:66%}
+.faction-art-31{--emblem-width:66%}
 .portrait>.faction-art-portrait,.duel-art>.faction-art-portrait{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48%;height:48%;object-fit:contain;opacity:.5;pointer-events:none;z-index:1}
 .toril-ui .card-face>.faction-art-portrait{top:43%;width:48%;height:48%;opacity:.48;filter:drop-shadow(0 2px 3px #0008)}
 .portrait:has(.character-art)>.faction-art-portrait,.duel-art:has(.character-art)>.faction-art-portrait,.fighter-seal:has(.character-art)>.faction-art-portrait{display:none}
@@ -559,7 +565,7 @@ const GAUGE_ASSETS=['ui-combat-heart.webp','ui-combat-energy.webp','ui-gauge-fra
 function loadGaugeArt(){return Promise.all(GAUGE_ASSETS.map(path=>new Promise(resolve=>{const im=new Image();im.onload=()=>resolve(true);im.onerror=()=>resolve(false);im.src='./'+path}))).then(results=>{if(!results.every(Boolean))return;GAUGE_ART=true;document.documentElement.classList.add('toril-gauges');if(!game&&!document.getElementById('query')?.matches(':focus')&&!document.getElementById('modal')?.innerHTML)render()})}
 ico=function(n){if(GAUGE_ART&&(n==='heart'||n==='energy'))return '<img class="glyph combat-icon combat-icon-'+n+'" src="./ui-combat-'+n+'.webp" alt="" aria-hidden="true">';if(n==='next'&&loadedActions.has('back'))return '<img class="glyph action-art action-real action-mirror" src="./ui-action-back.webp" alt="" aria-hidden="true">';if(loadedActions.has(n))return '<img class="glyph action-art action-real" src="./ui-action-'+n+'.webp" alt="" aria-hidden="true">';if(ART_ACTION.has(n))return '<img class="glyph action-art" src="./ui-action-'+n+'.svg" alt="" aria-hidden="true">';if(!TORIL_ART||!ART_NAV[n])return priorIco(n);return '<img class="glyph nav-art" src="./ui-'+(n==='coin'?'coin':'nav-'+ART_NAV[n])+'.webp" alt="" aria-hidden="true">';};
 /* Approved faction emblems: original WebP artwork, independently activated. */
-const FACTION_ART_IDS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],loadedFactionArt=new Set();
+const FACTION_ART_IDS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],loadedFactionArt=new Set();
 function factionArtPath(id){return './ui-faction-'+String(id).padStart(2,'0')+'.webp'}
 function factionEmblem(f,kind='banner'){if(!loadedFactionArt.has(f.id))return f.logo;return '<img class="faction-art faction-art-'+kind+' faction-art-'+f.id+'" src="'+factionArtPath(f.id)+'" alt="" aria-hidden="true" decoding="async">'}
 function loadFactionArt(){return Promise.all(FACTION_ART_IDS.map(id=>new Promise(resolve=>{const im=new Image();im.onload=()=>{loadedFactionArt.add(id);resolve(true)};im.onerror=()=>resolve(false);im.src=factionArtPath(id)}))).then(()=>{if(phase!=='anim'&&!document.getElementById('query')?.matches(':focus')&&!document.getElementById('modal')?.innerHTML)render()})}
@@ -570,13 +576,13 @@ const priorCardArt=card;
 card=function(c,opt={}){let h=priorCardArt(c,opt);if(TORIL_ART)h=h.replace('⚔ '+c.p+'</span>',''+c.p+'</span>').replace('✦ '+c.l+'</span>',''+c.l+'</span>');return h;};
 function torilExtras(){return '<div class="toril-extras">'+[['inventory','Inventaire'],['encyclopedia','Encyclopédie'],['multiplayer','Multijoueur'],['settings','Paramètres']].map(([id,name])=>'<button onclick="go(\''+id+'\')">'+ico(id)+'<span>'+name+'</span></button>').join('')+'</div>'}
 const priorHome=home;
-home=function(){let h=priorHome().replace('V0.5.1','V0.6.19');if(TORIL_ART)h=h.replace(/<div class="home-sigil">[\s\S]*?<\/div>/,'<div class="home-sigil">'+ico('home')+'</div>');return h.replace('<details class="panel">',torilExtras()+'<details class="panel">')};
+home=function(){let h=priorHome().replace('V0.5.1','V0.6.20');if(TORIL_ART)h=h.replace(/<div class="home-sigil">[\s\S]*?<\/div>/,'<div class="home-sigil">'+ico('home')+'</div>');return h.replace('<details class="panel">',torilExtras()+'<details class="panel">')};
 const priorListArt=listPage;
 listPage=function(){
  if(screen==='inventory'){return '<h1>'+ico('inventory')+' Inventaire</h1><p>'+state.items.length+' équipement(s) possédé(s). Choisis un personnage.</p><div class="toril-sublist">'+state.owned.map(id=>'<button onclick="EQ.open(\''+id+'\')">'+esc(BY[id].name)+'<small>'+esc(EQ.summary(state.loadouts?.[id]||{}))+'</small></button>').join('')+'</div><button onclick="EQ.market()">Boutique d’équipement</button>'}
  if(screen==='encyclopedia')return '<h1>'+ico('encyclopedia')+' Encyclopédie</h1><p>'+CARDS.length+' personnages · '+DATA.length+' factions</p>'+(TORIL_ART?'<img class="card-back-preview" src="./ui-card-back.webp" alt="Dos des cartes TORIL">':'')+DATA.map(f=>'<details class="panel"><summary>'+esc(f.name)+' · '+esc(f.region)+'</summary><p>'+esc(f.bonus)+' — '+esc(f.rule)+'</p><div class="toril-sublist">'+f.cards.map(c=>'<button onclick="detail(\''+c.id+'\')">'+esc(c.name)+'</button>').join('')+'</div></details>').join('');
  if(screen==='multiplayer')return '<h1>'+ico('multiplayer')+' Multijoueur</h1><div class="panel">Le mode local entre deux téléphones est prévu mais pas encore disponible.</div><button onclick="go(\'battle\')">Combat contre l’ordinateur</button>';
- if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><small>TORIL v0.6.19</small>';
+ if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><small>TORIL v0.6.20</small>';
  return priorListArt();
 };
 const priorEqArt=EQ.art;EQ.art=function(it,slot){return priorEqArt(it,slot)};
