@@ -1832,7 +1832,9 @@
               "rules": "m>=4:oa4"
             },
             "divinite": "Shar"
-          }
+          },
+          "portraitValideTORIL": "Prince shadovar au visage allongé, peau gris cendré, cheveux noirs longs, yeux bleu acier et crocs visibles, robe noire à broderies argentées et bagues, manipulant les rêves d’un homme endormi dans un sanctuaire de Shar. Ombres violettes et vision de forteresse et soldats, bannière à épée argentée et disque de Shar, statue voilée. Scène onirique et détails de parure interprétatifs validés artistiquement.",
+          "originalPortraitLibraryId": "libfile_30396d9ca3b481918c16f931491f6284"
         },
         {
           "id": "05-10",
