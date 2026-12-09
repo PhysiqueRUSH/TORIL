@@ -1,0 +1,628 @@
+{
+  "version": "experiment-9",
+  "source": "0baa68273a32eeba9e42427ca098f57ba132d78e",
+  "bonus": {
+    "1": "om>=3:sb",
+    "2": "low:h2;L:ns2;om>=5:oa2",
+    "3": "!elf:a2;!elf&m>=3:a1",
+    "4": "W:dr2;L:sn3",
+    "5": "!first&om>=4:oa1",
+    "6": "W:e2;L:na3",
+    "7": "L:e1",
+    "8": "W:h3;oh<=8:a2",
+    "9": "st;first:a2",
+    "10": "en>=oe:a5",
+    "11": "a3",
+    "12": "m>=4:p1;m=2:a2",
+    "13": "L:rd2;om>=3:oa2",
+    "14": "r>=2:l1;m>=4:a1",
+    "15": "om>=4:op1min3",
+    "16": "W:poi2;opo>0:a3;!first&om>=2:oa1",
+    "17": "op1;W:poi1;opo>0:a2",
+    "18": "m<=2:a5;m=0:a1",
+    "19": "L:ns3;a2",
+    "20": "om>=m:a2",
+    "21": "l1;m>=3:a2",
+    "22": "om>=2:ol1;m>=2:a2",
+    "23": "m>=5:p1",
+    "24": "L:ns5;W:x1;W&m>=3:x1",
+    "25": "om>=1:op1min3;m=0:a1",
+    "26": "m>=2:a4;m>=4:a1",
+    "27": "!first:a4",
+    "28": "W:na5;first:a4",
+    "29": "low:l1;low:a3",
+    "30": "first:a2",
+    "31": "om>=2:oa3;om>=4:oa1"
+  },
+  "patch": {
+    "05-01": [
+      6,
+      6,
+      "m>=4:p2"
+    ],
+    "05-02": [
+      5,
+      6,
+      "m>=3:sb"
+    ],
+    "05-03": [
+      6,
+      5,
+      "m>=4:a4"
+    ],
+    "05-04": [
+      6,
+      4,
+      "m>=4&en<oe:a4"
+    ],
+    "05-05": [
+      5,
+      5,
+      "m>=4:rd2"
+    ],
+    "05-06": [
+      5,
+      5,
+      "m>=3&ahead:oa2"
+    ],
+    "05-07": [
+      5,
+      6,
+      "m>=4&hp<=10:l3"
+    ],
+    "05-08": [
+      6,
+      5,
+      "m>=5:l2"
+    ],
+    "05-09": [
+      5,
+      5,
+      "m>=4:oa4"
+    ],
+    "05-10": [
+      5,
+      5,
+      "!b&ahead:a4"
+    ],
+    "01-10": [
+      4,
+      3,
+      "L:e1"
+    ],
+    "04-10": [
+      5,
+      5,
+      "m>=3:st"
+    ],
+    "14-05": [
+      6,
+      6,
+      "m>=4:l2"
+    ],
+    "07-01": [
+      6,
+      6,
+      "L:e2"
+    ],
+    "23-01": [
+      6,
+      6,
+      "m>=4:p1"
+    ],
+    "13-07": [
+      5,
+      6,
+      "m>=3&!ob:l2"
+    ],
+    "21-05": [
+      5,
+      6,
+      "r>=3:sb"
+    ],
+    "21-09": [
+      5,
+      4,
+      "op>=5:op1"
+    ],
+    "22-10": [
+      4,
+      5,
+      "po>0:clean;L:h1"
+    ],
+    "16-01": [
+      6,
+      5,
+      "W:dr3"
+    ],
+    "16-10": [
+      4,
+      5,
+      "m>=2:x1"
+    ],
+    "17-05": [
+      5,
+      5,
+      "opo>0:p2"
+    ],
+    "04-06": [
+      4,
+      5,
+      "om>m:st"
+    ],
+    "04-08": [
+      4,
+      4,
+      "low:pe;W:e1"
+    ],
+    "16-02": [
+      6,
+      5,
+      "opo>0:l2;W:poi1"
+    ],
+    "29-06": [
+      6,
+      6,
+      "!first:oa6"
+    ],
+    "29-10": [
+      4,
+      4,
+      "ahead:ns2"
+    ],
+    "31-10": [
+      3,
+      4,
+      "ahead:rd2"
+    ],
+    "19-06": [
+      5,
+      5,
+      "W:ns4"
+    ],
+    "24-09": [
+      5,
+      4,
+      "loss:a3"
+    ],
+    "02-10": [
+      4,
+      4,
+      "prevsame:a3"
+    ],
+    "22-02": [
+      5,
+      4,
+      "!first:pl"
+    ],
+    "06-05": [
+      5,
+      5,
+      "first:p1"
+    ],
+    "25-01": [
+      6,
+      6,
+      "m<om:oa5"
+    ],
+    "09-04": [
+      5,
+      4,
+      "mix:a3"
+    ],
+    "17-08": [
+      4,
+      4,
+      "m<=1:rd2"
+    ],
+    "15-03": [
+      5,
+      6,
+      "m=om:a4"
+    ],
+    "15-06": [
+      5,
+      4,
+      "om>=3:oa4"
+    ],
+    "24-10": [
+      4,
+      4,
+      "first:sb"
+    ],
+    "08-05": [
+      4,
+      6,
+      "ahead:pl"
+    ],
+    "03-06": [
+      6,
+      5,
+      "same>=2&m>=2:a4"
+    ],
+    "25-02": [
+      6,
+      5,
+      "m<=om:sb"
+    ],
+    "25-06": [
+      5,
+      4,
+      "r<=2:a2"
+    ],
+    "25-10": [
+      3,
+      4,
+      "m=1:a5"
+    ],
+    "16-03": [
+      5,
+      5,
+      "W:sn3"
+    ],
+    "16-04": [
+      6,
+      3,
+      "opo>0:a4"
+    ],
+    "16-07": [
+      5,
+      5,
+      "om>m:oa5"
+    ],
+    "06-02": [
+      6,
+      6,
+      "m>=3:ns2"
+    ],
+    "17-02": [
+      5,
+      5,
+      "loss:p2"
+    ],
+    "23-02": [
+      5,
+      5,
+      "won:a4"
+    ],
+    "28-08": [
+      4,
+      5,
+      "hp<=10:h2"
+    ],
+    "30-07": [
+      6,
+      5,
+      "won:l2"
+    ],
+    "10-03": [
+      5,
+      4,
+      "ahead:pe;W:e1"
+    ],
+    "10-10": [
+      4,
+      5,
+      "low:rd2"
+    ],
+    "25-09": [
+      4,
+      4,
+      "om>=2:rd2"
+    ],
+    "08-10": [
+      4,
+      5,
+      "!first:clean"
+    ],
+    "18-07": [
+      5,
+      4,
+      "first:ol1"
+    ],
+    "11-08": [
+      5,
+      3,
+      "en<oe:a4"
+    ],
+    "11-04": [
+      3,
+      6,
+      "m>=3:a5"
+    ]
+  },
+  "thwipNoDeity": true,
+  "results": [
+    {
+      "games": 2790,
+      "duels": 10476,
+      "evals": 986815,
+      "st": [
+        {
+          "id": 1,
+          "w": 92,
+          "l": 80,
+          "d": 8,
+          "ko": 42,
+          "kod": 51,
+          "score": 53.33
+        },
+        {
+          "id": 2,
+          "w": 91,
+          "l": 83,
+          "d": 6,
+          "ko": 30,
+          "kod": 9,
+          "score": 52.22
+        },
+        {
+          "id": 3,
+          "w": 85,
+          "l": 90,
+          "d": 5,
+          "ko": 52,
+          "kod": 56,
+          "score": 48.61
+        },
+        {
+          "id": 4,
+          "w": 70,
+          "l": 93,
+          "d": 17,
+          "ko": 41,
+          "kod": 63,
+          "score": 43.61
+        },
+        {
+          "id": 5,
+          "w": 90,
+          "l": 81,
+          "d": 9,
+          "ko": 68,
+          "kod": 59,
+          "score": 52.5
+        },
+        {
+          "id": 6,
+          "w": 81,
+          "l": 93,
+          "d": 6,
+          "ko": 51,
+          "kod": 54,
+          "score": 46.67
+        },
+        {
+          "id": 7,
+          "w": 95,
+          "l": 79,
+          "d": 6,
+          "ko": 59,
+          "kod": 53,
+          "score": 54.44
+        },
+        {
+          "id": 8,
+          "w": 93,
+          "l": 84,
+          "d": 3,
+          "ko": 47,
+          "kod": 69,
+          "score": 52.5
+        },
+        {
+          "id": 9,
+          "w": 96,
+          "l": 77,
+          "d": 7,
+          "ko": 74,
+          "kod": 48,
+          "score": 55.28
+        },
+        {
+          "id": 10,
+          "w": 82,
+          "l": 92,
+          "d": 6,
+          "ko": 60,
+          "kod": 72,
+          "score": 47.22
+        },
+        {
+          "id": 11,
+          "w": 83,
+          "l": 92,
+          "d": 5,
+          "ko": 53,
+          "kod": 54,
+          "score": 47.5
+        },
+        {
+          "id": 12,
+          "w": 82,
+          "l": 86,
+          "d": 12,
+          "ko": 48,
+          "kod": 55,
+          "score": 48.89
+        },
+        {
+          "id": 13,
+          "w": 85,
+          "l": 89,
+          "d": 6,
+          "ko": 32,
+          "kod": 13,
+          "score": 48.89
+        },
+        {
+          "id": 14,
+          "w": 94,
+          "l": 83,
+          "d": 3,
+          "ko": 70,
+          "kod": 63,
+          "score": 53.06
+        },
+        {
+          "id": 15,
+          "w": 91,
+          "l": 68,
+          "d": 21,
+          "ko": 44,
+          "kod": 44,
+          "score": 56.39
+        },
+        {
+          "id": 16,
+          "w": 84,
+          "l": 89,
+          "d": 7,
+          "ko": 74,
+          "kod": 74,
+          "score": 48.61
+        },
+        {
+          "id": 17,
+          "w": 82,
+          "l": 91,
+          "d": 7,
+          "ko": 58,
+          "kod": 59,
+          "score": 47.5
+        },
+        {
+          "id": 18,
+          "w": 76,
+          "l": 84,
+          "d": 20,
+          "ko": 52,
+          "kod": 40,
+          "score": 47.78
+        },
+        {
+          "id": 19,
+          "w": 88,
+          "l": 84,
+          "d": 8,
+          "ko": 49,
+          "kod": 14,
+          "score": 51.11
+        },
+        {
+          "id": 20,
+          "w": 79,
+          "l": 91,
+          "d": 10,
+          "ko": 49,
+          "kod": 55,
+          "score": 46.67
+        },
+        {
+          "id": 21,
+          "w": 89,
+          "l": 88,
+          "d": 3,
+          "ko": 75,
+          "kod": 77,
+          "score": 50.28
+        },
+        {
+          "id": 22,
+          "w": 86,
+          "l": 83,
+          "d": 11,
+          "ko": 55,
+          "kod": 62,
+          "score": 50.83
+        },
+        {
+          "id": 23,
+          "w": 86,
+          "l": 90,
+          "d": 4,
+          "ko": 47,
+          "kod": 58,
+          "score": 48.89
+        },
+        {
+          "id": 24,
+          "w": 80,
+          "l": 75,
+          "d": 25,
+          "ko": 21,
+          "kod": 10,
+          "score": 51.39
+        },
+        {
+          "id": 25,
+          "w": 83,
+          "l": 86,
+          "d": 11,
+          "ko": 45,
+          "kod": 50,
+          "score": 49.17
+        },
+        {
+          "id": 26,
+          "w": 94,
+          "l": 77,
+          "d": 9,
+          "ko": 52,
+          "kod": 51,
+          "score": 54.72
+        },
+        {
+          "id": 27,
+          "w": 88,
+          "l": 85,
+          "d": 7,
+          "ko": 62,
+          "kod": 43,
+          "score": 50.83
+        },
+        {
+          "id": 28,
+          "w": 90,
+          "l": 88,
+          "d": 2,
+          "ko": 61,
+          "kod": 61,
+          "score": 50.56
+        },
+        {
+          "id": 29,
+          "w": 82,
+          "l": 93,
+          "d": 5,
+          "ko": 52,
+          "kod": 66,
+          "score": 46.94
+        },
+        {
+          "id": 30,
+          "w": 79,
+          "l": 89,
+          "d": 12,
+          "ko": 46,
+          "kod": 72,
+          "score": 47.22
+        },
+        {
+          "id": 31,
+          "w": 82,
+          "l": 95,
+          "d": 3,
+          "ko": 46,
+          "kod": 60,
+          "score": 46.39
+        }
+      ]
+    }
+  ],
+  "harness": "function run(seed,reps,kind=\"tactical\"){let rnd=rng(seed);const st=fs.map(f=>({id:f.id,w:0,l:0,d:0,ko:0,kod:0}));let games=0,duels=0,evals=0;\nfunction clone(g){return {...g,s:g.s.map(s=>({...s,used:[...s.used]})),log:[],pendingBlockade:[]}}\nfunction move(g,i,known=null){const me=g.s[i],opp=g.s[1-i],left=4-g.round,cs=api.playableCards(g,i),os=known?[known]:api.shuffle(api.playableCards(g,1-i),rnd).slice(0,2);const predictions=[];for(const c of os){const mid=Math.round(opp.en/left);for(const bid of [...new Set(left===1?[opp.en]:[Math.max(0,mid-1),Math.min(opp.en,mid+2)])]){predictions.push({c,m:bid,favor:false});if(left===1&&c.deity&&opp.en>=2)predictions.push({c,m:opp.en-2,favor:true});}}\nlet best;for(const c of cs)for(const favor of (c.deity&&me.en>=2?[false,true]:[false])){const budget=me.en-(favor?2:0),mid=Math.floor(budget/left);for(const m of [...new Set(left===1?[budget]:[0,Math.max(0,mid-1),mid,Math.min(budget,mid+2),budget])]){let value=0;for(const o of predictions){let g2=clone(g),a=i===0?{c,m,favor}:o,b=i===1?{c,m,favor}:o;const res=api.duel(g2,a.c,a.m,b.c,b.m,false,a.favor,b.favor);evals++;const x=g2.s[i],y=g2.s[1-i];let sc=2*(x.hp-y.hp);if(g2.ended)sc+=x.hp>y.hp?30:x.hp<y.hp?-30:0;else sc+=1.35*(x.en-y.en)+(res.winner===i?1:-1)+api.tacticalStateValue(x,4-g2.round)-api.tacticalStateValue(y,4-g2.round);value+=sc;}value=value/predictions.length+rnd()*.15;if(!best||value>best.value)best={c,m,favor,value};}}return best;}\nfunction play(g){while(!g.ended){const a=move(g,g.first),b=move(g,1-g.first,a.c),m=g.first===0?[a,b]:[b,a];api.duel(g,m[0].c,m[0].m,m[1].c,m[1].m,false,m[0].favor,m[1].favor);duels++;for(let i=0;i<2;i++)if(g.s[i].hp<0||g.s[i].hp>15||g.s[i].en<0||g.s[i].en>15)throw Error(\"bounds\");for(const i of [...(g.pendingBlockade||[])]){const target=api.blockTargets(g,i).sort((a,b)=>(b.p+b.l)-(a.p+a.l)||b.p-a.p||a.id.localeCompare(b.id))[0];api.resolveBlockade(g,i,target.id)}}}\nfor(let i=0;i<fs.length;i++)for(let j=i+1;j<fs.length;j++)for(let k=0;k<reps;k++){rnd=rng(seed+i*100000+j*1000+k*10);const ha=api.shuffle(fs[i].cards,rnd).slice(0,4),hb=api.shuffle(fs[j].cards,rnd).slice(0,4);for(let flip=0;flip<2;flip++){rnd=rng(seed+i*100000+j*1000+k*10+flip+2);const h0=flip?hb:ha,h1=flip?ha:hb;const g={s:[api.side(h0),api.side(h1)],round:0,first:0,arena:h0[Math.floor(rnd()*4)].f,arenaOwner:0,log:[],ended:false};play(g);games++;const x=g.s[0].hp,y=g.s[1].hp,w=x===y?-1:x>y?0:1;for(const [k,fi] of [[0,flip?j:i],[1,flip?i:j]]){const t=st[fi];if(w===-1)t.d++;else if(w===k){t.w++;if(g.s[1-k].hp===0)t.ko++;}else{t.l++;if(g.s[k].hp===0)t.kod++;}}}}\nreturn {games,duels,evals,st:st.map(t=>({...t,score:+((t.w+.5*t.d)/(t.w+t.l+t.d)*100).toFixed(2)}))};}",
+  "seeds": [
+    8345731
+  ],
+  "reps": 3
+}
