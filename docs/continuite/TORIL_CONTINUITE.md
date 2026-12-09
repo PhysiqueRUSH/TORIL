@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.1 — portraits, La lampe de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.2 — Bazaar de Malaaq**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `0c70313cda12538135656d4571b8a8329ef21dff`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `5c5115359e3a5964ccce2cdf1dea431e7bc9eee7`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -21,8 +21,11 @@ Récompenses de base : 15/40/100/150 PO, +50 victoire sans PV perdus, primes de 
 ## V0.7.1 — installation artistique
 Les 11 portraits du lot 2 sont intégrés (Artus à Gaelan), dont 3 ajouts : Escanor, Yder, Gaelan. Nim, Pell et Brassons remplacés par leurs corrections validées. Les six fichiers WebP 504 × 768 qualité 90 ont été contrôlés visuellement en local, SHA Git, correspondances et cache PWA vérifiés. 28 portraits intégrés, 284 restants. Cache `toril-pwa-v0701-portraits`. Aucun changement des mécaniques, ni des autres portraits. Déploiement Pages et affichage réel sur téléphone à confirmer. Pack ZIP de 14 portraits (lot 2 + 3 corrections) livré ; cinq WebP du lot déjà intégré sont des conversions locales du même original validé et diffèrent en empreinte des fichiers GitHub, laissés inchangés.
 
+## V0.7.2 — Bazaar de Malaaq
+V0.7.2 — Bazaar de Malaaq : navigation Bazaar (bouton lampe seul, retour Bazaar des personnages), icône poudre HUD, 11 niveaux illustrés (vide à pleine), scène zakharienne et 6 images d’apparition. Frottement tactile réel (déplacement du doigt, pas maintien immobile), réserve progressive visible sans débit avant confirmation ; arrêt au relâchement ou après 550 ms d’inactivité, ou au maximum. Minimum 12 PS, maximum 100 PS ; minimum remonté à 30/60/100 si les raretés basses sont épuisées, comme la protection historique. Interpolation linéaire entre les distributions 12/30/60/100 PS de V0.7.0, exclusion et renormalisation des raretés épuisées ; aucun doublon. Annulation conserve la poudre ; confirmation débite et recrute une seule fois, restauration en mémoire si sauvegarde impossible. Alternative clavier Espace/Entrée. Animation d’apparition de durée croissante, réduction des mouvements respectée. Les gains PS et l’économie de combat restent inchangés. Quatre nouveaux WebP : ui-malaaq-lamp.webp, ui-malaaq-stage.webp (atlas 6 scènes), ui-malaaq-powder-levels.webp (atlas 11 quantités), ui-malaaq-powder.webp. Visuels dérivés des générations de la conversation ; niveaux de bol légèrement différents (planche générée), réduction de saturation et retouche localisée du niveau vide. Tests : syntaxe de tous les scripts et SW, 56 384 combinaisons dose/disponibilité avec invariants et progression des probabilités cumulées, 11 scénarios fonctionnels en DOM simulé ; aucun test navigateur tactile réel. Cache toril-pwa-v0702-malaaq. 28 portraits intégrés inchangés, 284 restants. Installation dans GitHub demandée par le joueur ; validation visuelle finale sur son téléphone à faire.
+
 ## Prochaine étape
-Déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
+Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
 
 ## Reprise
 Lire les cinq références et le catalogue actuel, vérifier le HEAD et la version de jeu ; sources officielles d’abord, respect des validations et des originaux, continuité et registre actualisés à chaque décision.

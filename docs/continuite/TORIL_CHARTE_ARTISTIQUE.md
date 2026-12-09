@@ -32,3 +32,6 @@ Lieu identifiable et compatible avec la géographie et l’architecture officiel
 3. Générer une seule image. Contrôler anatomie, expression, composition et ratio. Corriger si nécessaire. Ne pas déclarer une image réussie si elle contredit les consignes.
 4. Attendre « Validé » ; conserver exactement la version choisie et son identifiant de fichier, mettre le registre à jour immédiatement. Ne pas compter les essais rejetés.
 5. En fin de lot : WebP, noms corrects, vérifier visuellement les conversions, transférer fichiers et correspondances, préserver les autres assets et sauvegardes. Vérifier empreintes, version, service worker, déploiement et si possible affichage réel. Un fichier référencé mais absent n’est pas intégré ; un déploiement réussi n’est pas un test sur téléphone.
+
+## Bazaar de Malaaq
+Ambiance de Zakhara : lampes ouvragées en or et saphir, étoffes, arches, lumière chaude, magie bleutée. Poudre brillante bleu saphir, saturation modérée ; les illustrations de quantité doivent rester lisibles et cohérentes. Animation de la lampe et apparition du djinn sans clignotements agressifs ; alternative de mouvement réduit. Les ressources d’interface ne sont pas des portraits et n’utilisent pas obligatoirement le format 504 × 768. Ne modifier aucun portrait validé lors des refontes d’interface.
