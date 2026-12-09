@@ -1226,7 +1226,7 @@ function torilMPPublic(s) {
   const status=board.querySelector('.mp-network-status');if(status)status.hidden=!paused;
   const retry=board.querySelector('.mp-retry');if(retry)retry.hidden=mp.status!=='reconnecting';
   const notice=board.querySelector('.mp-network-message');if(notice){const msg=mp.status==='departed'?'Ton adversaire a quitté le combat.':mp.status==='leaving'?'Fermeture du salon…':'Liaison interrompue · reprise automatique';if(notice.textContent!==msg)notice.textContent=msg;}
-  const controls=board.querySelector('.mp-controls');if(controls)controls.inert=paused&&!mp.view?.g.ended;
+  const controls=board.querySelector('.mp-controls');if(controls)controls.inert=(paused||mp.waiting)&&!mp.view?.g.ended;
   return true;
  }
  const repaint=(networkOnly=false)=>{if(screen!=='multiplayer')return;if(networkOnly&&syncConnection())return;render();syncConnection()};
@@ -1444,11 +1444,11 @@ function torilMPPublic(s) {
   }else{
    const end=v.stage==='end';middle='<h3 class="'+(l.winner===i?'good':'bad')+'">'+(end?(me.hp>op.hp?'Victoire':me.hp<op.hp?'Défaite':'Match nul'):(l.winner===i?'Duel remporté':'Duel perdu'))+'</h3><div class="mp-versus"><span>'+esc(l.names[i])+'<br>'+l.attacks[i]+' ATQ · '+l.moves[i]+' énergie</span><b>⚔</b><span>'+esc(l.names[j])+'<br>'+l.attacks[j]+' ATQ · '+l.moves[j]+' énergie</span></div><p>'+l.dmg+' dégâts directs · '+esc(l.names[l.winner])+' remporte le duel.</p>';
    if(end)controls='<p>Combat amical terminé · aucune récompense.</p><button class="primary" onclick="torilMP.leave()">Nouveau salon</button>';
-   else if(g.pendingBlockade?.includes(i))controls='<p>Blocus de Luskan : choisis une carte adverse à retenir jusqu’au dernier duel.</p>'+blockTargets(g,i).map(c=>'<button '+(mp.waiting?'disabled':'')+' onclick="torilMP.block(\''+c.id+'\')">'+esc(c.name)+'</button>').join('');
+   else if(g.pendingBlockade?.includes(i))controls='<p>Blocus de Luskan : choisis une carte adverse à retenir jusqu’au dernier duel.</p>'+blockTargets(g,i).map(c=>'<button '+''+' onclick="torilMP.block(\''+c.id+'\')">'+esc(c.name)+'</button>').join('');
    else if(g.pendingBlockade?.length)controls='<p>En attente du choix de blocus adverse.</p>';
-   else controls='<button class="primary" '+(v.ready[i]||mp.waiting?'disabled':'')+' onclick="torilMP.ready()">'+(v.ready[i]?'En attente de l’adversaire':'Duel suivant')+'</button>';
+   else controls='<button class="primary" '+(v.ready[i]?'disabled':'')+' onclick="torilMP.ready()">'+(v.ready[i]?'En attente de l’adversaire':'Duel suivant')+'</button>';
   }
-  return '<div class="mp-match'+(!connected()?' mp-paused':'')+'"><div class="mp-heading"><strong>Multijoueur · '+esc(F[g.arena].arena||F[g.arena].name)+'</strong><button onclick="torilMP.leave()">Quitter</button></div><p class="hint">Duel '+Math.min(4,g.round+(v.stage==='choose'||v.stage==='veto'?1:0))+' / 4 · <span class="mp-connection">'+connectionText()+'</span></p><div class="scoreboard">'+score(i)+score(j)+'</div>'+hand(j)+'<div class="panel mp-stage">'+middle+'</div>'+hand(i)+'<div class="mp-controls" '+(!connected()&&!g.ended?'inert':'')+'>'+controls+'</div>'+'<div class="mp-network-status" role="status" '+(connected()?'hidden':'')+'><span class="mp-network-message">'+(mp.status==='departed'?'Ton adversaire a quitté le combat.':'Liaison interrompue · reprise automatique')+'</span><button type="button" class="mp-retry" '+(mp.status==='reconnecting'?'':'hidden')+' onclick="torilMP.retry()">Réessayer</button></div>'+(connected()&&mp.message?'<p role="alert">'+esc(mp.message)+'</p>':'')+g.log.slice().reverse().map(chronicle).join('')+'</div>';
+  return '<div class="mp-match'+(!connected()?' mp-paused':'')+'"><div class="mp-heading"><strong>Multijoueur · '+esc(F[g.arena].arena||F[g.arena].name)+'</strong><button onclick="torilMP.leave()">Quitter</button></div><p class="hint">Duel '+Math.min(4,g.round+(v.stage==='choose'||v.stage==='veto'?1:0))+' / 4 · <span class="mp-connection">'+connectionText()+'</span></p><div class="scoreboard">'+score(i)+score(j)+'</div>'+hand(j)+'<div class="panel mp-stage">'+middle+'</div>'+hand(i)+'<div class="mp-controls" '+((!connected()||mp.waiting)&&!g.ended?'inert':'')+'>'+controls+'</div>'+'<div class="mp-network-status" role="status" '+(connected()?'hidden':'')+'><span class="mp-network-message">'+(mp.status==='departed'?'Ton adversaire a quitté le combat.':'Liaison interrompue · reprise automatique')+'</span><button type="button" class="mp-retry" '+(mp.status==='reconnecting'?'':'hidden')+' onclick="torilMP.retry()">Réessayer</button></div>'+(connected()&&mp.message?'<p role="alert">'+esc(mp.message)+'</p>':'')+g.log.slice().reverse().map(chronicle).join('')+'</div>';
  }
  function page(){
   if(mp.view)return matchPage();
@@ -1459,7 +1459,7 @@ function torilMPPublic(s) {
  }
  async function leave(){
   if(mp.view&&!mp.view.g.ended){const owner=mp;if(!await torilConfirm('Quitter le salon','Le duel amical sera interrompu pour les deux joueurs.','Quitter')||mp!==owner)return;}
-  const owner=mp;owner.status='leaving';clearTimeout(owner.retry);owner.retry=null;
+  const owner=mp;owner.status='leaving';clearTimeout(owner.retry);owner.retry=null;repaint(true);
   try{if(owner.authenticated&&owner.conn?.open){send({type:'leave'});await new Promise(resolve=>setTimeout(resolve,500))}}catch(_){}
   if(mp===owner){cleanup();repaint()}
  }
