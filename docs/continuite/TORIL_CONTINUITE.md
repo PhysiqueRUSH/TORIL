@@ -1,13 +1,13 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.8.7 — portrait d’Arledrian intégré**.
+Dernière vérification : 9 décembre 2026. **V0.8.8 — Gaelan Bayle et encyclopédie**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 31 portraits présents et associés aux cartes ; 281 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
+312 cartes, 31 factions ; 79 communes, 67 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 31 portraits présents et associés aux cartes ; 281 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
 
 ## Références
-- `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` et catalogue vivant `index.html` font foi pour la mécanique ; données historiques préservées.
+- `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` est historique ; les entrées de version ultérieures et le catalogue vivant `index.html` font foi pour les changements récents.
 - `TORIL_CHARTE_ARTISTIQUE.md` : consignes obligatoires.
 - `TORIL_REGISTRE_PORTRAITS.json` : suivi des originaux validés, dimensions et empreintes des fichiers intégrés.
 - `TORIL_JOURNAL_DECISIONS.md` : décisions datées.
@@ -77,6 +77,9 @@ V0.8.2 — Combats Passés, demande joueur : suppression des cadres Profil, Chro
 
 ## V0.8.7 — portrait d’Arledrian
 9 décembre 2026 — V0.8.7 : dernière illustration d’Arledrian 07-08 validée puis intégrée sur demande expresse. Elfe mince aux cheveux blond cendré mi-longs, oreilles pointues, visage anguleux et regard rusé ; manteau bleu sombre sur cuir, présentant un bijou ovale serti d’une pierre bleue à un client partiellement vu de dos, un compartiment de marchandises ouvert devant lui. Intérieur de commerce discret à Athkatla, balance, coffrets, fioles, livres et lumière de fenêtre. Dernière version validée, sans lunettes ; accessoires et traits physiques interprétatifs. WebP 504 × 768 qualité 90 déjà présent sur main ; fichier local décodé, empreinte Git 4cedbe93324604873a54a97099b41be216d9beac identique au dépôt. Association MANUAL_PORTRAITS et pré-cache ajoutés, fichier inchangé. Syntaxe des scripts et du SW, rendu simulé de portraitArt, comparaison exacte du code hors association/version/cache vérifiés. 31 portraits intégrés, 281 à créer ou vérifier. Biographie, talent, statistiques, autres cartes, sauvegardes et portraits inchangés. Cache toril-pwa-v0807-arledrian-portrait. Déploiement Pages et rendu Android à confirmer. Prochain personnage : Brega 07-09.
+
+## V0.8.8 — Gaelan Bayle et encyclopédie
+9 décembre 2026 — V0.8.8 : Gaelan Bayle (07-04) promu de Commun à Peu commun sur demande du joueur. Prix 320 → 1 025 PO selon le barème de rareté et efficacité indicative existante (56 ; base 800 × (0,6 + 1,2 × 0,56), arrondi à 25). Prime de prestige 5 → 9 PO (27 pour duel gagné dans un combat victorieux, avant éventuels plafonnement et multiplicateurs). Pouvoir 5, Létalité 3, talent Prix du passage, bonus, divinité et efficacité inchangés : rareté indépendante de la puissance. Répartition 79 communs, 67 peu communs, 54 rares, 44 épiques, 36 légendaires, 32 mythiques ; 312 cartes. Les filtres, couleurs, prix et pools Malaaq utilisent le catalogue courant ; aucun remplacement ni réinitialisation de carte possédée. Encyclopédie : titre de faction et région sur lignes séparées, hiérarchie Sherwood, nom or clair, région plus petite gris doux avec libellé or discret, espacement et repli natif conservés. CSS limité à l’encyclopédie. Tests de syntaxe des 4 scripts et SW, comparaison du catalogue et du code hors changements ciblés, rendu simulé des 31 en-têtes et 312 liens, calcul du prestige et des quotas vérifiés. Portraits inchangés, 31 intégrés, 281 à créer. Cache toril-pwa-v0808-gaelan-encyclopedia. Déploiement Pages et rendu Android non vérifiés.
 
 ## Prochaine étape
 Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook intégrée ; Ama 07-07 intégrée. Arledrian 07-08 intégré. Prochain portrait : Brega 07-09. Ne pas régénérer les 31 portraits intégrés ou validés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.

@@ -2340,6 +2340,20 @@
             "commit": "0c70313cda12538135656d4571b8a8329ef21dff",
             "fichier": "portrait-07-04.webp",
             "gitBlobSHA": "18573ec849c4ae453bde1f8a7a6982f6100a51f9"
+          },
+          "jeu_v0808": {
+            "rarete": "Peu commun",
+            "pouvoir": 5,
+            "letalite": 3,
+            "prixPO": 1025,
+            "efficaciteIndicative": 56,
+            "talent": {
+              "nom": "Prix du passage",
+              "effet": "Si vous n’investissez aucun point d’énergie, vous récupérez 1 point d’énergie (maximum de 15).",
+              "rules": "m=0:e1"
+            },
+            "divinite": "Waukeen",
+            "note": "Rareté promue à la demande du joueur ; efficacité, talent et statistiques inchangés."
           }
         },
         {

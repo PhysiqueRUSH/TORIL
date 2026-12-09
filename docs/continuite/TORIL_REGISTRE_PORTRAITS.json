@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "version": "0.8.7",
-  "commitVerifie": "2905d4b622352806cde61e87440816be45ecc52c",
+  "version": "0.8.8",
+  "commitVerifie": "64de9912a305813fcbaf3ea2117ef6be69cccb6d",
   "total": 312,
   "integresDepot": 31,
   "aCreerOuVerifier": 281,
@@ -899,7 +899,7 @@
       "id": "07-04",
       "nom": "Gaelan Bayle",
       "faction": "Voleurs de l'Ombre",
-      "rarete": "Commun",
+      "rarete": "Peu commun",
       "statut": "integre_depot",
       "fichier": "portrait-07-04.webp",
       "validation": "Utilisateur, 2026-12-09",
