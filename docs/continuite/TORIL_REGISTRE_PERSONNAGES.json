@@ -1800,7 +1800,9 @@
               "rules": "m>=5:l2"
             },
             "divinite": "Shar"
-          }
+          },
+          "portraitValideTORIL": "Prince shadovar massif en contre-plongée, casque à cornes métalliques, yeux rouge cuivré, armure noire aux reflets violets, cape pourpre, tabard noir, grande épée et magie d’ombre avec éclats de verre noir, reflet surnaturel, créature aberrante évoquant un phaerimm en arrière-plan, ruines néthériennes. Scène et détails interprétatifs validés artistiquement ; morphologie du phaerimm non certifiée.",
+          "originalPortraitLibraryId": "libfile_54ad20eecf808191aa790c5559007e49"
         },
         {
           "id": "05-09",
