@@ -39,3 +39,5 @@ Ambiance de Zakhara : lampes ouvragées en or et saphir, étoffes, arches, lumi�
 V0.7.5 : écran Malaaq sans texte explicatif permanent, scène entière visible autant que le viewport le permet, solde et offrande chiffrés, retour et boutons de confirmation uniquement. Coupes de poudre détourées sur véritable canal alpha ; aucune plaque de fond dans l’atlas.
 
 V0.7.6 : la planche transparente des coupes utilise le chemin versionné ui-malaaq-powder-transparent-v076.webp pour éviter la réutilisation d'une image opaque mise en cache. Le titre du Bazaar occupe une seule ligne et sa taille s'ajuste à la largeur réellement disponible.
+
+V0.7.7 : les onze coupes de poudre doivent être découpées individuellement avant assemblage dans des cellules identiques, avec des marges alpha libres de fragments voisins. Atlas actif : ui-malaaq-powder-transparent-v077.webp.
