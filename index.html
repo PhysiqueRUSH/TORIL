@@ -1256,11 +1256,11 @@ function torilMPPublic(s) {
   navigator.wakeLock.request('screen').then(lock=>{if(mp!==o||o.status!=='match'){lock.release().catch(()=>{});return}o.wake=lock;lock.addEventListener('release',()=>{if(o.wake===lock)o.wake=null})}).catch(()=>{});
  }
  function schedule(owner,ms=2000){
-  if(mp!==owner||owner.status==='idle'||owner.retry)return;
+  if(mp!==owner||['idle','leaving'].includes(owner.status)||owner.retry)return;
   owner.retry=setTimeout(()=>{owner.retry=null;if(mp===owner)recover(owner)},ms);
  }
  function lost(conn,msg){
-  const o=mp;if(conn&&o.conn!==conn)return;
+  const o=mp;if(o.status==='leaving'||conn&&o.conn!==conn)return;
   if(!inGame()){fail(msg);return}
   clearTimeout(o.timer);o.timer=null;o.conn=null;o.authenticated=false;o.waiting=false;
   o.status='reconnecting';o.message=msg+' Reconnexion automatique…';
@@ -1319,7 +1319,7 @@ function torilMPPublic(s) {
  }
  const opts={debug:0,secure:true,config:{iceServers:[{urls:'stun:stun.l.google.com:19302'}]}};
  function recover(owner){
-  if(mp!==owner)return;
+  if(mp!==owner||owner.status==='leaving')return;
   const p=owner.peer;
   if(!p||p.destroyed){if(!owner.peerStarting)startPeer(owner);return;}
   if(p.disconnected){
@@ -1345,7 +1345,7 @@ function torilMPPublic(s) {
    if(owner.role===0&&!owner.conn&&!inGame()){owner.status='room';repaint()}
    else recover(owner);
   });
-  p.on('error',e=>{if(!current())return;clearTimeout(startup);owner.peerStarting=false;
+  p.on('error',e=>{if(!current()||owner.status==='leaving')return;clearTimeout(startup);owner.peerStarting=false;
    if(inGame()){
     if(owner.conn?.open&&owner.authenticated&&owner.status==='match'){if(p.disconnected)schedule(owner,3000);return;}
     if(owner.conn)lost(owner.conn,'Réseau temporairement indisponible.');else schedule(owner,3000);
@@ -1444,7 +1444,9 @@ function torilMPPublic(s) {
  }
  async function leave(){
   if(mp.view&&!mp.view.g.ended){const owner=mp;if(!await torilConfirm('Quitter le salon','Le duel amical sera interrompu pour les deux joueurs.','Quitter')||mp!==owner)return;}
-  try{if(mp.authenticated&&mp.conn?.open)send({type:'leave'})}catch(_){}cleanup();repaint();
+  const owner=mp;owner.status='leaving';clearTimeout(owner.retry);owner.retry=null;
+  try{if(owner.authenticated&&owner.conn?.open){send({type:'leave'});await new Promise(resolve=>setTimeout(resolve,500))}}catch(_){}
+  if(mp===owner){cleanup();repaint()}
  }
  window.torilMP={retry:()=>{if(mp.status==='reconnecting'){clearTimeout(mp.retry);mp.retry=null;recover(mp)}},host:()=>connect(0,''),join:()=>connect(1,(document.getElementById('mp-code')?.value||'').trim().toUpperCase()),leave,info:cardInfo,select,energy:bidChange,bid:d=>bidChange(mp.bid+d),favor:chooseFavor,attack:()=>{if(canMove()&&mp.selected)act({kind:'move',id:mp.selected,bid:mp.bid,favor:mp.favor})},veto:refuse=>act({kind:'veto',refuse}),block:id=>act({kind:'block',id}),ready:()=>act({kind:'ready'})};
  const oldList=listPage;listPage=function(){return screen==='multiplayer'?page():oldList()};
