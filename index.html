@@ -1268,7 +1268,7 @@ function torilMPPublic(s) {
      clearTimeout(mp.timer);mp.status='match';applyView(data.view);return;
     }
     if(data.type==='action'&&mp.role===0&&mp.session){
-     try{if(data.seq!==mp.session.seq)throw Error('État périmé, réessaie.');dispatch(1,data.action)}catch(e){send({type:'rejected',message:String(e.message).slice(0,200)});}
+     try{if(data.seq!==mp.session.seq&&!['ready','block'].includes(data.action?.kind))throw Error('État périmé, réessaie.');dispatch(1,data.action)}catch(e){send({type:'rejected',message:String(e.message).slice(0,200)});}
      return;
     }
     if(data.type==='rejected'&&mp.role===1){mp.waiting=false;notify(String(data.message).slice(0,200));return;}
@@ -1324,7 +1324,7 @@ function torilMPPublic(s) {
   const v=mp.view,s=v.g.s[i],me=i===mp.role;
   return '<section class="handzone"><div class="handlabel"><span>'+(me?'Toi':'Adversaire')+'</span><span class="hint">'+(v.cards[i]?'Carte engagée':'')+'</span></div><div class="handrow">'+s.hand.map(c=>{
    const f=F[c.f],used=s.used.some(k=>k.id===c.id),chosen=v.cards[i]===c.id||(me&&mp.selected===c.id),blocked=v.g.round<3&&s.blockedUntilLast===c.id;
-   return '<div class="duelcard '+(used?'spent ':'')+(chosen?'chosen':'')+'" role="button" tabindex="0" style="--fc:'+f.color+';--rar:'+RC[rarity(c)]+'" onclick="torilMP.info(\''+c.id+'\','+i+')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();this.click()}"><div class="duel-art card-face">'+torilCardFace(c,f)+'</div>'+(active(s,c)?'<span class="bonusdot">◆</span>':'')+(used?'<span class="playedmark">'+ico('check')+'</span>':'')+(blocked?'<span class="mp-blocked">Bloquée D4</span>':'')+'</div>';
+   return '<div class="duelcard '+(used?'spent ':'')+(chosen?'chosen':'')+'" role="button" tabindex="0" style="--fc:'+f.color+';--rar:'+RC[rarity(c)]+'" onclick="torilMP.info(\''+c.id+'\','+i+')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();this.click()}"><div class="duel-art card-face">'+torilCardFace(c,f)+'</div>'+(!TORIL_ART?'<div class="duelname">'+esc(c.name)+'</div><div class="duelstats"><span class="power">'+c.p+'</span> <span class="lethal">'+c.l+'</span></div>':'')+(active(s,c)?'<span class="bonusdot">◆</span>':'')+(used?'<span class="playedmark">'+ico('check')+'</span>':'')+(blocked?'<span class="mp-blocked">Bloquée D4</span>':'')+'</div>';
   }).join('')+'</div></section>';
  }
  function score(i){
