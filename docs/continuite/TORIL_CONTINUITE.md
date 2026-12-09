@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.4 — Bazaar de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.5 — Bazaar de Malaaq**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `82519cedf1a12fff32785822f2d0668a0c9779ea`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `7f073c68f1bc5d95fa9e9d3eb168d88d2a43749e`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -29,6 +29,9 @@ V0.7.3 — retour téléphone du 9 décembre : la lampe visible occupe approxima
 
 ## V0.7.4 — lampe toujours interactive
 V0.7.4 — retour téléphone : la lampe ne réagissait pas en dessous du minimum car le bouton tactile était désactivé et les gestionnaires refusaient tout frottement. Correction : geste toujours possible en phase d’attente, y compris sans poudre ; aperçu gratuit avec halo pendant le frottement et apparition de Malaaq au relâchement, message exact sur le manque de poudre, sans débit ni recrutement. Si l’offrande est accessible, parcours normal inchangé ; minimum dynamique 12/30/60/100 PS, maximum 100 PS et probabilités inchangés. Gestion du pointeur tactile élargie. Tests syntaxe et 12 assertions simulées réussis (aperçu gratuit, toucher, absence de débit/recrutement, confirmation payante, protection fin de collection). Affichage réel sur téléphone et Pages restent à confirmer. Cache toril-pwa-v0704-malaaq-preview. Aucun asset, portrait, sauvegarde ou mécanisme de combat modifié.
+
+## V0.7.5 — geste et écran compact
+V0.7.5 — demande du joueur : suppression de l’aperçu gratuit et des consignes écrites. Lampe inactive si stock insuffisant ; verrou et minimum chiffré seulement. Seuls les balayages horizontaux dans la zone de lampe (16–92 % x, 28–50 % y) comptent ; au moins trois traversées alternées d’au moins 24 % de la zone, sur au moins 650 ms, avant consommation progressive. Un toucher, une seule traversée ou un geste vertical ne déclenche rien. Fin au relâchement/750 ms d’inactivité/stock maximal ; pas d’apparition en dessous du minimum. Minimum 4 PS (100 % Commun), interpolation linéaire jusqu’aux probabilités historiques à 12 PS, autres points 30/60/100 préservés ; si communs épuisés, minimum 12, puis 30/60/100. Poudre réservée jusqu’à confirmation, aucun doublon. Écran Malaaq en flex dimensionné à 100dvh, scène adaptative, confirmation/révélation superposées, retour et soldes conservés, bouton lampe du Bazaar agrandi, titre sur une ligne. Planche 11 niveaux WebP RGBA 2574×186, SHA 4d70a396c2508dfcdc2483d8a4388aa343776030, fond transparent vérifié localement et remplacé. Cache v0705. 14 assertions simulées et 61504 combinaisons de probabilités ; syntaxe vérifiée. Rendu et tactile réel à tester sur téléphone. Aucun portrait ni gain de combat modifié.
 
 ## Prochaine étape
 Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.

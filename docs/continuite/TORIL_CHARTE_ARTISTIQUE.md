@@ -35,3 +35,5 @@ Lieu identifiable et compatible avec la géographie et l’architecture officiel
 
 ## Bazaar de Malaaq
 Ambiance de Zakhara : lampes ouvragées en or et saphir, étoffes, arches, lumière chaude, magie bleutée. Poudre brillante bleu saphir, saturation modérée ; les illustrations de quantité doivent rester lisibles et cohérentes. Animation de la lampe et apparition du djinn sans clignotements agressifs ; alternative de mouvement réduit. Les ressources d’interface ne sont pas des portraits et n’utilisent pas obligatoirement le format 504 × 768. Ne modifier aucun portrait validé lors des refontes d’interface.
+
+V0.7.5 : écran Malaaq sans texte explicatif permanent, scène entière visible autant que le viewport le permet, solde et offrande chiffrés, retour et boutons de confirmation uniquement. Coupes de poudre détourées sur véritable canal alpha ; aucune plaque de fond dans l’atlas.
