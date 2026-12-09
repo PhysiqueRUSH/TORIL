@@ -999,7 +999,7 @@ const priorListArt=listPage;
 listPage=function(){
  if(screen==='encyclopedia')return '<h1>'+ico('encyclopedia')+' Encyclopédie</h1><p>'+CARDS.length+' personnages · '+DATA.length+' factions</p>'+(TORIL_ART?'<img class="card-back-preview" src="./ui-card-back.webp" alt="Dos des cartes TORIL">':'')+DATA.map(f=>'<details class="panel encyclopedia-faction"><summary><span class="encyclopedia-heading"><span class="encyclopedia-name">'+esc(f.name)+'</span><span class="encyclopedia-region"><span class="encyclopedia-region-label">Région</span><span>'+esc(f.region)+'</span></span></span></summary><p>'+esc(f.bonus)+' — '+esc(f.rule)+'</p><div class="toril-sublist">'+f.cards.map(c=>'<button onclick="detail(\''+c.id+'\')">'+esc(c.name)+'</button>').join('')+'</div></details>').join('');
  if(screen==='multiplayer')return '<h1>'+ico('multiplayer')+' Multijoueur</h1><div class="panel">Le mode local entre deux téléphones est prévu mais pas encore disponible.</div><button onclick="go(\'battle\')">Combat contre l’ordinateur</button>';
- if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div><div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.8.11 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
+ if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div><div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.8.12 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
  if(screen==='history')return torilHistoryPageHTML();if(screen==='deck'||screen==='collection')return torilDeckPage();if(screen==='shop')return malaaqShop();return priorListArt();
 };
 async function torilLoadArt(){try{const r=await fetch('./ui-ready.json',{cache:'no-cache'});if(!r.ok)return;const pack=await r.json();if(pack.version!=='0.6.0'||!Array.isArray(pack.assets)||pack.assets.length!==39)return;const checks=await Promise.all(pack.assets.map(path=>new Promise(resolve=>{if(!/^ui-[a-z-]+\.webp$/.test(path)){resolve(false);return}const img=new Image();img.onload=()=>resolve(true);img.onerror=()=>resolve(false);img.src='./'+path})));if(checks.some(x=>!x))return;TORIL_ART=true;document.documentElement.classList.add('toril-ui');if(!game)render()}catch(e){console.warn('Pack graphique TORIL non installé',e)}}
@@ -1211,16 +1211,16 @@ function torilMPPublic(s) {
 }
 (function torilMPInstall(reduce, publicState) {
  const E={by:BY,duel,playableCards,mookOffer,mookDecide,resolveBlockade,cost:FAVOR_COST};
- const VERSION='toril-lan-2';
+ const VERSION='toril-lan-3';
  const signature=JSON.stringify(DATA.map(f=>[f.id,f.rules,f.cards.map(c=>[c.id,c.p,c.l,c.rules,c.deity,c.name])]));
  let fingerprint=2166136261;for(let i=0;i<signature.length;i++)fingerprint=Math.imul(fingerprint^signature.charCodeAt(i),16777619)>>>0;
- const fresh=()=>({peer:null,conn:null,role:null,code:'',status:'idle',message:'',session:null,view:null,selected:null,bid:0,favor:false,waiting:false,timer:null,remoteDeck:null,ownDeck:null,request:0});
+ const fresh=()=>({peer:null,conn:null,role:null,code:'',status:'idle',message:'',session:null,view:null,selected:null,bid:0,favor:false,waiting:false,timer:null,remoteDeck:null,ownDeck:null,request:0,retry:null,heartbeat:null,lastSeen:0,token:null,authenticated:false,peerStarting:false,wake:null,signalRetry:0});
  let mp=fresh(),loader=null;
  const repaint=()=>{if(screen==='multiplayer')render()};
  const validDeck=d=>Array.isArray(d)&&d.length>=10&&d.length<=CARDS.length&&new Set(d).size===d.length&&d.every(id=>typeof id==='string'&&Object.hasOwn(BY,id));
  const ownDeck=()=>state.deck.filter(id=>state.owned.includes(id)&&Object.hasOwn(BY,id));
  const send=(o)=>{if(!mp.conn?.open)throw Error('Connexion interrompue.');mp.conn.send({...o,v:VERSION,fp:fingerprint});};
- const cleanup=()=>{const old=mp;mp=fresh();clearTimeout(old.timer);try{old.conn?.close()}catch(_){}try{old.peer?.destroy()}catch(_){}};
+ const cleanup=()=>{const old=mp;mp=fresh();clearTimeout(old.timer);clearTimeout(old.retry);clearInterval(old.heartbeat);try{old.wake?.release()?.catch(()=>{})}catch(_){}try{old.conn?.close()}catch(_){}try{old.peer?.destroy()}catch(_){}};
  const fail=msg=>{cleanup();mp.message=msg;repaint()};
  const notify=(msg)=>{mp.message=msg;repaint()};
  const loadPeer=()=>{if(window.Peer)return Promise.resolve();if(loader)return loader;loader=new Promise((resolve,reject)=>{
@@ -1230,15 +1230,15 @@ function torilMPPublic(s) {
   el.onerror=()=>{clearTimeout(timer);el.remove();reject(Error('Impossible de charger le service de connexion.'))};document.head.appendChild(el);
  }).catch(e=>{loader=null;throw e});return loader;};
  const roomCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(10)),b=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[b%32]).join('');
- function applyView(v){
+ function applyView(v,force=false){
   const before=mp.view;
-  if(!v||!Number.isInteger(v.seq)||v.seq<=(before?.seq??-1))return;
+  if(!v||!Number.isInteger(v.seq)||v.seq<(before?.seq??-1)||(!force&&v.seq===(before?.seq??-1)))return;
   mp.view=v;mp.waiting=false;mp.message='';
   if(!before||before.g.round!==v.g.round||before.stage!==v.stage||before.cards[mp.role]!==v.cards[mp.role]){mp.selected=null;mp.bid=0;mp.favor=false;}
   repaint();
  }
  function broadcast(){
-  const v=publicState(mp.session);send({type:'state',view:v});applyView(JSON.parse(JSON.stringify(v)));
+  const v=publicState(mp.session);applyView(JSON.parse(JSON.stringify(v)),true);try{send({type:'state',view:v})}catch(e){lost(mp.conn,'Envoi interrompu.')}
  }
  function dispatch(i,action){
   // Apply on a copy: an invalid message must never partly change the authoritative match.
@@ -1250,57 +1250,140 @@ function torilMPPublic(s) {
   const g=makeGame(mp.ownDeck.map(id=>BY[id]),mp.remoteDeck.map(id=>BY[id]));g.local=true;
   mp.session={g,stage:'choose',moves:[null,null],ready:[false,false],seq:0};mp.status='match';broadcast();
  }
+ function inGame(){return !!(mp.session||mp.view||mp.remoteDeck&&mp.token)}
+ function wake(){
+  const o=mp;if(!navigator.wakeLock||document.hidden||o.wake||o.status!=='match')return;
+  navigator.wakeLock.request('screen').then(lock=>{if(mp!==o||o.status!=='match'){lock.release().catch(()=>{});return}o.wake=lock;lock.addEventListener('release',()=>{if(o.wake===lock)o.wake=null})}).catch(()=>{});
+ }
+ function schedule(owner,ms=2000){
+  if(mp!==owner||owner.status==='idle'||owner.retry)return;
+  owner.retry=setTimeout(()=>{owner.retry=null;if(mp===owner)recover(owner)},ms);
+ }
+ function lost(conn,msg){
+  const o=mp;if(conn&&o.conn!==conn)return;
+  if(!inGame()){fail(msg);return}
+  clearTimeout(o.timer);o.timer=null;o.conn=null;o.authenticated=false;o.waiting=false;
+  o.status='reconnecting';o.message=msg+' Reconnexion automatique…';
+  try{conn?.close()}catch(_){}
+  repaint();schedule(o,800);
+ }
+ function restored(){
+  clearTimeout(mp.timer);mp.timer=null;mp.authenticated=true;mp.lastSeen=Date.now();
+  mp.status='match';mp.waiting=false;mp.message='';wake();repaint();
+ }
  function attach(conn,owner){
   if(mp!==owner||mp.conn){conn.close();return;}
-  mp.conn=conn;mp.status='connecting';clearTimeout(mp.timer);
-  mp.timer=setTimeout(()=>{if(mp===owner&&mp.status==='connecting')fail('Connexion impossible. Vérifiez le Wi-Fi et réessayez.')},25000);
-  conn.on('open',()=>{if(mp!==owner)return;clearTimeout(mp.timer);mp.timer=setTimeout(()=>{if(mp===owner&&mp.status==='connecting')fail('L’autre téléphone ne répond pas ou utilise une ancienne version.')},15000);try{send({type:'hello',deck:mp.ownDeck});repaint()}catch(e){fail(e.message)}});
+  mp.conn=conn;mp.authenticated=false;mp.status=inGame()?'reconnecting':'connecting';clearTimeout(mp.timer);
+  const current=()=>mp===owner&&owner.conn===conn;
+  mp.timer=setTimeout(()=>{if(current())lost(conn,'La liaison ne répond pas.')},25000);
+  conn.on('open',()=>{if(!current())return;try{
+   if(mp.role===1)send({type:'hello',deck:mp.ownDeck,token:mp.token});
+   repaint();
+  }catch(e){lost(conn,e.message)}});
   conn.on('data',data=>{
-   if(mp!==owner)return;
+   if(!current())return;
    try{
-    if(!data||typeof data!=='object'||data.v!==VERSION||data.fp!==fingerprint){try{send({type:'incompatible'})}catch(_){}fail('Versions incompatibles. Actualisez TORIL sur les deux téléphones.');return;}
-    if(data.type==='incompatible'){fail('Versions incompatibles. Actualisez TORIL sur les deux téléphones.');return;}
-    if(data.type==='hello'&&mp.status==='connecting'&&!mp.remoteDeck){
-     if(!validDeck(data.deck)){fail('Le deck adverse est invalide.');return;}
-     mp.remoteDeck=data.deck; if(mp.role===0){clearTimeout(mp.timer);begin()}return;
+    if(!data||typeof data!=='object'||data.v!==VERSION||data.fp!==fingerprint){try{send({type:'incompatible'})}catch(_){}if(inGame())lost(conn,'Version incompatible.');else fail('Versions incompatibles. Actualisez TORIL sur les deux téléphones.');return;}
+    if(data.type==='incompatible'){if(inGame())lost(conn,'Version incompatible.');else fail('Versions incompatibles. Actualisez TORIL sur les deux téléphones.');return;}
+    if(data.type==='hello'&&mp.role===0&&!mp.authenticated){
+     if(!validDeck(data.deck)||typeof data.token!=='string'||!/^[a-f0-9]{32}$/.test(data.token)||(mp.token&&mp.token!==data.token)){
+      if(inGame()){lost(conn,'Tentative de connexion refusée.');return}fail('Le deck ou le salon adverse est invalide.');return;
+     }
+     if(!mp.token)mp.token=data.token;
+     if(!mp.remoteDeck)mp.remoteDeck=data.deck;
+     send({type:'welcome',token:mp.token,deck:mp.ownDeck});restored();
+     if(!mp.session)begin();else broadcast();
+     return;
     }
+    if(data.type==='welcome'&&mp.role===1&&!mp.authenticated&&data.token===mp.token&&validDeck(data.deck)){
+     if(!mp.remoteDeck)mp.remoteDeck=data.deck;
+     mp.authenticated=true;mp.lastSeen=Date.now();return;
+    }
+    if(!mp.authenticated)return;
+    mp.lastSeen=Date.now();
+    if(data.type==='ping'){send({type:'pong'});return;}
+    if(data.type==='pong')return;
+    if(data.type==='leave'){fail('L’autre joueur a quitté volontairement la partie.');return;}
     if(data.type==='state'&&mp.role===1&&mp.remoteDeck){
-     clearTimeout(mp.timer);mp.status='match';applyView(data.view);return;
+     applyView(data.view,true);restored();return;
     }
-    if(data.type==='action'&&mp.role===0&&mp.session){
+    if(data.type==='action'&&mp.role===0&&mp.session&&mp.status==='match'){
      try{if(data.seq!==mp.session.seq&&!['ready','block'].includes(data.action?.kind))throw Error('État périmé, réessaie.');dispatch(1,data.action)}catch(e){send({type:'rejected',message:String(e.message).slice(0,200)});}
      return;
     }
     if(data.type==='rejected'&&mp.role===1){mp.waiting=false;notify(String(data.message).slice(0,200));return;}
-   }catch(e){fail('La partie a été interrompue : '+e.message)}
+   }catch(e){lost(conn,'Échange interrompu : '+e.message)}
   });
-  conn.on('close',()=>{if(mp===owner)fail('L’autre joueur a quitté la partie ou la connexion a été perdue.')});
-  conn.on('error',()=>{if(mp===owner)fail('Connexion directe interrompue. Relancez une partie.')});
+  conn.on('close',()=>{if(current())lost(conn,'Connexion perdue.')});
+  conn.on('error',()=>{if(current())lost(conn,'Connexion directe interrompue.')});
+ }
+ const opts={debug:0,secure:true,config:{iceServers:[{urls:'stun:stun.l.google.com:19302'}]}};
+ function recover(owner){
+  if(mp!==owner)return;
+  const p=owner.peer;
+  if(!p||p.destroyed){if(!owner.peerStarting)startPeer(owner);return;}
+  if(p.disconnected){
+   if(Date.now()-owner.signalRetry>4000){owner.signalRetry=Date.now();try{p.reconnect()}catch(_){}}
+   schedule(owner,5000);return;
+  }
+  if(!p.open){schedule(owner,3000);return}
+  if(owner.role===1&&!owner.conn){
+   try{attach(p.connect('toril-lan-'+owner.code,{reliable:true,serialization:'json'}),owner)}catch(e){schedule(owner,3000)}
+  }else if(owner.role===0&&!owner.conn&&inGame()){
+   owner.status='reconnecting';repaint();
+  }
+ }
+ function startPeer(owner){
+  if(mp!==owner||owner.peerStarting)return;
+  owner.peerStarting=true;
+  let p;
+  try{p=owner.role===0?new Peer('toril-lan-'+owner.code,opts):new Peer(opts);owner.peer=p;}catch(e){owner.peerStarting=false;if(inGame())schedule(owner,5000);else fail(e.message);return;}
+  const current=()=>mp===owner&&owner.peer===p;
+  const startup=setTimeout(()=>{if(current()&&owner.peerStarting){owner.peerStarting=false;owner.peer=null;try{p.destroy()}catch(_){}if(inGame())schedule(owner,3000);else fail('Service de mise en relation indisponible. Vérifiez Internet.')}},20000);
+  p.on('connection',c=>{if(!current()||owner.role!==0||owner.conn||!['room','reconnecting'].includes(owner.status)){c.close();return;}attach(c,owner);repaint()});
+  p.on('open',()=>{if(!current())return;clearTimeout(startup);owner.peerStarting=false;owner.signalRetry=0;
+   if(owner.role===0&&!owner.conn&&!inGame()){owner.status='room';repaint()}
+   else recover(owner);
+  });
+  p.on('error',e=>{if(!current())return;clearTimeout(startup);owner.peerStarting=false;
+   if(inGame()){
+    if(owner.conn?.open&&owner.authenticated&&owner.status==='match'){if(p.disconnected)schedule(owner,3000);return;}
+    if(owner.conn)lost(owner.conn,'Réseau temporairement indisponible.');else schedule(owner,3000);
+    return;
+   }
+   fail(e.type==='peer-unavailable'?'Salon introuvable. Vérifie le code et laisse le premier téléphone sur le salon.':e.type==='unavailable-id'?'Code déjà utilisé. Crée un nouveau salon.':'Connexion impossible : '+(e.type||'service indisponible'));
+  });
+  p.on('disconnected',()=>{if(!current())return;owner.peerStarting=false;clearTimeout(startup);schedule(owner,1500)});
+  p.on('close',()=>{if(!current())return;clearTimeout(startup);owner.peerStarting=false;owner.peer=null;
+   if(inGame()){if(owner.conn)lost(owner.conn,'Connexion interrompue.');else schedule(owner,3000)}else fail('Service de mise en relation déconnecté.');
+  });
  }
  async function connect(role,code){
   if(mp.status!=='idle')return;
   if(game&&!game.ended){notify('Termine ou abandonne d’abord le combat solo.');return;}
   const deck=ownDeck();if(!validDeck(deck)){notify('Il faut au moins 10 cartes dans ton deck.');return;}
   if(role===1&&!/^[A-HJ-NP-Z2-9]{10}$/.test(code)){notify('Saisis le code à 10 caractères affiché sur l’autre téléphone.');return;}
-  const owner=mp;mp.role=role;mp.ownDeck=deck;mp.code=role===0?roomCode():code;mp.status='loading';mp.message='';repaint();
+  const owner=mp;mp.role=role;mp.ownDeck=deck;mp.code=role===0?roomCode():code;mp.token=role===1?Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join(''):null;mp.status='loading';mp.message='';repaint();
   try{
    await loadPeer();if(mp!==owner)return;
-   const opts={debug:0,secure:true,config:{iceServers:[{urls:'stun:stun.l.google.com:19302'}]}};
-   const p=role===0?new Peer('toril-lan-'+mp.code,opts):new Peer(opts);mp.peer=p;
-   mp.timer=setTimeout(()=>{if(mp===owner&&mp.status==='loading')fail('Service de mise en relation indisponible. Vérifiez Internet.')},20000);
-   p.on('connection',c=>{if(mp!==owner||role!==0||mp.conn||mp.status!=='room'){c.close();return;}attach(c,owner);repaint()});
-   p.on('open',()=>{if(mp!==owner)return;clearTimeout(mp.timer);if(role===0){mp.status='room';repaint()}else attach(p.connect('toril-lan-'+mp.code,{reliable:true,serialization:'json'}),owner)});
-   p.on('error',e=>{if(mp!==owner)return;if(mp.conn?.open&&mp.status==='match')return;fail(e.type==='peer-unavailable'?'Salon introuvable. Vérifie le code et laisse le premier téléphone sur le salon.':e.type==='unavailable-id'?'Code déjà utilisé. Crée un nouveau salon.':'Connexion impossible : '+(e.type||'service indisponible'))});
-   p.on('disconnected',()=>{if(mp===owner&&!mp.conn?.open)fail('Service de mise en relation déconnecté.')});
+   startPeer(owner);
+   owner.heartbeat=setInterval(()=>{if(mp!==owner)return;
+    if(owner.status==='match'&&owner.authenticated){
+     if(Date.now()-owner.lastSeen>45000){lost(owner.conn,'L’autre téléphone ne répond plus.');return;}
+     try{send({type:'ping'})}catch(e){lost(owner.conn,'Connexion interrompue.')}
+    }else if(owner.status==='reconnecting')schedule(owner,500);
+   },8000);
   }catch(e){if(mp===owner)fail(e.message)}
  }
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden){wake();if(mp.status==='reconnecting')schedule(mp,100);else if(mp.status==='match'&&mp.conn?.open){mp.lastSeen=Date.now();try{send({type:'ping'})}catch(e){lost(mp.conn,'Connexion interrompue.')}}}});
+ window.addEventListener('online',()=>{if(mp.status==='reconnecting')schedule(mp,100)});
  function act(action){
-  if(!mp.view||mp.waiting||mp.status!=='match')return;
+  if(!mp.view||mp.waiting||mp.status!=='match'||!mp.authenticated)return;
   action.round=mp.view.g.round;mp.message='';
-  try{if(mp.role===0)dispatch(0,action);else{mp.waiting=true;send({type:'action',seq:mp.view.seq,action});repaint()}}catch(e){mp.waiting=false;notify(e.message)}
+  try{if(mp.role===0)dispatch(0,action);else{mp.waiting=true;send({type:'action',seq:mp.view.seq,action});repaint()}}catch(e){mp.waiting=false;if(!mp.conn?.open)lost(mp.conn,e.message);else notify(e.message)}
  }
  function canMove(){
-  const v=mp.view;if(!v||mp.waiting||v.stage!=='choose')return false;
+  const v=mp.view;if(!v||mp.status!=='match'||!mp.authenticated||mp.waiting||v.stage!=='choose')return false;
   return !v.cards[mp.role]&&(v.g.first===mp.role||!!v.cards[v.g.first]);
  }
  function select(id){
@@ -1342,28 +1425,28 @@ function torilMPPublic(s) {
    else controls='<p class="hint">Les mises restent secrètes jusqu’à la résolution.</p>';
   }else if(v.stage==='veto'){
    const m=g.mookChoice;middle='<h3>L’Œil des quais</h3><p>Mook peut refuser '+esc(BY[m.offered].name)+' et obliger son adversaire à choisir une autre carte.</p>';
-   controls=m.owner===i&&!mp.waiting?'<button class="primary" onclick="torilMP.veto(false)">Accepter</button><button onclick="torilMP.veto(true)">Refuser</button>':'<p>En attente de la décision de Mook.</p>';
+   controls=m.owner===i&&!mp.waiting&&mp.status==='match'?'<button class="primary" onclick="torilMP.veto(false)">Accepter</button><button onclick="torilMP.veto(true)">Refuser</button>':'<p>En attente de la décision de Mook.</p>';
   }else{
    const end=v.stage==='end';middle='<h3 class="'+(l.winner===i?'good':'bad')+'">'+(end?(me.hp>op.hp?'Victoire':me.hp<op.hp?'Défaite':'Match nul'):(l.winner===i?'Duel remporté':'Duel perdu'))+'</h3><div class="mp-versus"><span>'+esc(l.names[i])+'<br>'+l.attacks[i]+' ATQ · '+l.moves[i]+' énergie</span><b>⚔</b><span>'+esc(l.names[j])+'<br>'+l.attacks[j]+' ATQ · '+l.moves[j]+' énergie</span></div><p>'+l.dmg+' dégâts directs · '+esc(l.names[l.winner])+' remporte le duel.</p>';
    if(end)controls='<p>Combat amical terminé · aucune récompense.</p><button class="primary" onclick="torilMP.leave()">Nouveau salon</button>';
-   else if(g.pendingBlockade?.includes(i))controls='<p>Blocus de Luskan : choisis une carte adverse à retenir jusqu’au dernier duel.</p>'+blockTargets(g,i).map(c=>'<button '+(mp.waiting?'disabled':'')+' onclick="torilMP.block(\''+c.id+'\')">'+esc(c.name)+'</button>').join('');
+   else if(g.pendingBlockade?.includes(i))controls='<p>Blocus de Luskan : choisis une carte adverse à retenir jusqu’au dernier duel.</p>'+blockTargets(g,i).map(c=>'<button '+(mp.waiting||mp.status!=='match'?'disabled':'')+' onclick="torilMP.block(\''+c.id+'\')">'+esc(c.name)+'</button>').join('');
    else if(g.pendingBlockade?.length)controls='<p>En attente du choix de blocus adverse.</p>';
-   else controls='<button class="primary" '+(v.ready[i]||mp.waiting?'disabled':'')+' onclick="torilMP.ready()">'+(v.ready[i]?'En attente de l’adversaire':'Duel suivant')+'</button>';
+   else controls='<button class="primary" '+(v.ready[i]||mp.waiting||mp.status!=='match'?'disabled':'')+' onclick="torilMP.ready()">'+(v.ready[i]?'En attente de l’adversaire':'Duel suivant')+'</button>';
   }
-  return '<div class="mp-match"><div class="mp-heading"><strong>Multijoueur · '+esc(F[g.arena].arena||F[g.arena].name)+'</strong><button onclick="torilMP.leave()">Quitter</button></div><p class="hint">Duel '+Math.min(4,g.round+(v.stage==='choose'||v.stage==='veto'?1:0))+' / 4 · Connexion directe</p><div class="scoreboard">'+score(i)+score(j)+'</div>'+hand(j)+'<div class="panel mp-stage">'+middle+'</div>'+hand(i)+'<div class="mp-controls">'+controls+'</div>'+(mp.message?'<p role="alert">'+esc(mp.message)+'</p>':'')+g.log.slice().reverse().map(chronicle).join('')+'</div>';
+  return '<div class="mp-match"><div class="mp-heading"><strong>Multijoueur · '+esc(F[g.arena].arena||F[g.arena].name)+'</strong><button onclick="torilMP.leave()">Quitter</button></div><p class="hint">Duel '+Math.min(4,g.round+(v.stage==='choose'||v.stage==='veto'?1:0))+' / 4 · '+(mp.status==='match'?'Connexion directe':'Connexion suspendue')+'</p><div class="scoreboard">'+score(i)+score(j)+'</div>'+hand(j)+'<div class="panel mp-stage">'+middle+'</div>'+hand(i)+'<div class="mp-controls">'+controls+'</div>'+(mp.message?'<p role="alert">'+esc(mp.message)+'</p>':'')+g.log.slice().reverse().map(chronicle).join('')+'</div>';
  }
  function page(){
-  if(mp.status==='match'&&mp.view)return matchPage();
+  if(mp.view&&(mp.status==='match'||mp.status==='reconnecting'))return (mp.status==='reconnecting'?'<div class="panel" role="status"><b>Combat en pause · reconnexion</b><p>'+esc(mp.message||'Rétablissement de la liaison…')+'</p><button onclick="torilMP.retry()">Réessayer maintenant</button></div>':'')+matchPage();
   const head='<h1>'+ico('multiplayer')+' Multijoueur</h1>';
   const err=mp.message?'<p role="alert" class="panel">'+esc(mp.message)+'</p>':'';
   if(mp.status==='idle')return head+err+'<div class="panel"><h2>Duel amical local</h2><p>Deux téléphones, un même Wi-Fi. Chaque joueur utilise son propre deck de 10 cartes minimum. Aucun compte, abonnement ni récompense.</p><button class="primary" onclick="torilMP.host()">Créer un salon</button><label for="mp-code">Code du salon</label><input id="mp-code" type="text" maxlength="10" autocomplete="off" autocapitalize="characters" placeholder="XXXXXXXXXX"><button onclick="torilMP.join()">Rejoindre le salon</button><p class="hint">Internet est nécessaire pour la mise en relation gratuite. Gardez TORIL ouvert sur les deux appareils.</p></div><button onclick="go(\'battle\')">Combat contre l’ordinateur</button>';
   return head+err+'<div class="panel"><h2>'+(mp.status==='room'?'Salon ouvert':'Connexion…')+'</h2>'+(mp.role===0?'<p>Code à saisir sur le second téléphone :</p><div class="mp-room-code">'+esc(mp.code)+'</div>':'')+'<p role="status">'+(mp.status==='room'?'En attente du deuxième joueur…':'Établissement de la liaison directe…')+'</p><button onclick="torilMP.leave()">Annuler</button></div>';
  }
  async function leave(){
-  if(mp.status==='match'&&mp.view&&!mp.view.g.ended){const owner=mp;if(!await torilConfirm('Quitter le salon','Le duel amical sera interrompu pour les deux joueurs.','Quitter')||mp!==owner)return;}
-  cleanup();repaint();
+  if(mp.view&&!mp.view.g.ended){const owner=mp;if(!await torilConfirm('Quitter le salon','Le duel amical sera interrompu pour les deux joueurs.','Quitter')||mp!==owner)return;}
+  try{if(mp.authenticated&&mp.conn?.open)send({type:'leave'})}catch(_){}cleanup();repaint();
  }
- window.torilMP={host:()=>connect(0,''),join:()=>connect(1,(document.getElementById('mp-code')?.value||'').trim().toUpperCase()),leave,info:cardInfo,select,energy:bidChange,bid:d=>bidChange(mp.bid+d),favor:chooseFavor,attack:()=>{if(canMove()&&mp.selected)act({kind:'move',id:mp.selected,bid:mp.bid,favor:mp.favor})},veto:refuse=>act({kind:'veto',refuse}),block:id=>act({kind:'block',id}),ready:()=>act({kind:'ready'})};
+ window.torilMP={retry:()=>{if(mp.status==='reconnecting'){clearTimeout(mp.retry);mp.retry=null;recover(mp)}},host:()=>connect(0,''),join:()=>connect(1,(document.getElementById('mp-code')?.value||'').trim().toUpperCase()),leave,info:cardInfo,select,energy:bidChange,bid:d=>bidChange(mp.bid+d),favor:chooseFavor,attack:()=>{if(canMove()&&mp.selected)act({kind:'move',id:mp.selected,bid:mp.bid,favor:mp.favor})},veto:refuse=>act({kind:'veto',refuse}),block:id=>act({kind:'block',id}),ready:()=>act({kind:'ready'})};
  const oldList=listPage;listPage=function(){return screen==='multiplayer'?page():oldList()};
  const oldGo=go;go=function(s){if(mp.status!=='idle'&&s!=='multiplayer'){torilNotice('Salon actif','Quitte le salon avant de changer de menu.');return;}oldGo(s)};
  const style=document.createElement('style');style.textContent='.mp-room-code{font-size:clamp(22px,6vw,36px);letter-spacing:.13em;text-align:center;padding:18px 4px;color:#edcc8c;user-select:all}.mp-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.mp-match .handzone{flex:none;min-height:0;width:100%}.mp-match .handrow,.toril-ui .mp-match .handrow{container-type:normal;flex:none;width:100%;height:auto;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;align-items:start;justify-items:stretch;padding:3px 1px}.mp-match .duelcard,.toril-ui .mp-match .duelcard{position:relative;display:block;width:100%;max-width:100%;height:auto;min-width:0;min-height:0;aspect-ratio:21/32;box-sizing:border-box;cursor:pointer;touch-action:manipulation}.mp-match .duelcard .duel-art,.toril-ui .mp-match .duelcard .card-face{display:block;width:100%;height:auto;aspect-ratio:21/32;min-height:0}.mp-match .duelcard.mp-card-fallback{aspect-ratio:auto;display:flex;flex-direction:column;padding:3px;background:#101820;border:1px solid var(--rar)}.mp-match .mp-card-fallback .duel-art{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1}.mp-match .mp-card-fallback .duelname{font-size:clamp(9px,2.7vw,13px);min-height:2.3em;overflow-wrap:anywhere}.mp-match .mp-card-fallback .duelstats{font-size:12px}.mp-match .duelcard.chosen{outline:2px solid #e8c68b;outline-offset:1px}.mp-match .mp-energy-icon{display:block;width:22px;height:22px;color:#fff0d4;flex:none;pointer-events:none}.mp-match .mp-stage{text-align:center;margin:8px 0;padding:8px}.mp-versus{display:flex;align-items:center;justify-content:space-around;gap:6px}.mp-versus span{flex:1;min-width:0}.mp-controls{display:grid;gap:6px;text-align:center;margin-top:8px}.mp-controls p{margin:4px}.mp-chronicle{margin:8px 0;padding:8px;border-top:1px solid #8a714b66}.mp-blocked{position:absolute;bottom:2px;left:2px;right:2px;background:#151021e8;text-align:center;font-size:10px}.mp-match .scoreboard{margin:8px 0}.mp-match .score{padding:5px;text-align:center}.mp-match .score .glyph{width:16px;height:16px}';document.head.appendChild(style);
