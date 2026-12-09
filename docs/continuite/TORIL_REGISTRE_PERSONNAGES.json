@@ -2378,7 +2378,7 @@
             "prixPO": 350,
             "efficaciteIndicative": 65,
             "talent": {
-              "nom": "Refus de confrontation",
+              "nom": "L’Œil des quais",
               "effet": "Si vous engagez le duel, vous pouvez refuser une fois le personnage choisi par l’adversaire. Il doit alors en choisir un autre disponible. Inactif au quatrième duel ou en l’absence d’autre choix.",
               "rules": "first:veto"
             },

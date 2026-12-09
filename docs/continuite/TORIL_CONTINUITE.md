@@ -1,5 +1,5 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.8.3 — refus de confrontation de Mook**.
+Dernière vérification : 9 décembre 2026. **V0.8.4 — L’Œil des quais (Mook)**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
@@ -62,6 +62,9 @@ V0.8.2 — Combats Passés, demande joueur : suppression des cadres Profil, Chro
 
 ## V0.8.3 — Mook
 9 décembre 2026 — Mook 07-05 : dernière illustration validée (chevelure partiellement rasée, foulard, surveillance de contrebande à Athkatla). Original conservé ; WebP 504 × 768 qualité 90 préparé, intégration artistique au lot 3. Talent remplacé par « Refus de confrontation » : avant la mise d’énergie, Mook qui engage peut refuser une fois le répondant, sauf au quatrième duel ou sans autre carte disponible. Carte refusée non consommée (redevient jouable au duel suivant). Mook verrouillée après révélation ; IA peut aussi refuser selon une estimation des cartes, sans connaître la mise. Les neutralisations résolues après la sélection ne reviennent pas sur un refus. Stats 4/5, Commun, prix 350 PO conservés ; efficacité indicative non recalibrée. Multijoueur non disponible dans cette version. Cache toril-pwa-v0803-mook-veto. Syntaxe des scripts et SW et 31 assertions moteur/interface simulée réussies ; pas de test Android ni de rééquilibrage global.
+
+## V0.8.4 — intitulé du talent de Mook
+9 décembre 2026 — V0.8.4 : sur demande du joueur, le talent de Mook (07-05) est renommé « L’Œil des quais », en référence à sa vigilance et à son rôle de lieutenante chargée de la contrebande sur les docks d’Athkatla (Baldur’s Gate II : https://encyclopedies.baldursgateworld.fr/mook/). Ancien intitulé « Refus de confrontation » remplacé dans la carte, le panneau de décision et la chronique de combat des futurs duels. Effet, règles, prix, statistiques, portrait et autres cartes inchangés. Syntaxe des scripts et du SW contrôlée ; comparaison exacte des données et du code hors intitulé/version. Cache toril-pwa-v0804-mook-name. Déploiement Pages et rendu sur téléphone non vérifiés.
 
 ## Prochaine étape
 Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook validée, prochain personnage commun à déterminer (Ama 07-07 si l'ordre après Gaelan est conservé). Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
