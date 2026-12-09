@@ -4,7 +4,7 @@
   "commitVerifie": "0c70313cda12538135656d4571b8a8329ef21dff",
   "total": 312,
   "integresDepot": 28,
-  "aCreerOuVerifier": 284,
+  "aCreerOuVerifier": 283,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "V0.7.1 : 28 portraits intégrés (3 ajouts, 3 remplacements), 284 à créer ou vérifier, aucun validé en attente. Les 6 nouveaux WebP sont en 504 × 768 qualité 90, sans bandes étirées ; SHA et correspondances vérifiés. Les autres fichiers sont inchangés. Affichage réel sur téléphone et déploiement Pages non confirmés à ce stade.",
+  "note": "28 intégrés, 1 validé en attente, 283 à créer ou vérifier. Mook validée le 9 décembre, conversion locale préparée, non intégrée. Affichage téléphone non confirmé.",
   "portraits": [
     {
       "id": "01-01",
@@ -919,11 +919,19 @@
       "nom": "Mook",
       "faction": "Voleurs de l'Ombre",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-07-05.webp",
+      "validation": "Utilisateur, 9 décembre 2026 : dernière version uniquement.",
+      "integration": "En attente du lot 3.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Chevelure partiellement rasée, foulard masquant le bas du visage, espionnage de contrebande dans une ruelle portuaire d’Athkatla, expression méfiante et concentrée.",
+      "originalValide": {
+        "fileId": "file_00000000bfa0821082af223386a35941",
+        "nom": "espionne_dans_les_ombres_d_athkatla.png",
+        "sha256": "5c8a531dd4ed4606e79703278a817ac7317703a7c7630bf82745751f6807a395"
+      },
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversionLocaleSHA256": "ffa1962afc7cfbff270ba6bf93a6a53bc5132eb5a1adf1bb05f25935dbbfa01f"
     },
     {
       "id": "07-06",
@@ -3749,6 +3757,6 @@
       "sha256WebP": "536716826b248e361031334ef3f324ef2badbffef31bd6407fcbe430b54fe422"
     }
   ],
-  "validesAIntegrer": 0,
+  "validesAIntegrer": 1,
   "correctionsValideesAIntegrer": 0
 }
