@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
-  "version": "0.8.8",
-  "commitVerifie": "64de9912a305813fcbaf3ea2117ef6be69cccb6d",
+  "version": "0.8.9",
+  "commitVerifie": "3801741e46ef7603c64167307d9bf513c4dac61f",
   "total": 312,
-  "integresDepot": 31,
-  "aCreerOuVerifier": 281,
+  "integresDepot": 32,
+  "aCreerOuVerifier": 280,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "31 portraits intégrés, 281 à créer ou vérifier, aucun validé en attente. Arledrian : fichier identique au WebP validé, référence et cache ajoutés V0.8.7. Affichage téléphone non confirmé.",
+  "note": "32 portraits intégrés, 280 à créer ou vérifier, aucun validé en attente. Arilyn : transfert du WebP validé, référence et cache V0.8.9. Affichage téléphone non confirmé.",
   "portraits": [
     {
       "id": "01-01",
@@ -91,11 +91,24 @@
       "nom": "Arilyn Moonblade",
       "faction": "Ménestrels",
       "rarete": "Légendaire",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "integre_depot",
+      "fichier": "portrait-01-05.webp",
+      "validation": "Utilisateur, 9 décembre 2026 : dernière version rapprochée de la charge enneigée.",
+      "integration": "V0.8.9 : transfert du WebP, correspondance MANUAL_PORTRAITS et pré-cache dans le même commit.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Demi-elfe aux cheveux noirs ondulés, yeux bleus, visage farouche, charge de face vers un ennemi hors champ dans un col de hautes montagnes enneigées. Cadrage dynamique rapproché avec jambe avant visible, vêtements chauds bleu nuit et cuir doublés de fourrure, lame de lune tenue à deux mains et orientée vers le haut à gauche, runes bleues très luminescentes, neige soulevée et cape au vent. Motifs lunaires ornementaux non attestés comme emblèmes officiels ; scène et costume interprétatifs validés par le joueur.",
+      "originalValide": {
+        "fileId": "file_00000000bc84820aa28940a9d132b29b",
+        "nom": "a_cinematic_highly_detailed_fantasy_action_scene.png",
+        "sha256": "6f96c6995e56b3480047fd4f110050330fe64109fbdab39084f1b823fdd9c630",
+        "dimensions": "1024 × 1536"
+      },
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversionLocaleSHA256": "1d92d3c5f3722598c4a3a83b0770f8241e3dea985159ac1c62709477f0641924",
+      "conversionLocaleFileId": "file_0000000003d4820a9693dee2c0e8de07",
+      "conversion": "Redimensionnement proportionnel Lanczos après retrait de 8 px de décor de chaque côté ; contrôle visuel effectué, aucune déformation.",
+      "gitBlobSHA": "01101685fb1300849ce3f451d7e6d62fe1e59d42",
+      "dimensionsVerifiees": "504 × 768, décodage local et empreinte Git vérifiée"
     },
     {
       "id": "01-06",
