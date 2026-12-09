@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.5 — Bazaar de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.6 — Bazaar de Malaaq**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `7f073c68f1bc5d95fa9e9d3eb168d88d2a43749e`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `15d412abbf0e37e31d76f79044b945ef549cb20c`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -32,6 +32,9 @@ V0.7.4 — retour téléphone : la lampe ne réagissait pas en dessous du minimu
 
 ## V0.7.5 — geste et écran compact
 V0.7.5 — demande du joueur : suppression de l’aperçu gratuit et des consignes écrites. Lampe inactive si stock insuffisant ; verrou et minimum chiffré seulement. Seuls les balayages horizontaux dans la zone de lampe (16–92 % x, 28–50 % y) comptent ; au moins trois traversées alternées d’au moins 24 % de la zone, sur au moins 650 ms, avant consommation progressive. Un toucher, une seule traversée ou un geste vertical ne déclenche rien. Fin au relâchement/750 ms d’inactivité/stock maximal ; pas d’apparition en dessous du minimum. Minimum 4 PS (100 % Commun), interpolation linéaire jusqu’aux probabilités historiques à 12 PS, autres points 30/60/100 préservés ; si communs épuisés, minimum 12, puis 30/60/100. Poudre réservée jusqu’à confirmation, aucun doublon. Écran Malaaq en flex dimensionné à 100dvh, scène adaptative, confirmation/révélation superposées, retour et soldes conservés, bouton lampe du Bazaar agrandi, titre sur une ligne. Planche 11 niveaux WebP RGBA 2574×186, SHA 4d70a396c2508dfcdc2483d8a4388aa343776030, fond transparent vérifié localement et remplacé. Cache v0705. 14 assertions simulées et 61504 combinaisons de probabilités ; syntaxe vérifiée. Rendu et tactile réel à tester sur téléphone. Aucun portrait ni gain de combat modifié.
+
+## V0.7.6 — transparence et titre adaptatif
+V0.7.6 — retour téléphone : rectangle opaque encore visible sur la coupe malgré V0.7.5. Le WebP GitHub 4d70a396c2508dfcdc2483d8a4388aa343776030 est exactement identique au fichier local contrôlé 2574×186 RGBA ; pixels alpha=0 dans les 11 cellules et vérification de composition sur fond uni. Ancienne image en cache soupçonnée, pas de diagnostic certain du cache téléphone. Nouveau chemin unique ui-malaaq-powder-transparent-v076.webp (même blob transparent), CSS et pré-cache pointent uniquement vers ce chemin ; pré-cache d’installation utilise Request cache reload pour contourner le cache HTTP. Ancien fichier conservé pour compatibilité. Titre Bazaar des personnages : mesure du texte réel dans Sherwood, recherche binaire de la taille maximale qui tient dans la largeur réservée au titre à côté de la lampe, recalcul au rendu, chargement des polices et redimensionnement. Syntaxe JS/SW et sept largeurs simulées vérifiées ; rendu réel à confirmer. Aucune mécanique, sauvegarde ou portrait modifié.
 
 ## Prochaine étape
 Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
