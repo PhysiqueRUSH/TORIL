@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.2 — Bazaar de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.3 — Bazaar de Malaaq**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `5c5115359e3a5964ccce2cdf1dea431e7bc9eee7`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `aab30da819048945a814a63ae1a70ba30fa9c3f4`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -23,6 +23,9 @@ Les 11 portraits du lot 2 sont intégrés (Artus à Gaelan), dont 3 ajouts : Esc
 
 ## V0.7.2 — Bazaar de Malaaq
 V0.7.2 — Bazaar de Malaaq : navigation Bazaar (bouton lampe seul, retour Bazaar des personnages), icône poudre HUD, 11 niveaux illustrés (vide à pleine), scène zakharienne et 6 images d’apparition. Frottement tactile réel (déplacement du doigt, pas maintien immobile), réserve progressive visible sans débit avant confirmation ; arrêt au relâchement ou après 550 ms d’inactivité, ou au maximum. Minimum 12 PS, maximum 100 PS ; minimum remonté à 30/60/100 si les raretés basses sont épuisées, comme la protection historique. Interpolation linéaire entre les distributions 12/30/60/100 PS de V0.7.0, exclusion et renormalisation des raretés épuisées ; aucun doublon. Annulation conserve la poudre ; confirmation débite et recrute une seule fois, restauration en mémoire si sauvegarde impossible. Alternative clavier Espace/Entrée. Animation d’apparition de durée croissante, réduction des mouvements respectée. Les gains PS et l’économie de combat restent inchangés. Quatre nouveaux WebP : ui-malaaq-lamp.webp, ui-malaaq-stage.webp (atlas 6 scènes), ui-malaaq-powder-levels.webp (atlas 11 quantités), ui-malaaq-powder.webp. Visuels dérivés des générations de la conversation ; niveaux de bol légèrement différents (planche générée), réduction de saturation et retouche localisée du niveau vide. Tests : syntaxe de tous les scripts et SW, 56 384 combinaisons dose/disponibilité avec invariants et progression des probabilités cumulées, 11 scénarios fonctionnels en DOM simulé ; aucun test navigateur tactile réel. Cache toril-pwa-v0702-malaaq. 28 portraits intégrés inchangés, 284 restants. Installation dans GitHub demandée par le joueur ; validation visuelle finale sur son téléphone à faire.
+
+## V0.7.3 — retouche tactile et titre
+V0.7.3 — retour téléphone du 9 décembre : la lampe visible occupe approximativement 28–49 % de la hauteur de la scène ; zone de frottement précédente 46–71 %, réalignée à 26–54 %, largeur 10–94 %, halo réaligné. Indication visible au-dessus de la scène, y compris motif d’indisponibilité (minimum de poudre ou combat actif). Titre Bazaar des personnages sans retour à la ligne, taille proportionnelle à la largeur et bouton lampe compact. Cache toril-pwa-v0703-malaaq-touch. Syntaxe JS et service worker vérifiée ; nouveau rendu et geste tactile à confirmer sur téléphone. Aucun changement de mécanique ni d’illustration.
 
 ## Prochaine étape
 Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
