@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.8 — Bazaar de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.9 — Bazaar de Malaaq**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `2240b963fd3a93c534312f17aebc464652af081d`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `69a2f41461a3ae7e3f6d15cb6ba2bce3815895c8`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -41,6 +41,9 @@ V0.7.7 — retour joueur : fragments de coupes voisines dans l’atlas précéde
 
 ## V0.7.8 — frottement tactile natif
 V0.7.8 — retour joueur : le cliqué-glissé ne réagit pas. Correction de la zone lampe d'après l'atlas (15–93 % x, 47,8–70 % y), halo associé. Gestion directe touchstart/touchmove/touchend/touchcancel avec listeners non passifs et prévention du défilement, sans double traitement Pointer Events ; souris/stylet via pointeurs. Trois traversées alternées d'au moins 18 % de la zone et 500 ms minimum ; tolérance aux petits mouvements obliques, cumul des fractions de poudre, sortie de zone ignorée, reprise sans saut. Pas de remplacement du DOM de la boutique pendant un geste actif. Au plafond, apparition au relâchement. Aucun changement de minimum (4 PS), probabilités, sauvegarde ou graphisme. Test du détecteur sur fixture Chromium avec événements tactiles CDP natifs, 3 tailles (320×640, 393×800, 430×932), 5 scénarios chacun réussis : toucher, balayage unique, vertical, alterné et poudre insuffisante. Syntaxe de l'application et SW vérifiée ; test du jeu complet sur téléphone encore nécessaire. Cache toril-pwa-v0708-malaaq-native-touch.
+
+## V0.7.9 — guide et aura de Malaaq
+V0.7.9 — le joueur confirme que le frottement V0.7.8 fonctionne sur son téléphone et valide l'installation des deux effets graphiques. Les deux originaux générés sont recalés par points de correspondance sur la lampe de la première cellule 300×602 de ui-malaaq-stage.webp, sans modifier cette scène. Deux calques WebP RGBA 600×1204, ui-malaaq-lamp-guide.webp et ui-malaaq-lamp-rubfx.webp, transparents, superposés à 100 % de la scène, sans intercepter les événements tactiles. Guide lumineux bleu pulsant doucement au repos quand une invocation est accessible ; aura plus intense pendant le frottement reconnu ; disparition au relâchement/animation du djinn, et respect du mouvement réduit. Alignement contrôlé sur composition locale. Le détecteur tactile et les probabilités sont inchangés octet pour octet ; syntaxe JS/SW et cinq états de rendu simulés contrôlés. Cache toril-pwa-v0709-malaaq-luminescence. Rendu des effets sur téléphone et déploiement Pages restent à confirmer. 28 portraits intégrés inchangés.
 
 ## Prochaine étape
 Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
