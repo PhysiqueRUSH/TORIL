@@ -4,7 +4,7 @@
   "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
   "total": 312,
   "integresDepot": 25,
-  "aCreerOuVerifier": 285,
+  "aCreerOuVerifier": 284,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "V0.7.0 : 25 portraits présents, 8 nouveaux WebP 504 × 768 et anciens fichiers vérifiés. Affichage de la carte en 21:32, image contenue sans recadrage ; aucune régénération. Contrôle téléphone encore non effectué. Escanor validé et archivé, non intégré. Yder validé et archivé, non intégré.",
+  "note": "V0.7.0 : 25 portraits présents, 8 nouveaux WebP 504 × 768 et anciens fichiers vérifiés. Affichage de la carte en 21:32, image contenue sans recadrage ; aucune régénération. Contrôle téléphone encore non effectué. Escanor validé et archivé, non intégré. Yder validé et archivé, non intégré. Gaelan validé et archivé, non intégré.",
   "portraits": [
     {
       "id": "01-01",
@@ -892,11 +892,15 @@
       "nom": "Gaelan Bayle",
       "faction": "Voleurs de l'Ombre",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-07-04.webp",
+      "validation": "Utilisateur, 2026-12-09",
+      "integration": "En attente, original archivé en bibliothèque",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Humain au visage étroit et anguleux, nez aquilin, front dégarni, cheveux bruns ondulés mi-longs, moustache et bouc grisonnant, cicatrice de la joue, sourire intéressé. Négociation dans sa demeure d’Athkatla, main tendue sans bague, autre main sur une bourse de cuir, dague discrète à la ceinture, petite boucle d’oreille argentée en forme de dague (réduite de moitié sur la dernière version), vêtements amniens bordeaux et ocre, carte, sceau et escalier, lumière chaude. Traits et accessoires interprétatifs validés par le joueur.",
+      "originalLibraryId": "libfile_1bf64279aa6c8191ad2d56e5a1492592",
+      "originalFileId": "file_0000000044b4820aafb2af0b187a7738",
+      "formatCible": "WebP 504 × 768 qualité 90"
     },
     {
       "id": "07-05",
@@ -3670,5 +3674,5 @@
       "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp"
     }
   ],
-  "validesAIntegrer": 2
+  "validesAIntegrer": 3
 }
