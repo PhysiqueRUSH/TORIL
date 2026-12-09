@@ -104,3 +104,40 @@ Demande utilisateur : rester sur l’écran de combat, sans retour au menu. Le p
 
 ## V0.8.14 — plateau multijoueur sans défilement pour la mise d'énergie
 Retour utilisateur : la jauge oblige à défiler. Choix de mise en page : plein écran comme le solo, header de marque et barre de navigation masqués uniquement pendant le combat multijoueur ; sortie par croix. Grille de hauteur 100dvh avec deux rangées de cartes à hauteur allouée explicitement, ratios 21:32, taille ajustée en fonction de la largeur ET de la hauteur. Contrôles d'énergie, faveur et attaque dans rangée réservée au bas du plateau ; chroniques déplacées dans une fenêtre accessible par bouton afin de ne pas repousser les commandes. Indicateur de reconnexion en surimpression près du haut. Moteur, protocole, portraits, économie et solo inchangés. Syntaxe des cinq scripts et du SW vérifiée, scripts catalogue/moteur identiques. Test Chromium sur maquette DOM/CSS représentative à 320×480, 360×560, 360×640, 393×700, 412×800 et 430×900 pixels CSS, avec et sans pack artistique, faveur affichée : 12 cas, cartes non nulles, jauge, attaque et pied visibles, pas de défilement global. Ce n'est pas un test de l'application complète sur Android. Commit code b17523286c6ba078b043fe6c52905b890b62f29b ; cache toril-pwa-v0814-multi-plein-ecran. Déploiement Pages et rendu sur les téléphones à confirmer.
+
+## V0.9.0 — refonte tactique et économie
+Demande du joueur : clarté immédiate, effets plus marqués, respect du lore, factions équilibrées, prix liés à rareté/efficacité, Elminster le plus cher, économie or/poudre comparable. Catalogue 312 cartes/31 factions ; noms, raretés, statistiques de base et portraits conservés. 199 règles de talents et 30 bonus modifiés ; descriptions synthétiques recalculées depuis les règles et prix recalibrés (298 changements). Nouvel effet refund : en défaite, restitution de la moitié de la mise d’énergie (arrondi inférieur, hors faveur), par ex. Manshoon et Jarlaxle ; ripostes conditionnelles, poison persistant, blocus de Rethnor renforcé après le duel 1, Mook inchangée mécaniquement. Elminster 6/6 mythique 185 000 PO, efficacité indicative 100, Feu d’argent : +2 pouvoir max 8, protection du pouvoir, −4 attaque adverse si mise adverse ≥4, purification du poison en victoire. Biographies revues uniquement pour Elminster et Jarlaxle à partir des sources officielles/présentations du roman et D&D Beyond (liens dans registre) ; aucun audit canonique exhaustif des 312 biographies, ne pas présenter les propositions créatives restantes comme des faits attestés. Factions vérifiées ponctuellement dans Basic Rules 2014, Heroes of Faerûn, Waterdeep: Dragon Heist et articles officiels Harpers/Red Wizards.
+Économie : les gains de poudre en solo sont maintenant liés à la récompense d’or (en centièmes de PS, victoire ×1, KO ×1,18, nul ×0,75, défaite ×0,4 ; même multiplicateur de difficulté que l’or), pas de gains multi, suppression des coefficients arbitraires par faction. Lampe : doses 4/12/30/60/100 PS ; espérance de prix catalogue approximative avec toutes raretés disponibles 293/1 025/2 391/5 340/8 476 PO ; achat or ciblé et sûr, lampe aléatoire sans doublon avec chance de rareté élevée. Probabilités normalisées testées par incréments de 0,5 PS ; cas de collections partielles soumis au filtre des cartes manquantes. Prix calculés selon rareté et estimation heuristique du poids des effets et stats, non mesure individuelle exhaustive. Aucune conversion monétaire ni réinitialisation de sauvegarde.
+Tests : baseline 1 860 parties et 7 168 duels, score par faction 35,8–69,6 % (nul = 0,5). Série de calibration et tests intermédiaires dont 26 040 parties/100 592 duels dans une seule phase. Validation finale indépendante : 11 160 parties, 43 209 duels ; 5 580 mono avec politique réactive, 3 720 mono avec politique semi-aléatoire, 1 860 mixtes (5+5, résultats attribués à la faction d’ancrage). Score combiné pondéré 43,5–55,9 %, non preuve de balance compétitive parfaite. 8 parties avec IA réelle normale, 28 duels, restitution de Manshoon testée, bornes PV/énergie et syntaxe 5 scripts + SW validées. Moyennes de gains observées sur dernière série mono réactive : 266 PO et 2,78 PS par partie (IA simulée, normal). Tableau des scores :
+- Ménestrels : 54,7 %
+- Enclave d'Émeraude : 49,4 %
+- Eldreth Veluuthra : 50,1 %
+- Société du Kraken : 53,3 %
+- Shadovars : 55,2 %
+- Zhentarim : 45,2 %
+- Voleurs de l'Ombre : 48,9 %
+- Masques de la Nuit : 51,4 %
+- Guilde de Xanathar : 51,2 %
+- Rundeen : 48,1 %
+- Magiciens Rouges de Thay : 50,4 %
+- Confrérie des Arcanes : 47,8 %
+- Rune Tordue : 52,9 %
+- Culte du Dragon : 46,9 %
+- Najara : 43,5 %
+- Maison Se'Sehen : 49,7 %
+- Maison Extaminos : 51,6 %
+- Poing Enflammé : 44,6 %
+- Dragons Pourpres : 47,8 %
+- Bregan D'aerthe : 55,9 %
+- Maison Baenre : 48,2 %
+- Clan Battlehammer : 55,0 %
+- Tribu du Loup Gris : 47,2 %
+- Crocs-Boucliers (Fangshields) : 54,9 %
+- Ono Kumi : 47,3 %
+- Confrérie de la Flamme Véritable : 49,2 %
+- Les Éternels (Everlasting) : 54,5 %
+- Légion Dorée : 49,8 %
+- Main de Vipère : 47,9 %
+- Flotte Impériale Elfique : 50,1 %
+- Néogis : 47,6 %
+Commit catalogue final eba7f55afe66f3338341eb7d489bf1f511c8d463 ; cache toril-pwa-v090-equilibrage. Déploiement Pages et rendu/parties humaines réels non vérifiés. Prochaine étape : confirmer version et gameplay solo/multi sur appareils, effectuer audit biographique individuel documenté et tests compétitifs humains. Portraits validés intacts ; ne pas régénérer.
