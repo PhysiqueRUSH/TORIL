@@ -2320,7 +2320,9 @@
               "rules": "m=0:e1"
             },
             "divinite": "Waukeen"
-          }
+          },
+          "portraitValideTORIL": "Humain au visage étroit et anguleux, nez aquilin, front dégarni, cheveux bruns ondulés mi-longs, moustache et bouc grisonnant, cicatrice de la joue, sourire intéressé. Négociation dans sa demeure d’Athkatla, main tendue sans bague, autre main sur une bourse de cuir, dague discrète à la ceinture, petite boucle d’oreille argentée en forme de dague (réduite de moitié sur la dernière version), vêtements amniens bordeaux et ocre, carte, sceau et escalier, lumière chaude. Traits et accessoires interprétatifs validés par le joueur.",
+          "originalPortraitLibraryId": "libfile_1bf64279aa6c8191ad2d56e5a1492592"
         },
         {
           "id": "07-05",
