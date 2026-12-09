@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.9 — Bazaar de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.10 — triche temporaire du Bazaar**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `69a2f41461a3ae7e3f6d15cb6ba2bce3815895c8`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `6d0172d21cf0e911b9e9a0c65f13beb1d2a560a6`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -44,6 +44,9 @@ V0.7.8 — retour joueur : le cliqué-glissé ne réagit pas. Correction de la z
 
 ## V0.7.9 — guide et aura de Malaaq
 V0.7.9 — le joueur confirme que le frottement V0.7.8 fonctionne sur son téléphone et valide l'installation des deux effets graphiques. Les deux originaux générés sont recalés par points de correspondance sur la lampe de la première cellule 300×602 de ui-malaaq-stage.webp, sans modifier cette scène. Deux calques WebP RGBA 600×1204, ui-malaaq-lamp-guide.webp et ui-malaaq-lamp-rubfx.webp, transparents, superposés à 100 % de la scène, sans intercepter les événements tactiles. Guide lumineux bleu pulsant doucement au repos quand une invocation est accessible ; aura plus intense pendant le frottement reconnu ; disparition au relâchement/animation du djinn, et respect du mouvement réduit. Alignement contrôlé sur composition locale. Le détecteur tactile et les probabilités sont inchangés octet pour octet ; syntaxe JS/SW et cinq états de rendu simulés contrôlés. Cache toril-pwa-v0709-malaaq-luminescence. Rendu des effets sur téléphone et déploiement Pages restent à confirmer. 28 portraits intégrés inchangés.
+
+## V0.7.10 — triche temporaire
+V0.7.10 — demande du joueur : bouton Triche temporaire dans le Bazaar des personnages, près du nombre de cartes, sans modifier le titre ni la chambre de Malaaq. Deux champs préremplis remplacent exactement les soldes locaux : pièces d’or entières, poudre de saphir à deux décimales (virgule ou point, conversion en centièmes). Limites de sécurité : 999 999 999 PO et 999 999 999,99 PS, zéro autorisé ; aucun montant négatif ou invalide. Appliquer enregistre via la sauvegarde existante, rafraîchit le HUD, annulation sans effet, restauration en mémoire si l’écriture échoue. Désactivé pendant un combat actif. Drapeau TORIL_BAZAAR_CHEAT=true à passer à false ou supprimer en fin de tests ; aucun contrôle d’accès individuel, fonction accessible aux joueurs de cette version publique. Retrait du bouton ne rétablit pas les anciens soldes. Aucun changement de catalogue, portraits, probabilités, geste de frottement, gains normaux, deck ni statistiques. 13 cas de saisie et scénarios DOM simulés (préremplissage, application, sauvegarde, refus, restauration, combat) réussis ; syntaxe des quatre scripts et du SW contrôlée. Cache toril-pwa-v0710-bazaar-test. Rendu réel Android et déploiement Pages à confirmer.
 
 ## Prochaine étape
 Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
