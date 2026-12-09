@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.7 — Bazaar de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.8 — Bazaar de Malaaq**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `c6f7f3cd676505e8ad4de11ca378792b6885c1af`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `2240b963fd3a93c534312f17aebc464652af081d`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -38,6 +38,9 @@ V0.7.6 — retour téléphone : rectangle opaque encore visible sur la coupe mal
 
 ## V0.7.7 — atlas des coupes corrigé
 V0.7.7 — retour joueur : fragments de coupes voisines dans l’atlas précédent. Reprise des onze coupes depuis le PNG transparent original, limites de découpe individualisées selon la position réelle, centrage et alignement des bases, marge transparente commune. Pas de régénération ni de changement des couleurs. Atlas WebP RGBA 2574×186, onze cellules 234×186, SHA 8b1c2a1c10a92fe5acefb2502aca155df9bdeff8. Vérification visuelle de chaque cellule sur fond uni et contrôle alpha des 12 pixels latéraux de chaque cellule ainsi que des bords haut/bas. Nouveau chemin ui-malaaq-powder-transparent-v077.webp et cache toril-pwa-v0707-powder-atlas. Syntaxe JS/SW vérifiée ; rendu sur téléphone à confirmer. Aucune modification du titre adaptatif, des mécaniques, des portraits ou des sauvegardes.
+
+## V0.7.8 — frottement tactile natif
+V0.7.8 — retour joueur : le cliqué-glissé ne réagit pas. Correction de la zone lampe d'après l'atlas (15–93 % x, 47,8–70 % y), halo associé. Gestion directe touchstart/touchmove/touchend/touchcancel avec listeners non passifs et prévention du défilement, sans double traitement Pointer Events ; souris/stylet via pointeurs. Trois traversées alternées d'au moins 18 % de la zone et 500 ms minimum ; tolérance aux petits mouvements obliques, cumul des fractions de poudre, sortie de zone ignorée, reprise sans saut. Pas de remplacement du DOM de la boutique pendant un geste actif. Au plafond, apparition au relâchement. Aucun changement de minimum (4 PS), probabilités, sauvegarde ou graphisme. Test du détecteur sur fixture Chromium avec événements tactiles CDP natifs, 3 tailles (320×640, 393×800, 430×932), 5 scénarios chacun réussis : toucher, balayage unique, vertical, alterné et poudre insuffisante. Syntaxe de l'application et SW vérifiée ; test du jeu complet sur téléphone encore nécessaire. Cache toril-pwa-v0708-malaaq-native-touch.
 
 ## Prochaine étape
 Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
