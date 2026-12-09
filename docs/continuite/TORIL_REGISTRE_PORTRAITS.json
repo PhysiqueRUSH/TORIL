@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
-  "version": "0.8.6",
-  "commitVerifie": "1e40afbd7d8252df76ed7eaa528e2029ee4d8ebb",
+  "version": "0.8.7",
+  "commitVerifie": "2905d4b622352806cde61e87440816be45ecc52c",
   "total": 312,
-  "integresDepot": 30,
-  "aCreerOuVerifier": 282,
+  "integresDepot": 31,
+  "aCreerOuVerifier": 281,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "30 portraits intégrés, 282 à créer ou vérifier, aucun validé en attente. Ama : fichier existant, dimensions vérifiées, référence et cache ajoutés V0.8.6. Affichage téléphone non confirmé.",
+  "note": "31 portraits intégrés, 281 à créer ou vérifier, aucun validé en attente. Arledrian : fichier identique au WebP validé, référence et cache ajoutés V0.8.7. Affichage téléphone non confirmé.",
   "portraits": [
     {
       "id": "01-01",
@@ -976,11 +976,25 @@
       "nom": "Arledrian",
       "faction": "Voleurs de l'Ombre",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "integre_depot",
+      "fichier": "portrait-07-08.webp",
+      "validation": "Utilisateur : dernière version « Le marché secret d’Arledrian », 9 décembre 2026.",
+      "integration": "V0.8.7 : WebP déjà présent, identique au fichier local validé ; correspondance MANUAL_PORTRAITS et pré-cache ajoutés.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Elfe mince aux cheveux blond cendré mi-longs, oreilles pointues, visage anguleux et regard rusé ; manteau bleu sombre sur cuir, présentant un bijou ovale serti d’une pierre bleue à un client partiellement vu de dos, un compartiment de marchandises ouvert devant lui. Intérieur de commerce discret à Athkatla, balance, coffrets, fioles, livres et lumière de fenêtre. Dernière version validée, sans lunettes ; accessoires et traits physiques interprétatifs.",
+      "originalValide": {
+        "fileId": "file_000000007a288210aeec4e4bd68e8251",
+        "nom": "le_marché_secret_d_arledrian.png",
+        "sha256": "62f9ee136f2b2262345d6b7c3202eb0de0df0e1e3602051b7c5da2dbb1e7dbd9",
+        "dimensions": "1016 × 1548"
+      },
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversionLocaleSHA256": "b7721554ed9b670709bd5220fef7e08090298372c4b902f2e46867c30ef3384d",
+      "conversionLocaleFileId": "file_00000000f5088210904b1b1ec19befa0",
+      "conversion": "Redimensionnement proportionnel Lanczos ; dimensions originales déjà au ratio cible à l’arrondi près.",
+      "gitBlobSHA": "4cedbe93324604873a54a97099b41be216d9beac",
+      "dimensionsVerifiees": "504 × 768 (décodage local et SHA Git identique)",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/2905d4b622352806cde61e87440816be45ecc52c/portrait-07-08.webp"
     },
     {
       "id": "07-09",

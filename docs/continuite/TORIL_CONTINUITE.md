@@ -1,10 +1,10 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.8.6 — portrait d’Ama intégré**.
+Dernière vérification : 9 décembre 2026. **V0.8.7 — portrait d’Arledrian intégré**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 30 portraits présents et associés aux cartes ; 282 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
+312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 31 portraits présents et associés aux cartes ; 281 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` et catalogue vivant `index.html` font foi pour la mécanique ; données historiques préservées.
@@ -75,8 +75,11 @@ V0.8.2 — Combats Passés, demande joueur : suppression des cadres Profil, Chro
 ## V0.8.6 — portrait d’Ama
 9 décembre 2026 — V0.8.6 : intégration d’Ama 07-07 à la suite de la demande de vérification du code. Fichier portrait-07-07.webp déjà présent sur main ; en-tête WebP vérifié 504 × 768, SHA Git c17c44c18bdc3167932a859a917f25d983e55791. Association MANUAL_PORTRAITS et pré-cache ajoutés, fichier inchangé. Syntaxe des scripts et du SW, rendu simulé de portraitArt, comparaison exacte du code hors association/version/cache vérifiés. 30 portraits intégrés, 282 à créer ou vérifier. Biographie, talent, autres cartes, sauvegardes et portraits inchangés. Cache toril-pwa-v0806-ama-portrait. Déploiement Pages et rendu Android à confirmer. Prochain personnage : Arledrian 07-08.
 
+## V0.8.7 — portrait d’Arledrian
+9 décembre 2026 — V0.8.7 : dernière illustration d’Arledrian 07-08 validée puis intégrée sur demande expresse. Elfe mince aux cheveux blond cendré mi-longs, oreilles pointues, visage anguleux et regard rusé ; manteau bleu sombre sur cuir, présentant un bijou ovale serti d’une pierre bleue à un client partiellement vu de dos, un compartiment de marchandises ouvert devant lui. Intérieur de commerce discret à Athkatla, balance, coffrets, fioles, livres et lumière de fenêtre. Dernière version validée, sans lunettes ; accessoires et traits physiques interprétatifs. WebP 504 × 768 qualité 90 déjà présent sur main ; fichier local décodé, empreinte Git 4cedbe93324604873a54a97099b41be216d9beac identique au dépôt. Association MANUAL_PORTRAITS et pré-cache ajoutés, fichier inchangé. Syntaxe des scripts et du SW, rendu simulé de portraitArt, comparaison exacte du code hors association/version/cache vérifiés. 31 portraits intégrés, 281 à créer ou vérifier. Biographie, talent, statistiques, autres cartes, sauvegardes et portraits inchangés. Cache toril-pwa-v0807-arledrian-portrait. Déploiement Pages et rendu Android à confirmer. Prochain personnage : Brega 07-09.
+
 ## Prochaine étape
-Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook intégrée ; Ama 07-07 intégrée. Prochain portrait : Arledrian 07-08. Ne pas régénérer les 30 portraits intégrés ou validés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
+Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook intégrée ; Ama 07-07 intégrée. Arledrian 07-08 intégré. Prochain portrait : Brega 07-09. Ne pas régénérer les 31 portraits intégrés ou validés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
 
 ## Reprise
 Lire les cinq références et le catalogue actuel, vérifier le HEAD et la version de jeu ; sources officielles d’abord, respect des validations et des originaux, continuité et registre actualisés à chaque décision.
