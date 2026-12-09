@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
-  "version": "0.7.0",
-  "commitVerifie": "ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd",
+  "version": "0.7.1",
+  "commitVerifie": "0c70313cda12538135656d4571b8a8329ef21dff",
   "total": 312,
-  "integresDepot": 25,
+  "integresDepot": 28,
   "aCreerOuVerifier": 284,
   "lot1": [
     "24-08",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "V0.7.0 : 25 portraits présents, 8 nouveaux WebP 504 × 768 et anciens fichiers vérifiés. Affichage de la carte en 21:32, image contenue sans recadrage ; aucune régénération. Contrôle téléphone encore non effectué. Escanor validé et archivé, non intégré. Yder validé et archivé, non intégré. Gaelan validé et archivé, non intégré. Trois corrections validées et archivées (Nim, Pell, Brassons) ; anciens WebP encore présents jusqu’au remplacement.",
+  "note": "V0.7.1 : 28 portraits intégrés (3 ajouts, 3 remplacements), 284 à créer ou vérifier, aucun validé en attente. Les 6 nouveaux WebP sont en 504 × 768 qualité 90, sans bandes étirées ; SHA et correspondances vérifiés. Les autres fichiers sont inchangés. Affichage réel sur téléphone et déploiement Pages non confirmés à ce stade.",
   "portraits": [
     {
       "id": "01-01",
@@ -708,30 +708,38 @@
       "nom": "Escanor Tanthul",
       "faction": "Shadovars",
       "rarete": "Épique",
-      "statut": "valide_a_integrer",
+      "statut": "integre_depot",
       "fichier": "portrait-05-08.webp",
       "validation": "Utilisateur, 2026-12-09",
-      "integration": "En attente, original archivé en bibliothèque",
+      "integration": "V0.7.1, fichier publié et SHA Git vérifié, correspondance et cache PWA vérifiés ; contrôle visuel du WebP local sans bande étirée. Affichage sur téléphone non testé.",
       "affichageTelephoneConfirme": null,
       "descriptionValidee": "Prince shadovar massif en contre-plongée, casque à cornes métalliques, yeux rouge cuivré, armure noire aux reflets violets, cape pourpre, tabard noir, grande épée et magie d’ombre avec éclats de verre noir, reflet surnaturel, créature aberrante évoquant un phaerimm en arrière-plan, ruines néthériennes. Scène et détails interprétatifs validés artistiquement ; morphologie du phaerimm non certifiée.",
       "originalLibraryId": "libfile_54ad20eecf808191aa790c5559007e49",
       "originalFileId": "file_000000007a6c820ab2cb4a34cc5d7d06",
-      "formatCible": "WebP 504 × 768 qualité 90"
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "gitBlobSHA": "f0abfd6fc0ec082a8fb220a0f5ac0f1d1fc6b63d",
+      "sha256WebP": "ce51708836a1b46055688481b971993f165d50b8b2c34275d96853a437c264d4",
+      "dimensionsVerifiees": "504 × 768",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0c70313cda12538135656d4571b8a8329ef21dff/portrait-05-08.webp"
     },
     {
       "id": "05-09",
       "nom": "Yder Tanthul",
       "faction": "Shadovars",
       "rarete": "Rare",
-      "statut": "valide_a_integrer",
+      "statut": "integre_depot",
       "fichier": "portrait-05-09.webp",
       "validation": "Utilisateur, 2026-12-09",
-      "integration": "En attente, original archivé en bibliothèque",
+      "integration": "V0.7.1, fichier publié et SHA Git vérifié, correspondance et cache PWA vérifiés ; contrôle visuel du WebP local sans bande étirée. Affichage sur téléphone non testé.",
       "affichageTelephoneConfirme": null,
       "descriptionValidee": "Prince shadovar au visage allongé, peau gris cendré, cheveux noirs longs, yeux bleu acier et crocs visibles, robe noire à broderies argentées et bagues, manipulant les rêves d’un homme endormi dans un sanctuaire de Shar. Ombres violettes et vision de forteresse et soldats, bannière à épée argentée et disque de Shar, statue voilée. Scène onirique et détails de parure interprétatifs validés artistiquement.",
       "originalLibraryId": "libfile_30396d9ca3b481918c16f931491f6284",
       "originalFileId": "file_00000000c30c82469000ca8b440f40ff",
-      "formatCible": "WebP 504 × 768 qualité 90"
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "gitBlobSHA": "f689d6f8e93e50428b0ff59af1c7c3803831e55f",
+      "sha256WebP": "3f58edd74fa3decbb489f3dfd1d12dbcb402ee7e1ed9469b08f66ec8cae7be00",
+      "dimensionsVerifiees": "504 × 768",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0c70313cda12538135656d4571b8a8329ef21dff/portrait-05-09.webp"
     },
     {
       "id": "05-10",
@@ -892,15 +900,19 @@
       "nom": "Gaelan Bayle",
       "faction": "Voleurs de l'Ombre",
       "rarete": "Commun",
-      "statut": "valide_a_integrer",
+      "statut": "integre_depot",
       "fichier": "portrait-07-04.webp",
       "validation": "Utilisateur, 2026-12-09",
-      "integration": "En attente, original archivé en bibliothèque",
+      "integration": "V0.7.1, fichier publié et SHA Git vérifié, correspondance et cache PWA vérifiés ; contrôle visuel du WebP local sans bande étirée. Affichage sur téléphone non testé.",
       "affichageTelephoneConfirme": null,
       "descriptionValidee": "Humain au visage étroit et anguleux, nez aquilin, front dégarni, cheveux bruns ondulés mi-longs, moustache et bouc grisonnant, cicatrice de la joue, sourire intéressé. Négociation dans sa demeure d’Athkatla, main tendue sans bague, autre main sur une bourse de cuir, dague discrète à la ceinture, petite boucle d’oreille argentée en forme de dague (réduite de moitié sur la dernière version), vêtements amniens bordeaux et ocre, carte, sceau et escalier, lumière chaude. Traits et accessoires interprétatifs validés par le joueur.",
       "originalLibraryId": "libfile_1bf64279aa6c8191ad2d56e5a1492592",
       "originalFileId": "file_0000000044b4820aafb2af0b187a7738",
-      "formatCible": "WebP 504 × 768 qualité 90"
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "gitBlobSHA": "18573ec849c4ae453bde1f8a7a6982f6100a51f9",
+      "sha256WebP": "dabbfb26bfd93f913dcfa779defadf1afec9730330260167306f97134497f02a",
+      "dimensionsVerifiees": "504 × 768",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0c70313cda12538135656d4571b8a8329ef21dff/portrait-07-04.webp"
     },
     {
       "id": "07-05",
@@ -2822,22 +2834,35 @@
       "rarete": "Commun",
       "statut": "integre_depot",
       "fichier": "portrait-24-08.webp",
-      "validation": "Utilisateur, lot 1, 2026-12-08",
-      "integration": "Présence dans le dépôt et correspondance dans MANUAL_PORTRAITS vérifiées",
+      "validation": "Utilisateur, correction validée le 2026-12-09",
+      "integration": "V0.7.1, fichier publié et SHA Git vérifié, correspondance et cache PWA vérifiés ; contrôle visuel du WebP local sans bande étirée. Affichage sur téléphone non testé.",
       "affichageTelephoneConfirme": null,
-      "gitBlobSHA": "85287d5014378909c8191afb4b281256107d63c9",
-      "descriptionValidee": "Chat gris tigré, ailes plumeuses sombres, yeux verts, sacoche, aux aguets sur une ruine au-dessus d’un refuge en feu.",
-      "formatCible": "WebP 504 × 768",
+      "gitBlobSHA": "414835e8abb649bd82e7e446ca62a15739d0a148",
+      "descriptionValidee": "Tressym gris tigré aux yeux verts, ailes plumeuses, sacoche, ruine forestière surplombant un refuge en feu ; version verticale sans bandes étirées.",
+      "formatCible": "WebP 504 × 768 qualité 90",
       "dimensionsVerifiees": "504 × 768",
-      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-24-08.webp",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0c70313cda12538135656d4571b8a8329ef21dff/portrait-24-08.webp",
       "correctionValidee": {
         "date": "2026-12-09",
         "description": "Tressym gris tigré aux yeux verts, ailes plumeuses, sacoche, ruine forestière surplombant un refuge en feu ; version verticale sans bandes étirées.",
         "originalLibraryId": "libfile_159779b4f7008191afd8a2207e6eb9aa",
         "originalFileId": "file_000000006f98824391e0e0e07d73c0e9",
-        "statut": "valide_a_remplacer",
-        "ancienGitBlobSHA": "85287d5014378909c8191afb4b281256107d63c9"
-      }
+        "statut": "integre_depot",
+        "ancienGitBlobSHA": "85287d5014378909c8191afb4b281256107d63c9",
+        "commitIntegration": "0c70313cda12538135656d4571b8a8329ef21dff"
+      },
+      "historiquePortraits": [
+        {
+          "gitBlobSHA": "85287d5014378909c8191afb4b281256107d63c9",
+          "descriptionValidee": "Chat gris tigré, ailes plumeuses sombres, yeux verts, sacoche, aux aguets sur une ruine au-dessus d’un refuge en feu.",
+          "validation": "Utilisateur, lot 1, 2026-12-08",
+          "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-24-08.webp",
+          "motifRemplacement": "Bandes étirées de remplissage"
+        }
+      ],
+      "originalLibraryId": "libfile_159779b4f7008191afd8a2207e6eb9aa",
+      "originalFileId": "file_000000006f98824391e0e0e07d73c0e9",
+      "sha256WebP": "39bd275bf21fff389080a9ade113962cde879fe2eef9984ef1f383e6f9c8c725"
     },
     {
       "id": "24-09",
@@ -2857,22 +2882,35 @@
       "rarete": "Commun",
       "statut": "integre_depot",
       "fichier": "portrait-24-10.webp",
-      "validation": "Utilisateur, lot 1, 2026-12-08",
-      "integration": "Présence dans le dépôt et correspondance dans MANUAL_PORTRAITS vérifiées",
+      "validation": "Utilisateur, correction validée le 2026-12-09",
+      "integration": "V0.7.1, fichier publié et SHA Git vérifié, correspondance et cache PWA vérifiés ; contrôle visuel du WebP local sans bande étirée. Affichage sur téléphone non testé.",
       "affichageTelephoneConfirme": null,
-      "gitBlobSHA": "6c53102be6d76248dfdf8a6303b3d21b7fdefd63",
-      "descriptionValidee": "Pixie rousse, ailes irisées intactes, sourire espiègle, accroupie sur une ruine forestière, illusion lumineuse.",
-      "formatCible": "WebP 504 × 768",
+      "gitBlobSHA": "3cc4b5b604875cd7128d258b7f75f137cdda2be2",
+      "descriptionValidee": "Pixie rousse aux ailes irisées intactes, accroupie sur une ruine forestière, illusion lumineuse ; version verticale sans bandes étirées.",
+      "formatCible": "WebP 504 × 768 qualité 90",
       "dimensionsVerifiees": "504 × 768",
-      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-24-10.webp",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0c70313cda12538135656d4571b8a8329ef21dff/portrait-24-10.webp",
       "correctionValidee": {
         "date": "2026-12-09",
         "description": "Pixie rousse aux ailes irisées intactes, accroupie sur une ruine forestière, illusion lumineuse ; version verticale sans bandes étirées.",
         "originalLibraryId": "libfile_3c747a2da020819182729ef104c490bd",
         "originalFileId": "file_00000000e42c8243896467cd1c696118",
-        "statut": "valide_a_remplacer",
-        "ancienGitBlobSHA": "6c53102be6d76248dfdf8a6303b3d21b7fdefd63"
-      }
+        "statut": "integre_depot",
+        "ancienGitBlobSHA": "6c53102be6d76248dfdf8a6303b3d21b7fdefd63",
+        "commitIntegration": "0c70313cda12538135656d4571b8a8329ef21dff"
+      },
+      "historiquePortraits": [
+        {
+          "gitBlobSHA": "6c53102be6d76248dfdf8a6303b3d21b7fdefd63",
+          "descriptionValidee": "Pixie rousse, ailes irisées intactes, sourire espiègle, accroupie sur une ruine forestière, illusion lumineuse.",
+          "validation": "Utilisateur, lot 1, 2026-12-08",
+          "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-24-10.webp",
+          "motifRemplacement": "Bandes étirées de remplissage"
+        }
+      ],
+      "originalLibraryId": "libfile_3c747a2da020819182729ef104c490bd",
+      "originalFileId": "file_00000000e42c8243896467cd1c696118",
+      "sha256WebP": "ba18193d08c4e2dae27bc68805beb903dbbd743512141bab9f9bab58fd1f5180"
     },
     {
       "id": "25-01",
@@ -3680,24 +3718,37 @@
       "rarete": "Commun",
       "statut": "integre_depot",
       "fichier": "portrait-31-10.webp",
-      "validation": "Utilisateur, lot 1, 2026-12-08",
-      "integration": "Présence dans le dépôt et correspondance dans MANUAL_PORTRAITS vérifiées",
+      "validation": "Utilisateur, correction validée le 2026-12-09",
+      "integration": "V0.7.1, fichier publié et SHA Git vérifié, correspondance et cache PWA vérifiés ; contrôle visuel du WebP local sans bande étirée. Affichage sur téléphone non testé.",
       "affichageTelephoneConfirme": null,
-      "gitBlobSHA": "8ee4c962d8eadb52137c348e14508fb9fc38a321",
-      "descriptionValidee": "Néogi à abdomen velu, cou de murène et membres articulés, travaille à son comptoir de Spelljammer avec registre, balance et fiole. Dernière version validée, ne pas remplacer.",
-      "formatCible": "WebP 504 × 768",
+      "gitBlobSHA": "7f8aa63f069232715979d5929e1e117c363444c0",
+      "descriptionValidee": "Néogi aubergiste, abdomen velu, cou sinueux, lunettes, étoffe pourpre, médaillon au gantelet de Torm, sert une chope au tonneau avec ses pattes antérieures ; pattes articulées mieux distinguées, sans étendard ni texte, vue sur les astéroïdes des Larmes de Séluné, Toril et un navire spelljammer. Scène artistique validée, géographie précise et anatomie non certifiées exhaustivement.",
+      "formatCible": "WebP 504 × 768 qualité 90",
       "dimensionsVerifiees": "504 × 768",
-      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0c70313cda12538135656d4571b8a8329ef21dff/portrait-31-10.webp",
       "correctionValidee": {
         "date": "2026-12-09",
         "description": "Néogi aubergiste, abdomen velu, cou sinueux, lunettes, étoffe pourpre, médaillon au gantelet de Torm, sert une chope au tonneau avec ses pattes antérieures ; pattes articulées mieux distinguées, sans étendard ni texte, vue sur les astéroïdes des Larmes de Séluné, Toril et un navire spelljammer. Scène artistique validée, géographie précise et anatomie non certifiées exhaustivement.",
         "originalLibraryId": "libfile_dc923626fdf081919a5e2b5b09818d56",
         "originalFileId": "file_00000000ff1c820a95d2e9bb7fe64d26",
-        "statut": "valide_a_remplacer",
-        "ancienGitBlobSHA": "8ee4c962d8eadb52137c348e14508fb9fc38a321"
-      }
+        "statut": "integre_depot",
+        "ancienGitBlobSHA": "8ee4c962d8eadb52137c348e14508fb9fc38a321",
+        "commitIntegration": "0c70313cda12538135656d4571b8a8329ef21dff"
+      },
+      "historiquePortraits": [
+        {
+          "gitBlobSHA": "8ee4c962d8eadb52137c348e14508fb9fc38a321",
+          "descriptionValidee": "Néogi à abdomen velu, cou de murène et membres articulés, travaille à son comptoir de Spelljammer avec registre, balance et fiole. Dernière version validée, ne pas remplacer.",
+          "validation": "Utilisateur, lot 1, 2026-12-08",
+          "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/ba6cd2cb0cc94e37395cfe74d0e032820d93e0fd/portrait-31-10.webp",
+          "motifRemplacement": "Bandes étirées de remplissage"
+        }
+      ],
+      "originalLibraryId": "libfile_dc923626fdf081919a5e2b5b09818d56",
+      "originalFileId": "file_00000000ff1c820a95d2e9bb7fe64d26",
+      "sha256WebP": "536716826b248e361031334ef3f324ef2badbffef31bd6407fcbe430b54fe422"
     }
   ],
-  "validesAIntegrer": 3,
-  "correctionsValideesAIntegrer": 3
+  "validesAIntegrer": 0,
+  "correctionsValideesAIntegrer": 0
 }

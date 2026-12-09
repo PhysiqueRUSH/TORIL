@@ -1802,7 +1802,13 @@
             "divinite": "Shar"
           },
           "portraitValideTORIL": "Prince shadovar massif en contre-plongée, casque à cornes métalliques, yeux rouge cuivré, armure noire aux reflets violets, cape pourpre, tabard noir, grande épée et magie d’ombre avec éclats de verre noir, reflet surnaturel, créature aberrante évoquant un phaerimm en arrière-plan, ruines néthériennes. Scène et détails interprétatifs validés artistiquement ; morphologie du phaerimm non certifiée.",
-          "originalPortraitLibraryId": "libfile_54ad20eecf808191aa790c5559007e49"
+          "originalPortraitLibraryId": "libfile_54ad20eecf808191aa790c5559007e49",
+          "portraitIntegration": {
+            "version": "0.7.1",
+            "commit": "0c70313cda12538135656d4571b8a8329ef21dff",
+            "fichier": "portrait-05-08.webp",
+            "gitBlobSHA": "f0abfd6fc0ec082a8fb220a0f5ac0f1d1fc6b63d"
+          }
         },
         {
           "id": "05-09",
@@ -1834,7 +1840,13 @@
             "divinite": "Shar"
           },
           "portraitValideTORIL": "Prince shadovar au visage allongé, peau gris cendré, cheveux noirs longs, yeux bleu acier et crocs visibles, robe noire à broderies argentées et bagues, manipulant les rêves d’un homme endormi dans un sanctuaire de Shar. Ombres violettes et vision de forteresse et soldats, bannière à épée argentée et disque de Shar, statue voilée. Scène onirique et détails de parure interprétatifs validés artistiquement.",
-          "originalPortraitLibraryId": "libfile_30396d9ca3b481918c16f931491f6284"
+          "originalPortraitLibraryId": "libfile_30396d9ca3b481918c16f931491f6284",
+          "portraitIntegration": {
+            "version": "0.7.1",
+            "commit": "0c70313cda12538135656d4571b8a8329ef21dff",
+            "fichier": "portrait-05-09.webp",
+            "gitBlobSHA": "f689d6f8e93e50428b0ff59af1c7c3803831e55f"
+          }
         },
         {
           "id": "05-10",
@@ -2322,7 +2334,13 @@
             "divinite": "Waukeen"
           },
           "portraitValideTORIL": "Humain au visage étroit et anguleux, nez aquilin, front dégarni, cheveux bruns ondulés mi-longs, moustache et bouc grisonnant, cicatrice de la joue, sourire intéressé. Négociation dans sa demeure d’Athkatla, main tendue sans bague, autre main sur une bourse de cuir, dague discrète à la ceinture, petite boucle d’oreille argentée en forme de dague (réduite de moitié sur la dernière version), vêtements amniens bordeaux et ocre, carte, sceau et escalier, lumière chaude. Traits et accessoires interprétatifs validés par le joueur.",
-          "originalPortraitLibraryId": "libfile_1bf64279aa6c8191ad2d56e5a1492592"
+          "originalPortraitLibraryId": "libfile_1bf64279aa6c8191ad2d56e5a1492592",
+          "portraitIntegration": {
+            "version": "0.7.1",
+            "commit": "0c70313cda12538135656d4571b8a8329ef21dff",
+            "fichier": "portrait-07-04.webp",
+            "gitBlobSHA": "18573ec849c4ae453bde1f8a7a6982f6100a51f9"
+          }
         },
         {
           "id": "07-05",
@@ -7866,8 +7884,16 @@
             "description": "Tressym gris tigré aux yeux verts, ailes plumeuses, sacoche, ruine forestière surplombant un refuge en feu ; version verticale sans bandes étirées.",
             "originalLibraryId": "libfile_159779b4f7008191afd8a2207e6eb9aa",
             "originalFileId": "file_000000006f98824391e0e0e07d73c0e9",
-            "statut": "valide_a_remplacer",
-            "ancienGitBlobSHA": "85287d5014378909c8191afb4b281256107d63c9"
+            "statut": "integre_depot",
+            "ancienGitBlobSHA": "85287d5014378909c8191afb4b281256107d63c9",
+            "commitIntegration": "0c70313cda12538135656d4571b8a8329ef21dff"
+          },
+          "portraitValideTORIL": "Tressym gris tigré aux yeux verts, ailes plumeuses, sacoche, ruine forestière surplombant un refuge en feu ; version verticale sans bandes étirées.",
+          "portraitIntegration": {
+            "version": "0.7.1",
+            "commit": "0c70313cda12538135656d4571b8a8329ef21dff",
+            "fichier": "portrait-24-08.webp",
+            "gitBlobSHA": "414835e8abb649bd82e7e446ca62a15739d0a148"
           }
         },
         {
@@ -7940,8 +7966,16 @@
             "description": "Pixie rousse aux ailes irisées intactes, accroupie sur une ruine forestière, illusion lumineuse ; version verticale sans bandes étirées.",
             "originalLibraryId": "libfile_3c747a2da020819182729ef104c490bd",
             "originalFileId": "file_00000000e42c8243896467cd1c696118",
-            "statut": "valide_a_remplacer",
-            "ancienGitBlobSHA": "6c53102be6d76248dfdf8a6303b3d21b7fdefd63"
+            "statut": "integre_depot",
+            "ancienGitBlobSHA": "6c53102be6d76248dfdf8a6303b3d21b7fdefd63",
+            "commitIntegration": "0c70313cda12538135656d4571b8a8329ef21dff"
+          },
+          "portraitValideTORIL": "Pixie rousse aux ailes irisées intactes, accroupie sur une ruine forestière, illusion lumineuse ; version verticale sans bandes étirées.",
+          "portraitIntegration": {
+            "version": "0.7.1",
+            "commit": "0c70313cda12538135656d4571b8a8329ef21dff",
+            "fichier": "portrait-24-10.webp",
+            "gitBlobSHA": "3cc4b5b604875cd7128d258b7f75f137cdda2be2"
           }
         }
       ],
@@ -10250,8 +10284,16 @@
             "description": "Néogi aubergiste, abdomen velu, cou sinueux, lunettes, étoffe pourpre, médaillon au gantelet de Torm, sert une chope au tonneau avec ses pattes antérieures ; pattes articulées mieux distinguées, sans étendard ni texte, vue sur les astéroïdes des Larmes de Séluné, Toril et un navire spelljammer. Scène artistique validée, géographie précise et anatomie non certifiées exhaustivement.",
             "originalLibraryId": "libfile_dc923626fdf081919a5e2b5b09818d56",
             "originalFileId": "file_00000000ff1c820a95d2e9bb7fe64d26",
-            "statut": "valide_a_remplacer",
-            "ancienGitBlobSHA": "8ee4c962d8eadb52137c348e14508fb9fc38a321"
+            "statut": "integre_depot",
+            "ancienGitBlobSHA": "8ee4c962d8eadb52137c348e14508fb9fc38a321",
+            "commitIntegration": "0c70313cda12538135656d4571b8a8329ef21dff"
+          },
+          "portraitValideTORIL": "Néogi aubergiste, abdomen velu, cou sinueux, lunettes, étoffe pourpre, médaillon au gantelet de Torm, sert une chope au tonneau avec ses pattes antérieures ; pattes articulées mieux distinguées, sans étendard ni texte, vue sur les astéroïdes des Larmes de Séluné, Toril et un navire spelljammer. Scène artistique validée, géographie précise et anatomie non certifiées exhaustivement.",
+          "portraitIntegration": {
+            "version": "0.7.1",
+            "commit": "0c70313cda12538135656d4571b8a8329ef21dff",
+            "fichier": "portrait-31-10.webp",
+            "gitBlobSHA": "7f8aa63f069232715979d5929e1e117c363444c0"
           }
         }
       ],
