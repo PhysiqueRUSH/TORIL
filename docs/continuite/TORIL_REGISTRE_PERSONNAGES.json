@@ -3,7 +3,7 @@
   "catalogueVersion": "0.6.36",
   "catalogueCommit": "611cb89ef80328a794d0058d50d11fc15dd46238",
   "catalogueURL": "https://github.com/PhysiqueRUSH/TORIL/blob/611cb89ef80328a794d0058d50d11fc15dd46238/index.html",
-  "cards": 312,
+  "cards": 313,
   "factions": 31,
   "note": "Les statuts C/A/O sont ceux du catalogue, non une certification historique. Le socle combine catalogue et recherches ponctuelles; les enrichissements et le portrait sont des propositions originales pour TORIL, y compris les détails physiques non attestés. Les références de faction ne prouvent pas chaque détail individuel. Les périodes historiques coexistent selon les cartes. V0.7.0 : lire jeu_v070 pour les mécaniques publiées ; indices et raretés issus du catalogue expérimental retenu, pas une certification canonique exhaustive. V0.8.3 : la carte 07-05 utilise jeu_v0803 pour son talent ; le catalogue vivant reste prioritaire.",
   "factionsData": [
@@ -14555,10 +14555,40 @@
     }
   ],
   "snapshotJeu": {
-    "version": "0.9.0",
-    "commit": "eba7f55afe66f3338341eb7d489bf1f511c8d463",
-    "sourceMecaniqueComplete": "https://github.com/PhysiqueRUSH/TORIL/blob/eba7f55afe66f3338341eb7d489bf1f511c8d463/index.html",
+    "version": "0.9.1",
+    "commit": "2696096cfa0120c8863f0942043f9b25a56bffcd",
+    "sourceMecaniqueComplete": "https://github.com/PhysiqueRUSH/TORIL/blob/2696096cfa0120c8863f0942043f9b25a56bffcd/index.html",
     "date": "2026-12-09",
-    "note": "Mécaniques V0.9.0 dans jeu_v090, historiques préservés. Efficacité indicative issue d’un barème heuristique des caractéristiques et effets, non d’un classement individuel garanti. L’équilibrage a été testé en simulation. Vérification documentaire ciblée, pas de certification de toutes les biographies."
-  }
+    "note": "Mécaniques V0.9.0 conservées pour les 312 cartes de faction ; Drizzt indépendant V0.9.1. Code 00-01, sans faction (index technique 0)."
+  },
+  "independants": [
+    {
+      "id": "00-01",
+      "name": "Drizzt Do'Urden",
+      "factionId": null,
+      "faction": "Sans faction",
+      "statusCatalogue": "C",
+      "socle": "Né dans la maison Do’Urden à Menzoberranzan, Drizzt refuse la cruauté de la société drow et le culte de Lolth. Après des années d’errance dans l’Outreterre, il gagne la surface et devient un rôdeur du Nord. Avec sa panthère Guenhwyvar et les Compagnons du Hall, il défend ceux qui ont besoin de lui. Ses deux cimeterres, Twinkle et Icingdeath, sont indissociables de sa légende.",
+      "portraitTORIL": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction.",
+      "referencesIndividuelles": [
+        "https://www.dndbeyond.com/posts/2026-legendary-heroes-the-forgotten-realms-greatest",
+        "https://www.dndbeyond.com/posts/300-the-legend-of-drizzt-becoming-the-face-of-the",
+        "https://www.dndbeyond.com/posts/1027-drizzt-introducing-the-iconic-hero-of-dark"
+      ],
+      "jeu_v091": {
+        "rarete": "Mythique",
+        "pouvoir": 6,
+        "letalite": 6,
+        "prixPO": null,
+        "recrutement": "Lampe de Malaaq exclusivement",
+        "talent": {
+          "nom": "L’âme du rôdeur",
+          "effet": "Dans votre main de combat : +1 énergie au début de chaque duel (max. 15), même après avoir joué Drizzt. Ce soutien d’équipe ne peut pas être neutralisé. Son duel : si votre mise dépasse la mise adverse, +3 létalité (max. 10).",
+          "rules": "m>om:l3",
+          "teamEnergy": 1
+        },
+        "efficaciteIndicative": 100
+      }
+    }
+  ]
 }
