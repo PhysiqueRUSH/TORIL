@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
-  "version": "0.8.5",
-  "commitVerifie": "0a512070e605ed7e115043c7a0b3fdc9a5f27dd0",
+  "version": "0.8.6",
+  "commitVerifie": "1e40afbd7d8252df76ed7eaa528e2029ee4d8ebb",
   "total": 312,
-  "integresDepot": 29,
+  "integresDepot": 30,
   "aCreerOuVerifier": 282,
   "lot1": [
     "24-08",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "29 portraits intégrés, 1 validé en attente (Ama), 282 à créer ou vérifier. Ama : original validé et WebP préparé, non transféré.",
+  "note": "30 portraits intégrés, 282 à créer ou vérifier, aucun validé en attente. Ama : fichier existant, dimensions vérifiées, référence et cache ajoutés V0.8.6. Affichage téléphone non confirmé.",
   "portraits": [
     {
       "id": "01-01",
@@ -952,10 +952,10 @@
       "nom": "Ama",
       "faction": "Voleurs de l'Ombre",
       "rarete": "Commun",
-      "statut": "valide_a_integrer",
+      "statut": "integre_depot",
       "fichier": "portrait-07-07.webp",
       "validation": "Utilisateur, 9 décembre 2026 : dernière version sans étendards.",
-      "integration": "En attente du lot 3 ; fichier WebP préparé, non transféré.",
+      "integration": "V0.8.6 : fichier WebP déjà présent dans le dépôt, association MANUAL_PORTRAITS et pré-cache ajoutés.",
       "affichageTelephoneConfirme": null,
       "descriptionValidee": "Ama, chevelure auburn relevée, visage singulier marqué d’une cicatrice, faux sourire malicieux, vêtement noir soigné brodé d’or, main ornée d’une bague offerte au baisemain d’un inconnu partiellement vu de dos ; complices sous les arcades, lanternes et architecture d’Athkatla, sans étendards à symboles.",
       "originalValide": {
@@ -966,7 +966,10 @@
       "formatCible": "WebP 504 × 768, qualité 90",
       "conversionLocaleSHA256": "eab5f68ee6fd753bdb90a5433b4638209adcbdc76f3236cc822b885387b7ddcf",
       "conversionLocaleFileId": "file_000000000800820a8131f1432d4f6d01",
-      "conversion": "Redimensionnement proportionnel et retrait de 8 px de décor de chaque côté sur l’original 1024 × 1536 ; contrôle visuel effectué."
+      "conversion": "Redimensionnement proportionnel et retrait de 8 px de décor de chaque côté sur l’original 1024 × 1536 ; contrôle visuel effectué.",
+      "gitBlobSHA": "c17c44c18bdc3167932a859a917f25d983e55791",
+      "dimensionsVerifiees": "504 × 768 (en-tête WebP du fichier GitHub)",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/1e40afbd7d8252df76ed7eaa528e2029ee4d8ebb/portrait-07-07.webp"
     },
     {
       "id": "07-08",
@@ -3770,6 +3773,6 @@
       "sha256WebP": "536716826b248e361031334ef3f324ef2badbffef31bd6407fcbe430b54fe422"
     }
   ],
-  "validesAIntegrer": 1,
+  "validesAIntegrer": 0,
   "correctionsValideesAIntegrer": 0
 }
