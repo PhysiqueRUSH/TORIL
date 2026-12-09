@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
-  "version": "0.8.9",
-  "commitVerifie": "3801741e46ef7603c64167307d9bf513c4dac61f",
-  "total": 312,
+  "version": "0.9.1",
+  "commitVerifie": "2696096cfa0120c8863f0942043f9b25a56bffcd",
+  "total": 313,
   "integresDepot": 32,
-  "aCreerOuVerifier": 280,
+  "aCreerOuVerifier": 281,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "32 portraits intégrés, 280 à créer ou vérifier, aucun validé en attente. Arilyn : transfert du WebP validé, référence et cache V0.8.9. Affichage téléphone non confirmé.",
+  "note": "32 portraits intégrés, 281 à créer ou vérifier, aucun validé en attente. Drizzt ajouté sans illustration ; respecter la validation individuelle et la charte.",
   "portraits": [
     {
       "id": "01-01",
@@ -3798,6 +3798,19 @@
       "originalLibraryId": "libfile_dc923626fdf081919a5e2b5b09818d56",
       "originalFileId": "file_00000000ff1c820a95d2e9bb7fe64d26",
       "sha256WebP": "536716826b248e361031334ef3f324ef2badbffef31bd6407fcbe430b54fe422"
+    },
+    {
+      "id": "00-01",
+      "nom": "Drizzt Do'Urden",
+      "faction": "Sans faction",
+      "rarete": "Mythique",
+      "statut": "a_creer",
+      "fichier": null,
+      "validation": null,
+      "integration": null,
+      "affichageTelephoneConfirme": null,
+      "formatCible": "WebP 504 × 768",
+      "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
   "validesAIntegrer": 0,
