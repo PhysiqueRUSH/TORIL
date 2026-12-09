@@ -174,6 +174,7 @@ body.modal-open{overflow:hidden}
 .toril-ui .duelcard .infochip .action-real{width:14px;height:14px}
 .ownership-status{display:inline-flex;align-items:center;margin-left:6px;vertical-align:middle}
 .ownership-status .action-art{width:16px;height:16px}
+.toril-cheat-form{display:grid;gap:7px;text-align:left}.toril-cheat-form label{font-size:14px;color:#eddfc6}.toril-cheat-form input{box-sizing:border-box;width:100%;min-width:0;padding:8px;font-size:16px}.toril-cheat-form .confirm-actions{margin-top:5px}.list-progress .toril-cheat-button{margin-left:auto}
 .list-progress{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0}
 .list-progress .progress{margin:0}
 .toril-ui .list-progress .reset-filters:not(.eq-slot):not(.eq-item):not(.infochip):not(.tiny):not(.exit){min-height:32px;padding:4px 12px;font-size:12px}
@@ -657,8 +658,34 @@ function malaaqRemaining(){return Math.max(0,state.sapphire-malaaqSession.dose)}
 function malaaqLevel(){let n=malaaqRemaining();if(n<=0)return 0;let limits=[50,100,200,400,800,1200,2500,5000,7500,10000];let i=limits.findIndex(v=>n<=v);return i<0?10:Math.min(10,i+1)}
 function setShopTab(tab){malaaqReset();shopTab=tab==='lamp'?'lamp':'cards';render();window.scrollTo(0,0)}
 function malaaqOddsHTML(odds){return '<div class="malaaq-odds">'+odds.prob.map((p,k)=>'<div class="malaaq-odds-row"><span style="color:'+RC[TORIL_RARITIES[k]]+'">'+TORIL_RARITIES[k]+'</span><span class="malaaq-odds-track"><i style="width:'+(p*100)+'%;background:'+RC[TORIL_RARITIES[k]]+'"></i></span><b>'+(p*100).toLocaleString('fr-FR',{maximumFractionDigits:2})+' %</b></div>').join('')+'</div>'}
+/* TEMPORARY: Bazaar test balances. Set false to remove access; existing balances remain. */
+const TORIL_BAZAAR_CHEAT=true;
+function torilCheatAllowed(){return TORIL_BAZAAR_CHEAT&&screen==='shop'&&shopTab==='cards'&&!(game&&!game.ended)}
+function torilCheatValue(raw,dust=false){
+ const v=String(raw).trim();
+ if(!(dust?/^\d+(?:[,.]\d{1,2})?$/:/^\d+$/).test(v))return null;
+ const [whole,fraction='']=v.split(/[,.]/);
+ const n=dust?Number(whole)*100+Number(fraction.padEnd(2,'0')):Number(whole);
+ return Number.isSafeInteger(n)&&n>=0&&n<=(dust?99999999999:999999999)?n:null;
+}
+function torilCheatOpen(){
+ if(!torilCheatAllowed())return;
+ closeDetail();
+ const ps=String(Math.floor(state.sapphire/100))+','+String(state.sapphire%100).padStart(2,'0');
+ document.getElementById('modal').innerHTML='<div class="overlay" onclick="if(event.target===this)closeDetail()"><div class="dialog confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="cheat-title"><div class="modal-head"><h2 id="cheat-title">Triche temporaire</h2><button type="button" class="modal-x" onclick="closeDetail()" aria-label="Fermer">'+ico('close')+'</button></div><form class="toril-cheat-form" onsubmit="event.preventDefault();torilCheatApply()"><label for="cheat-gold">Pièces d’or (PO)</label><input id="cheat-gold" type="text" inputmode="numeric" autocomplete="off" value="'+state.gold+'" required><label for="cheat-dust">Poudre de saphir (PS)</label><input id="cheat-dust" type="text" inputmode="decimal" autocomplete="off" value="'+ps+'" required><small>Les valeurs remplacent les soldes actuels.</small><small id="cheat-error" role="alert" style="color:#f19b8b"></small><div class="confirm-actions"><button type="button" onclick="closeDetail()">Annuler</button><button type="submit" class="primary">Appliquer</button></div></form></div></div>';
+}
+function torilCheatApply(){
+ if(!torilCheatAllowed())return;
+ const gold=torilCheatValue(document.getElementById('cheat-gold')?.value),dust=torilCheatValue(document.getElementById('cheat-dust')?.value,true),error=document.getElementById('cheat-error');
+ if(gold===null||dust===null){if(error)error.textContent='Saisis des valeurs positives ou nulles (PO entières, PS à deux décimales au plus, maximum 999 999 999 PO et 999 999 999,99 PS).';return}
+ const oldGold=state.gold,oldDust=state.sapphire;
+ state.gold=gold;state.sapphire=dust;save();
+ if(!saveOK){state.gold=oldGold;state.sapphire=oldDust;if(error)error.textContent='Sauvegarde impossible : soldes inchangés.';return}
+ closeDetail();render();
+}
+function torilCheatButton(){return TORIL_BAZAAR_CHEAT?'<button type="button" class="reset-filters toril-cheat-button" title="Modifier les soldes pour les tests" onclick="torilCheatOpen()"'+(torilCheatAllowed()?'':' disabled')+'>Triche</button>':''}
 function malaaqShop(){
- if(shopTab==='cards')return priorListArt().replace('<h1>Le marché de Toril</h1>','<div class="malaaq-bazaar-head"><h1><span class="malaaq-bazaar-title">Bazaar des personnages</span></h1><button type="button" class="malaaq-entry" aria-label="Entrer chez Malaaq" title="La lampe de Malaaq" onclick="setShopTab(\'lamp\')"><img src="./ui-malaaq-lamp.webp" alt=""></button></div>');
+ if(shopTab==='cards')return priorListArt().replace('<h1>Le marché de Toril</h1>','<div class="malaaq-bazaar-head"><h1><span class="malaaq-bazaar-title">Bazaar des personnages</span></h1><button type="button" class="malaaq-entry" aria-label="Entrer chez Malaaq" title="La lampe de Malaaq" onclick="setShopTab(\'lamp\')"><img src="./ui-malaaq-lamp.webp" alt=""></button></div>').replace(/(<div class="list-progress"><p class="progress">[^<]*<\/p>)/,(_,head)=>head+torilCheatButton());
  const m=malaaqSession,min=malaaqMinimum(),avail=malaaqAvailable(),odds=malaaqOdds(m.dose);
  const active=avail&&['idle','rubbing','paused'].includes(m.phase);
  const blocked=(!avail&&['idle','paused'].includes(m.phase))?'<span class="malaaq-lock" aria-label="'+(!Number.isFinite(min)?'Collection complète':game&&!game.ended?'Combat en cours':'Minimum '+formatDust(min)+' PS')+'">'+ico('lock')+(Number.isFinite(min)&&!(game&&!game.ended)?'<b>'+formatDust(min)+' PS</b>':'')+'</span>':'';
@@ -723,12 +750,12 @@ const priorCardArt=card;
 card=function(c,opt={}){let h=priorCardArt(c,opt);if(TORIL_ART)h=h.replace('⚔ '+c.p+'</span>',''+c.p+'</span>').replace('✦ '+c.l+'</span>',''+c.l+'</span>');return h;};
 function torilExtras(){return '<div class="toril-extras">'+[['encyclopedia','Encyclopédie'],['multiplayer','Multijoueur'],['settings','Paramètres']].map(([id,name])=>'<button onclick="go(\''+id+'\')">'+ico(id)+'<span>'+name+'</span></button>').join('')+'</div>'}
 const priorHome=home;
-home=function(){let h=priorHome().replace('V0.5.1','V0.7.9');return h.replace('<details class="panel">',(state.needsFactionChoice&&state.played===0&&!game?starterChoiceHTML():'')+torilExtras()+'<details class="panel">')};
+home=function(){let h=priorHome().replace('V0.5.1','V0.7.10');return h.replace('<details class="panel">',(state.needsFactionChoice&&state.played===0&&!game?starterChoiceHTML():'')+torilExtras()+'<details class="panel">')};
 const priorListArt=listPage;
 listPage=function(){
  if(screen==='encyclopedia')return '<h1>'+ico('encyclopedia')+' Encyclopédie</h1><p>'+CARDS.length+' personnages · '+DATA.length+' factions</p>'+(TORIL_ART?'<img class="card-back-preview" src="./ui-card-back.webp" alt="Dos des cartes TORIL">':'')+DATA.map(f=>'<details class="panel"><summary>'+esc(f.name)+' · '+esc(f.region)+'</summary><p>'+esc(f.bonus)+' — '+esc(f.rule)+'</p><div class="toril-sublist">'+f.cards.map(c=>'<button onclick="detail(\''+c.id+'\')">'+esc(c.name)+'</button>').join('')+'</div></details>').join('');
  if(screen==='multiplayer')return '<h1>'+ico('multiplayer')+' Multijoueur</h1><div class="panel">Le mode local entre deux téléphones est prévu mais pas encore disponible.</div><button onclick="go(\'battle\')">Combat contre l’ordinateur</button>';
- if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div><div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.7.9</small>';
+ if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div><div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.7.10</small>';
  if(screen==='shop')return malaaqShop();return priorListArt();
 };
 async function torilLoadArt(){try{const r=await fetch('./ui-ready.json',{cache:'no-cache'});if(!r.ok)return;const pack=await r.json();if(pack.version!=='0.6.0'||!Array.isArray(pack.assets)||pack.assets.length!==39)return;const checks=await Promise.all(pack.assets.map(path=>new Promise(resolve=>{if(!/^ui-[a-z-]+\.webp$/.test(path)){resolve(false);return}const img=new Image();img.onload=()=>resolve(true);img.onerror=()=>resolve(false);img.src='./'+path})));if(checks.some(x=>!x))return;TORIL_ART=true;document.documentElement.classList.add('toril-ui');if(!game)render()}catch(e){console.warn('Pack graphique TORIL non installé',e)}}
