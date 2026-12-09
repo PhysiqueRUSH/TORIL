@@ -7860,6 +7860,14 @@
               "rules": "m=0:ns2"
             },
             "divinite": "Lurue"
+          },
+          "correctionPortraitValidee": {
+            "date": "2026-12-09",
+            "description": "Tressym gris tigré aux yeux verts, ailes plumeuses, sacoche, ruine forestière surplombant un refuge en feu ; version verticale sans bandes étirées.",
+            "originalLibraryId": "libfile_159779b4f7008191afd8a2207e6eb9aa",
+            "originalFileId": "file_000000006f98824391e0e0e07d73c0e9",
+            "statut": "valide_a_remplacer",
+            "ancienGitBlobSHA": "85287d5014378909c8191afb4b281256107d63c9"
           }
         },
         {
@@ -7926,6 +7934,14 @@
               "rules": "first:sb"
             },
             "divinite": "Lurue"
+          },
+          "correctionPortraitValidee": {
+            "date": "2026-12-09",
+            "description": "Pixie rousse aux ailes irisées intactes, accroupie sur une ruine forestière, illusion lumineuse ; version verticale sans bandes étirées.",
+            "originalLibraryId": "libfile_3c747a2da020819182729ef104c490bd",
+            "originalFileId": "file_00000000e42c8243896467cd1c696118",
+            "statut": "valide_a_remplacer",
+            "ancienGitBlobSHA": "6c53102be6d76248dfdf8a6303b3d21b7fdefd63"
           }
         }
       ],
@@ -10228,6 +10244,14 @@
               "rules": "ahead:rd2"
             },
             "divinite": "Torm"
+          },
+          "correctionPortraitValidee": {
+            "date": "2026-12-09",
+            "description": "Néogi aubergiste, abdomen velu, cou sinueux, lunettes, étoffe pourpre, médaillon au gantelet de Torm, sert une chope au tonneau avec ses pattes antérieures ; pattes articulées mieux distinguées, sans étendard ni texte, vue sur les astéroïdes des Larmes de Séluné, Toril et un navire spelljammer. Scène artistique validée, géographie précise et anatomie non certifiées exhaustivement.",
+            "originalLibraryId": "libfile_dc923626fdf081919a5e2b5b09818d56",
+            "originalFileId": "file_00000000ff1c820a95d2e9bb7fe64d26",
+            "statut": "valide_a_remplacer",
+            "ancienGitBlobSHA": "8ee4c962d8eadb52137c348e14508fb9fc38a321"
           }
         }
       ],
