@@ -43,3 +43,6 @@ V0.7.6 : la planche transparente des coupes utilise le chemin versionné ui-mala
 V0.7.7 : les onze coupes de poudre doivent être découpées individuellement avant assemblage dans des cellules identiques, avec des marges alpha libres de fragments voisins. Atlas actif : ui-malaaq-powder-transparent-v077.webp.
 
 V0.7.9 : guide bleu translucide et aura de frottement calés sur la lampe réelle, calques 600×1204 transparents, effet doux sans clignotement et sans interception tactile ; les illustrations de scène et portraits validés restent intacts.
+
+## Interface V0.8.0
+Sherwood sur les textes, valeurs et champs ; recherche et sélecteurs dans les tons or vieilli et bleu nuit, réemploi des cadres, boutons et icônes déjà validés. Accueil : menu vertical et liens secondaires, Aventure inactive, actions horizontales espacées, aperçu de dix cartes sans scroll horizontal. Deck : cartes sélectionnées d’abord en grille compacte, réserve ensuite. Chroniques : panneaux et barres assortis, couleur discrète du résultat, détail des mains avec la carte officielle ; ne pas inventer les données des anciennes parties. Rendu sur téléphone à confirmer.
