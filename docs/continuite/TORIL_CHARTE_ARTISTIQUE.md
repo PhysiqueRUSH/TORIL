@@ -46,3 +46,5 @@ V0.7.9 : guide bleu translucide et aura de frottement calés sur la lampe réell
 
 ## Interface V0.8.0
 Sherwood sur les textes, valeurs et champs ; recherche et sélecteurs dans les tons or vieilli et bleu nuit, réemploi des cadres, boutons et icônes déjà validés. Accueil : menu vertical et liens secondaires, Aventure inactive, actions horizontales espacées, aperçu de dix cartes sans scroll horizontal. Deck : cartes sélectionnées d’abord en grille compacte, réserve ensuite. Chroniques : panneaux et barres assortis, couleur discrète du résultat, détail des mains avec la carte officielle ; ne pas inventer les données des anciennes parties. Rendu sur téléphone à confirmer.
+
+V0.8.2 — Combats Passés : aucun cadre ni tuile encadrée. Statistiques posées directement sur le fond du jeu, titres et chiffres Sherwood, espacement vertical, barres fines sans bordure, emblèmes officiels déjà disponibles, noms de personnages cliquables sans fond de bouton. Ce choix remplace les panneaux de chroniques de la V0.8.0.
