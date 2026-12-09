@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.7.3 — Bazaar de Malaaq**.
+Dernière vérification : 9 décembre 2026. **V0.7.4 — Bazaar de Malaaq**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `aab30da819048945a814a63ae1a70ba30fa9c3f4`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `82519cedf1a12fff32785822f2d0668a0c9779ea`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -26,6 +26,9 @@ V0.7.2 — Bazaar de Malaaq : navigation Bazaar (bouton lampe seul, retour Bazaa
 
 ## V0.7.3 — retouche tactile et titre
 V0.7.3 — retour téléphone du 9 décembre : la lampe visible occupe approximativement 28–49 % de la hauteur de la scène ; zone de frottement précédente 46–71 %, réalignée à 26–54 %, largeur 10–94 %, halo réaligné. Indication visible au-dessus de la scène, y compris motif d’indisponibilité (minimum de poudre ou combat actif). Titre Bazaar des personnages sans retour à la ligne, taille proportionnelle à la largeur et bouton lampe compact. Cache toril-pwa-v0703-malaaq-touch. Syntaxe JS et service worker vérifiée ; nouveau rendu et geste tactile à confirmer sur téléphone. Aucun changement de mécanique ni d’illustration.
+
+## V0.7.4 — lampe toujours interactive
+V0.7.4 — retour téléphone : la lampe ne réagissait pas en dessous du minimum car le bouton tactile était désactivé et les gestionnaires refusaient tout frottement. Correction : geste toujours possible en phase d’attente, y compris sans poudre ; aperçu gratuit avec halo pendant le frottement et apparition de Malaaq au relâchement, message exact sur le manque de poudre, sans débit ni recrutement. Si l’offrande est accessible, parcours normal inchangé ; minimum dynamique 12/30/60/100 PS, maximum 100 PS et probabilités inchangés. Gestion du pointeur tactile élargie. Tests syntaxe et 12 assertions simulées réussis (aperçu gratuit, toucher, absence de débit/recrutement, confirmation payante, protection fin de collection). Affichage réel sur téléphone et Pages restent à confirmer. Cache toril-pwa-v0704-malaaq-preview. Aucun asset, portrait, sauvegarde ou mécanisme de combat modifié.
 
 ## Prochaine étape
 Contrôler sur téléphone le Bazaar, le frottement, l’animation et le recrutement ; ajuster les sensations si nécessaire. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
