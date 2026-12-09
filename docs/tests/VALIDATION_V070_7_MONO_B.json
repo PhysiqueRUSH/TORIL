@@ -1,0 +1,480 @@
+{
+  "version": "experiment-7",
+  "source": "0baa68273a32eeba9e42427ca098f57ba132d78e",
+  "seed": 41836217,
+  "reps": 4,
+  "result": {
+    "games": 3720,
+    "duels": 13990,
+    "evals": 1312976,
+    "st": [
+      {
+        "id": 1,
+        "w": 111,
+        "l": 117,
+        "d": 12,
+        "ko": 58,
+        "kod": 80,
+        "score": 48.75
+      },
+      {
+        "id": 2,
+        "w": 134,
+        "l": 99,
+        "d": 7,
+        "ko": 39,
+        "kod": 16,
+        "score": 57.29
+      },
+      {
+        "id": 3,
+        "w": 136,
+        "l": 88,
+        "d": 16,
+        "ko": 76,
+        "kod": 51,
+        "score": 60
+      },
+      {
+        "id": 4,
+        "w": 120,
+        "l": 107,
+        "d": 13,
+        "ko": 86,
+        "kod": 69,
+        "score": 52.71
+      },
+      {
+        "id": 5,
+        "w": 117,
+        "l": 112,
+        "d": 11,
+        "ko": 78,
+        "kod": 81,
+        "score": 51.04
+      },
+      {
+        "id": 6,
+        "w": 108,
+        "l": 122,
+        "d": 10,
+        "ko": 79,
+        "kod": 62,
+        "score": 47.08
+      },
+      {
+        "id": 7,
+        "w": 103,
+        "l": 115,
+        "d": 22,
+        "ko": 62,
+        "kod": 56,
+        "score": 47.5
+      },
+      {
+        "id": 8,
+        "w": 126,
+        "l": 110,
+        "d": 4,
+        "ko": 65,
+        "kod": 94,
+        "score": 53.33
+      },
+      {
+        "id": 9,
+        "w": 127,
+        "l": 111,
+        "d": 2,
+        "ko": 92,
+        "kod": 75,
+        "score": 53.33
+      },
+      {
+        "id": 10,
+        "w": 96,
+        "l": 139,
+        "d": 5,
+        "ko": 74,
+        "kod": 115,
+        "score": 41.04
+      },
+      {
+        "id": 11,
+        "w": 113,
+        "l": 118,
+        "d": 9,
+        "ko": 66,
+        "kod": 81,
+        "score": 48.96
+      },
+      {
+        "id": 12,
+        "w": 116,
+        "l": 115,
+        "d": 9,
+        "ko": 68,
+        "kod": 77,
+        "score": 50.21
+      },
+      {
+        "id": 13,
+        "w": 128,
+        "l": 102,
+        "d": 10,
+        "ko": 48,
+        "kod": 18,
+        "score": 55.42
+      },
+      {
+        "id": 14,
+        "w": 127,
+        "l": 108,
+        "d": 5,
+        "ko": 98,
+        "kod": 79,
+        "score": 53.96
+      },
+      {
+        "id": 15,
+        "w": 115,
+        "l": 117,
+        "d": 8,
+        "ko": 66,
+        "kod": 70,
+        "score": 49.58
+      },
+      {
+        "id": 16,
+        "w": 116,
+        "l": 115,
+        "d": 9,
+        "ko": 87,
+        "kod": 88,
+        "score": 50.21
+      },
+      {
+        "id": 17,
+        "w": 113,
+        "l": 123,
+        "d": 4,
+        "ko": 74,
+        "kod": 77,
+        "score": 47.92
+      },
+      {
+        "id": 18,
+        "w": 116,
+        "l": 112,
+        "d": 12,
+        "ko": 76,
+        "kod": 61,
+        "score": 50.83
+      },
+      {
+        "id": 19,
+        "w": 117,
+        "l": 103,
+        "d": 20,
+        "ko": 68,
+        "kod": 14,
+        "score": 52.92
+      },
+      {
+        "id": 20,
+        "w": 106,
+        "l": 125,
+        "d": 9,
+        "ko": 69,
+        "kod": 82,
+        "score": 46.04
+      },
+      {
+        "id": 21,
+        "w": 90,
+        "l": 144,
+        "d": 6,
+        "ko": 74,
+        "kod": 128,
+        "score": 38.75
+      },
+      {
+        "id": 22,
+        "w": 102,
+        "l": 133,
+        "d": 5,
+        "ko": 61,
+        "kod": 99,
+        "score": 43.54
+      },
+      {
+        "id": 23,
+        "w": 105,
+        "l": 117,
+        "d": 18,
+        "ko": 61,
+        "kod": 67,
+        "score": 47.5
+      },
+      {
+        "id": 24,
+        "w": 117,
+        "l": 104,
+        "d": 19,
+        "ko": 48,
+        "kod": 16,
+        "score": 52.71
+      },
+      {
+        "id": 25,
+        "w": 128,
+        "l": 104,
+        "d": 8,
+        "ko": 82,
+        "kod": 65,
+        "score": 55
+      },
+      {
+        "id": 26,
+        "w": 103,
+        "l": 126,
+        "d": 11,
+        "ko": 73,
+        "kod": 91,
+        "score": 45.21
+      },
+      {
+        "id": 27,
+        "w": 123,
+        "l": 108,
+        "d": 9,
+        "ko": 86,
+        "kod": 56,
+        "score": 53.13
+      },
+      {
+        "id": 28,
+        "w": 114,
+        "l": 122,
+        "d": 4,
+        "ko": 66,
+        "kod": 82,
+        "score": 48.33
+      },
+      {
+        "id": 29,
+        "w": 111,
+        "l": 122,
+        "d": 7,
+        "ko": 72,
+        "kod": 92,
+        "score": 47.71
+      },
+      {
+        "id": 30,
+        "w": 122,
+        "l": 111,
+        "d": 7,
+        "ko": 79,
+        "kod": 73,
+        "score": 52.29
+      },
+      {
+        "id": 31,
+        "w": 110,
+        "l": 121,
+        "d": 9,
+        "ko": 57,
+        "kod": 73,
+        "score": 47.71
+      }
+    ]
+  },
+  "merged": [
+    {
+      "id": 1,
+      "name": "Ménestrels",
+      "score": 47.71,
+      "ko": 104
+    },
+    {
+      "id": 2,
+      "name": "Enclave d'Émeraude",
+      "score": 56.04,
+      "ko": 83
+    },
+    {
+      "id": 3,
+      "name": "Eldreth Veluuthra",
+      "score": 58.65,
+      "ko": 160
+    },
+    {
+      "id": 4,
+      "name": "Société du Kraken",
+      "score": 46.35,
+      "ko": 147
+    },
+    {
+      "id": 5,
+      "name": "Shadovars",
+      "score": 46.77,
+      "ko": 150
+    },
+    {
+      "id": 6,
+      "name": "Zhentarim",
+      "score": 51.04,
+      "ko": 167
+    },
+    {
+      "id": 7,
+      "name": "Voleurs de l'Ombre",
+      "score": 45.83,
+      "ko": 111
+    },
+    {
+      "id": 8,
+      "name": "Masques de la Nuit",
+      "score": 54.69,
+      "ko": 131
+    },
+    {
+      "id": 9,
+      "name": "Guilde de Xanathar",
+      "score": 51.25,
+      "ko": 184
+    },
+    {
+      "id": 10,
+      "name": "Rundeen",
+      "score": 47.71,
+      "ko": 170
+    },
+    {
+      "id": 11,
+      "name": "Magiciens Rouges de Thay",
+      "score": 45,
+      "ko": 114
+    },
+    {
+      "id": 12,
+      "name": "Confrérie des Arcanes",
+      "score": 49.48,
+      "ko": 145
+    },
+    {
+      "id": 13,
+      "name": "Rune Tordue",
+      "score": 51.77,
+      "ko": 91
+    },
+    {
+      "id": 14,
+      "name": "Culte du Dragon",
+      "score": 50.83,
+      "ko": 174
+    },
+    {
+      "id": 15,
+      "name": "Najara",
+      "score": 47.6,
+      "ko": 130
+    },
+    {
+      "id": 16,
+      "name": "Maison Se'Sehen",
+      "score": 51.77,
+      "ko": 188
+    },
+    {
+      "id": 17,
+      "name": "Maison Extaminos",
+      "score": 50.21,
+      "ko": 151
+    },
+    {
+      "id": 18,
+      "name": "Poing Enflammé",
+      "score": 49.79,
+      "ko": 135
+    },
+    {
+      "id": 19,
+      "name": "Dragons Pourpres",
+      "score": 53.33,
+      "ko": 136
+    },
+    {
+      "id": 20,
+      "name": "Bregan D'aerthe",
+      "score": 48.44,
+      "ko": 149
+    },
+    {
+      "id": 21,
+      "name": "Maison Baenre",
+      "score": 46.15,
+      "ko": 175
+    },
+    {
+      "id": 22,
+      "name": "Clan Battlehammer",
+      "score": 43.96,
+      "ko": 120
+    },
+    {
+      "id": 23,
+      "name": "Tribu du Loup Gris",
+      "score": 46.56,
+      "ko": 117
+    },
+    {
+      "id": 24,
+      "name": "Crocs-Boucliers (Fangshields)",
+      "score": 51.25,
+      "ko": 87
+    },
+    {
+      "id": 25,
+      "name": "Ono Kumi",
+      "score": 56.25,
+      "ko": 176
+    },
+    {
+      "id": 26,
+      "name": "Confrérie de la Flamme Véritable",
+      "score": 45.83,
+      "ko": 145
+    },
+    {
+      "id": 27,
+      "name": "Les Éternels (Everlasting)",
+      "score": 54.9,
+      "ko": 168
+    },
+    {
+      "id": 28,
+      "name": "Légion Dorée",
+      "score": 49.06,
+      "ko": 139
+    },
+    {
+      "id": 29,
+      "name": "Main de Vipère",
+      "score": 49.69,
+      "ko": 153
+    },
+    {
+      "id": 30,
+      "name": "Flotte Impériale Elfique",
+      "score": 53.13,
+      "ko": 157
+    },
+    {
+      "id": 31,
+      "name": "Néogis",
+      "score": 48.96,
+      "ko": 121
+    }
+  ]
+}
