@@ -1,7 +1,7 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.8.1 — libellé Aventure**.
+Dernière vérification : 9 décembre 2026. **V0.8.2 — statistiques de combat sans cadres**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
-Commit de mise à jour du jeu : `91a28f4685e43b9fdc270bf7e245344fb46c8a47`. Déploiement Pages et affichage réel sur téléphone à confirmer.
+Commit de mise à jour du jeu : `b79c810d520571ba2501c486b8e184934615f505`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
 312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 284 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
@@ -56,6 +56,9 @@ V0.8.0 — refonte de l’accueil, du deck et du profil demandée par le joueur.
 
 ## V0.8.1 — libellé Aventure
 V0.8.1 — à la demande du joueur, suppression de la mention « À venir » sur le bouton Aventure, qui conserve uniquement son intitulé, son cadenas et son état grisé/inactif. Aucune autre modification fonctionnelle ou graphique. Syntaxe JS/SW vérifiée, cache toril-pwa-v0801-adventure-label ; affichage Pages/téléphone à confirmer.
+
+## V0.8.2 — statistiques de combat sans cadres
+V0.8.2 — Combats Passés, demande joueur : suppression des cadres Profil, Chroniques de combat, Derniers combats et des tuiles individuelles. Statistiques directement sur le fond, titres et chiffres Sherwood, barres fines sans contour, emblèmes existants et noms cliquables pour les fiches. Les anciens enregistrements et l'enregistrement automatique des nouveaux combats restent intacts ; la liste chronologique est retirée de cet écran mais les détails sont toujours conservés dans la sauvegarde. Douze classements : personnages par victoires, efficacité, utilisation et défaites ; factions personnelles par victoires et efficacité ; factions adverses les plus vaincues et les plus redoutables ; personnages adverses les plus vaincus ; confrontations entre factions ; efficacité par rareté ; arènes favorables. Cinq premiers résultats puis extension sans cadre, taux avec minimum trois duels ou combats, volumes et pourcentages calculés sur les duels réellement joués (arènes et difficultés sur les combats). Ajout de l'énergie moyenne investie par duel gagné/perdu, du nombre moyen de duels et de l'écart de PV final moyen. Données détaillées sur les 500 derniers combats enregistrés depuis V0.8.0, anciens compteurs globaux préservés, aucune donnée inventée. Tests de syntaxe des quatre scripts et du SW, six duels de trois combats simulés, vérification des agrégats, seuils, données vides, identifiants inconnus et absence de cadres/liste historique ; catalogue, moteur, sauvegarde et portraits inchangés. Cache toril-pwa-v0802-combat-analysis ; rendu Android et déploiement Pages à confirmer.
 
 ## Prochaine étape
 Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Puis déterminer et valider le prochain lot de portraits. Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
