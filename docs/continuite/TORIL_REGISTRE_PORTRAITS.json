@@ -4,7 +4,7 @@
   "commitVerifie": "0a512070e605ed7e115043c7a0b3fdc9a5f27dd0",
   "total": 312,
   "integresDepot": 29,
-  "aCreerOuVerifier": 283,
+  "aCreerOuVerifier": 282,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "29 portraits intégrés, 283 à créer ou vérifier, aucun validé en attente. Mook : fichier existant, empreinte vérifiée, référence et cache ajoutés V0.8.5. Affichage téléphone non confirmé.",
+  "note": "29 portraits intégrés, 1 validé en attente (Ama), 282 à créer ou vérifier. Ama : original validé et WebP préparé, non transféré.",
   "portraits": [
     {
       "id": "01-01",
@@ -952,11 +952,21 @@
       "nom": "Ama",
       "faction": "Voleurs de l'Ombre",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "valide_a_integrer",
+      "fichier": "portrait-07-07.webp",
+      "validation": "Utilisateur, 9 décembre 2026 : dernière version sans étendards.",
+      "integration": "En attente du lot 3 ; fichier WebP préparé, non transféré.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Ama, chevelure auburn relevée, visage singulier marqué d’une cicatrice, faux sourire malicieux, vêtement noir soigné brodé d’or, main ornée d’une bague offerte au baisemain d’un inconnu partiellement vu de dos ; complices sous les arcades, lanternes et architecture d’Athkatla, sans étendards à symboles.",
+      "originalValide": {
+        "fileId": "file_0000000054a0820a9ba83389acae9059",
+        "nom": "a_richly_detailed_cinematic_fantasy_medieval_scen.png",
+        "sha256": "0dcef3dc328b6c18b75ae0bd0c2f6cc1ce1b9c3355d3759c704f685d2066df14"
+      },
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversionLocaleSHA256": "eab5f68ee6fd753bdb90a5433b4638209adcbdc76f3236cc822b885387b7ddcf",
+      "conversionLocaleFileId": "file_000000000800820a8131f1432d4f6d01",
+      "conversion": "Redimensionnement proportionnel et retrait de 8 px de décor de chaque côté sur l’original 1024 × 1536 ; contrôle visuel effectué."
     },
     {
       "id": "07-08",
@@ -3760,6 +3770,6 @@
       "sha256WebP": "536716826b248e361031334ef3f324ef2badbffef31bd6407fcbe430b54fe422"
     }
   ],
-  "validesAIntegrer": 0,
+  "validesAIntegrer": 1,
   "correctionsValideesAIntegrer": 0
 }

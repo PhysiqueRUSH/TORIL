@@ -4,7 +4,7 @@ Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://p
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 29 portraits présents et associés aux cartes ; 283 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
+312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 29 portraits présents et associés aux cartes ; 282 à créer ou vérifier, 1 validé en attente (Ama). Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` et catalogue vivant `index.html` font foi pour la mécanique ; données historiques préservées.
@@ -69,8 +69,11 @@ V0.8.2 — Combats Passés, demande joueur : suppression des cadres Profil, Chro
 ## V0.8.5 — portrait de Mook
 9 décembre 2026 — V0.8.5 : Mook 07-05 ne s’affichait pas car le WebP déjà présent dans le dépôt n’était pas référencé dans MANUAL_PORTRAITS. Association 07-05 → portrait-07-05.webp et ajout au pré-cache PWA. Fichier inchangé, WebP local décodé 504 × 768, SHA Git 3cb1af58d1d799fb0f3c00c0dd67408fa0dad62a identique au dépôt. Syntaxe des scripts et SW, rendu simulé de portraitArt, comparaison exacte du code hors association/version/cache vérifiés. 29 portraits intégrés, 283 à créer ou vérifier. Talent L’Œil des quais, autres cartes, sauvegardes et portraits inchangés. Cache toril-pwa-v0805-mook-portrait. Déploiement Pages et affichage réel Android à confirmer.
 
+## Validation artistique — Ama
+9 décembre 2026 — Ama (07-07), portrait définitif validé par l’utilisateur : Ama, chevelure auburn relevée, visage singulier marqué d’une cicatrice, faux sourire malicieux, vêtement noir soigné brodé d’or, main ornée d’une bague offerte au baisemain d’un inconnu partiellement vu de dos ; complices sous les arcades, lanternes et architecture d’Athkatla, sans étendards à symboles. Original conservé ; WebP 504 × 768 qualité 90 préparé par redimensionnement proportionnel avec retrait latéral de 8 px de chaque côté de l’original 1024 × 1536, contrôle visuel effectué. Pas d’intégration avant fin du lot ou demande explicite ; biographie, talent, statistiques et catalogue du jeu inchangés. Bilan : 29 intégrés, 1 validé en attente, 282 à créer ou vérifier. Prochain personnage : Arledrian 07-08.
+
 ## Prochaine étape
-Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook intégrée ; Ama 07-07 est le prochain portrait proposé, aucune image validée pour Ama. Ne pas régénérer les 29 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
+Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook intégrée ; Ama 07-07 validée en attente d’intégration. Prochain portrait : Arledrian 07-08. Ne pas régénérer les 30 portraits intégrés ou validés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
 
 ## Reprise
 Lire les cinq références et le catalogue actuel, vérifier le HEAD et la version de jeu ; sources officielles d’abord, respect des validations et des originaux, continuité et registre actualisés à chaque décision.
