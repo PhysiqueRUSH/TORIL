@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
-  "version": "0.7.1",
-  "commitVerifie": "0c70313cda12538135656d4571b8a8329ef21dff",
+  "version": "0.8.5",
+  "commitVerifie": "0a512070e605ed7e115043c7a0b3fdc9a5f27dd0",
   "total": 312,
-  "integresDepot": 28,
+  "integresDepot": 29,
   "aCreerOuVerifier": 283,
   "lot1": [
     "24-08",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "28 intégrés, 1 validé en attente, 283 à créer ou vérifier. Mook validée le 9 décembre, conversion locale préparée, non intégrée. Affichage téléphone non confirmé.",
+  "note": "29 portraits intégrés, 283 à créer ou vérifier, aucun validé en attente. Mook : fichier existant, empreinte vérifiée, référence et cache ajoutés V0.8.5. Affichage téléphone non confirmé.",
   "portraits": [
     {
       "id": "01-01",
@@ -919,10 +919,10 @@
       "nom": "Mook",
       "faction": "Voleurs de l'Ombre",
       "rarete": "Commun",
-      "statut": "valide_a_integrer",
+      "statut": "integre_depot",
       "fichier": "portrait-07-05.webp",
       "validation": "Utilisateur, 9 décembre 2026 : dernière version uniquement.",
-      "integration": "En attente du lot 3.",
+      "integration": "Fichier existant confirmé identique au WebP validé ; correspondance MANUAL_PORTRAITS et pré-cache ajoutés en V0.8.5.",
       "affichageTelephoneConfirme": null,
       "descriptionValidee": "Chevelure partiellement rasée, foulard masquant le bas du visage, espionnage de contrebande dans une ruelle portuaire d’Athkatla, expression méfiante et concentrée.",
       "originalValide": {
@@ -931,7 +931,10 @@
         "sha256": "5c8a531dd4ed4606e79703278a817ac7317703a7c7630bf82745751f6807a395"
       },
       "formatCible": "WebP 504 × 768, qualité 90",
-      "conversionLocaleSHA256": "ffa1962afc7cfbff270ba6bf93a6a53bc5132eb5a1adf1bb05f25935dbbfa01f"
+      "conversionLocaleSHA256": "ffa1962afc7cfbff270ba6bf93a6a53bc5132eb5a1adf1bb05f25935dbbfa01f",
+      "gitBlobSHA": "3cb1af58d1d799fb0f3c00c0dd67408fa0dad62a",
+      "dimensionsVerifiees": "504 × 768 (WebP local décodé, SHA Git identique au fichier du dépôt)",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0a512070e605ed7e115043c7a0b3fdc9a5f27dd0/portrait-07-05.webp"
     },
     {
       "id": "07-06",
@@ -3757,6 +3760,6 @@
       "sha256WebP": "536716826b248e361031334ef3f324ef2badbffef31bd6407fcbe430b54fe422"
     }
   ],
-  "validesAIntegrer": 1,
+  "validesAIntegrer": 0,
   "correctionsValideesAIntegrer": 0
 }

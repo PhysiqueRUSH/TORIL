@@ -1,10 +1,10 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.8.4 — L’Œil des quais (Mook)**.
+Dernière vérification : 9 décembre 2026. **V0.8.5 — portrait de Mook intégré**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 28 portraits présents et associés aux cartes ; 283 à créer ou vérifier, 1 validé en attente (Mook). Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
+312 cartes, 31 factions ; 80 communes, 66 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 29 portraits présents et associés aux cartes ; 283 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` et catalogue vivant `index.html` font foi pour la mécanique ; données historiques préservées.
@@ -66,8 +66,11 @@ V0.8.2 — Combats Passés, demande joueur : suppression des cadres Profil, Chro
 ## V0.8.4 — intitulé du talent de Mook
 9 décembre 2026 — V0.8.4 : sur demande du joueur, le talent de Mook (07-05) est renommé « L’Œil des quais », en référence à sa vigilance et à son rôle de lieutenante chargée de la contrebande sur les docks d’Athkatla (Baldur’s Gate II : https://encyclopedies.baldursgateworld.fr/mook/). Ancien intitulé « Refus de confrontation » remplacé dans la carte, le panneau de décision et la chronique de combat des futurs duels. Effet, règles, prix, statistiques, portrait et autres cartes inchangés. Syntaxe des scripts et du SW contrôlée ; comparaison exacte des données et du code hors intitulé/version. Cache toril-pwa-v0804-mook-name. Déploiement Pages et rendu sur téléphone non vérifiés.
 
+## V0.8.5 — portrait de Mook
+9 décembre 2026 — V0.8.5 : Mook 07-05 ne s’affichait pas car le WebP déjà présent dans le dépôt n’était pas référencé dans MANUAL_PORTRAITS. Association 07-05 → portrait-07-05.webp et ajout au pré-cache PWA. Fichier inchangé, WebP local décodé 504 × 768, SHA Git 3cb1af58d1d799fb0f3c00c0dd67408fa0dad62a identique au dépôt. Syntaxe des scripts et SW, rendu simulé de portraitArt, comparaison exacte du code hors association/version/cache vérifiés. 29 portraits intégrés, 283 à créer ou vérifier. Talent L’Œil des quais, autres cartes, sauvegardes et portraits inchangés. Cache toril-pwa-v0805-mook-portrait. Déploiement Pages et affichage réel Android à confirmer.
+
 ## Prochaine étape
-Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook validée, prochain personnage commun à déterminer (Ama 07-07 si l'ordre après Gaelan est conservé). Ne pas régénérer les 28 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
+Contrôler sur téléphone le nouvel accueil, le Deck, les chroniques, la lisibilité Sherwood et la navigation ; vérifier aussi le Bazaar, le frottement, l’animation et le recrutement. Poursuivre le lot 3 : Mook intégrée ; Ama 07-07 est le prochain portrait proposé, aucune image validée pour Ama. Ne pas régénérer les 29 portraits intégrés. Priorité au jeu réel, puis ajustements ciblés d’équilibrage si nécessaire. Les huit nouveaux personnages restent à documenter et valider.
 
 ## Reprise
 Lire les cinq références et le catalogue actuel, vérifier le HEAD et la version de jeu ; sources officielles d’abord, respect des validations et des originaux, continuité et registre actualisés à chaque décision.
