@@ -14058,7 +14058,7 @@
           "statusCatalogue": "C",
           "socle": "Jeune aigle géant mâle, chaotique bon, rôdeur 6 de Lurue, membre des Fangshields et de la Stormwind Aerie. Troisième porteur du nom ; éclaireur et combattant aérien, contacts chez les Ménestrels et l’Enclave d’Émeraude, porteur d’un anneau d’invisibilité héréditaire.",
           "enrichissementTORIL": "L’héritier des vents est un titre éditorial TORIL ; le talent adapte l’invisibilité à la mécanique existante, sans prétendre reproduire les règles D&D.",
-          "portraitTORIL": "Aigle géant mâle et jeune, plumes brunes, tête, cou et poitrine plus clairs, yeux noirs, bec et serres jaune-brun, pattes musculeuses. Anneau d’or héréditaire sur une serre, éventuellement amulette de protection naturelle. Scène de vol protecteur dans les terres sauvages, décor à valider ; aucune humanisation.",
+          "portraitTORIL": "Aigle géant brun à tête et cou dorés, ailes déployées, serres tendues, anneau d’or, survol d’un ravin brumeux et d’un pont suspendu rompu, un voyageur appelle à l’aide. Illustration originale validée, ne pas régénérer.",
           "referencesIndividuelles": [
             "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Champions%20of%20Valor.pdf#page=153",
             "https://www.realmshelps.net/faerun/organizations/fangshield.shtml",
@@ -14140,9 +14140,12 @@
           },
           "portraitValide": {
             "date": "2026-12-10",
-            "statut": "valide_a_integrer",
+            "statut": "integre_depot",
             "description": "Aigle géant brun à tête et cou dorés, ailes déployées, serres tendues, anneau d’or, survol d’un ravin brumeux et d’un pont suspendu rompu, un voyageur appelle à l’aide. Illustration originale validée, ne pas régénérer.",
-            "originalFileId": "file_000000003f208210ae30ab6232ac9113"
+            "originalFileId": "file_000000003f208210ae30ab6232ac9113",
+            "fichier": "portrait-24-04.webp",
+            "gitBlobSHA": "78ffd14ba889dc8170e785386942a1bcfd836923",
+            "version": "0.9.9"
           }
         },
         {
@@ -14216,7 +14219,7 @@
           "statusCatalogue": "C",
           "socle": "Lieutenant des centaures des Crocs-Boucliers, Dalthyria s’est vouée aux armes après la mort de l’un de ses trois enfants lors d’une attaque hobgobeline. Elle entraîne ses deux enfants survivants, tout en redoutant le jour où ils rejoindront ses rangs. Grâce à ses fers enchantés et à sa lance, elle mène les charges et les manœuvres de flanc, toujours prête à protéger les siens.",
           "enrichissementTORIL": "Silvanus retenu comme patron de jeu, cohérent avec Races of Faerûn mais non attesté pour Dalthyria. Charge fulgurante et titre adaptations ludiques.",
-          "portraitTORIL": "Portrait vertical fantasy peint, style TORIL/Baldur’s Gate II, Dalthyria — centaure adulte, guerrière athlétique, lieutenant des Crocs-Boucliers. Quatre pattes équines et torse féminin humain, barde de mailles, lance de cavalerie, épée longue, arc composite, fers de rapidité. Charge protectrice, décor et traits individuels interprétatifs. Sans texte ni cadre.",
+          "portraitTORIL": "Centaure adulte au corps bai sombre, chevelure châtain tressée, cotte de mailles et barde, lance en avant, arc et épée, fers magiques légèrement lumineux, mène une charge forestière avec d’autres centaures. Traits, peintures faciales et décor interprétatifs validés par le joueur.",
           "referencesIndividuelles": [
             "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Champions%20of%20Valor.pdf#page=147",
             "https://www.realmshelps.net/faerun/organizations/fangshield.shtml",
@@ -14298,9 +14301,12 @@
           },
           "portraitValide": {
             "date": "2026-12-10",
-            "statut": "valide_a_integrer",
+            "statut": "integre_depot",
             "description": "Centaure adulte au corps bai sombre, chevelure châtain tressée, cotte de mailles et barde, lance en avant, arc et épée, fers magiques légèrement lumineux, mène une charge forestière avec d’autres centaures. Traits, peintures faciales et décor interprétatifs validés par le joueur.",
-            "originalFileId": "file_00000000605882109aea01628f5a7218"
+            "originalFileId": "file_00000000605882109aea01628f5a7218",
+            "fichier": "portrait-24-06.webp",
+            "gitBlobSHA": "39f20a333688ee4e143f05cba9aec632209ef881",
+            "version": "0.9.9"
           }
         },
         {
@@ -14613,9 +14619,12 @@
           },
           "portraitValide": {
             "date": "2026-12-10",
-            "statut": "valide_a_integrer",
+            "statut": "integre_depot",
             "description": "Brenvol sous forme hybride de loup-garou, tête entièrement lupine, pelage gris et blanc, armure de cuir clouté, arc et masse, accroupi auprès d’un jeune lycanthrope qu’il protège et rassure dans une forêt nocturne. Médaillon central ajouré en argent, deux yeux bleus et sept étoiles cerclées, arche et suspensions selon la référence fournie par le joueur. Autres ornements et scène conservés conformément à la dernière demande de retouche. Scène et détails interprétatifs validés.",
-            "originalFileId": "file_00000000dcc482109629ebb63589c11e"
+            "originalFileId": "file_00000000dcc482109629ebb63589c11e",
+            "fichier": "portrait-24-11.webp",
+            "gitBlobSHA": "2633e7a3683ef692b6d5ab8258dcf06218ad4419",
+            "version": "0.9.9"
           }
         }
       ],

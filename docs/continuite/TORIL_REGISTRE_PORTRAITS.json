@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.8",
-  "commitVerifie": "e54711657045370a6e07769be84470d365e63cd0",
+  "version": "0.9.9",
+  "commitVerifie": "0638b0b2bd1c8e896cd1979983e357a766bb31ac",
   "total": 314,
-  "integresDepot": 35,
-  "aCreerOuVerifier": 279,
+  "integresDepot": 38,
+  "aCreerOuVerifier": 276,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "314 cartes, 35 portraits intégrés, 3 validés en attente (Stormwing, Dalthyria, Brenvol), 276 autres à créer ou vérifier.",
+  "note": "314 cartes, 38 portraits intégrés, aucun validé en attente, 276 autres à créer ou vérifier. Ne pas régénérer les portraits validés.",
   "portraits": [
     {
       "id": "01-01",
@@ -2848,10 +2848,10 @@
       "nom": "Stormwing",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Peu commun",
-      "statut": "valide_a_integrer",
-      "fichier": null,
+      "statut": "integre_depot",
+      "fichier": "portrait-24-04.webp",
       "validation": "Utilisateur, 10 décembre 2026 : portrait de Stormwing validé.",
-      "integration": null,
+      "integration": "V0.9.9 : original validé vérifié par SHA-256, conversion WebP 504 × 768 qualité 90, blob Git vérifié, association et pré-cache ajoutés.",
       "affichageTelephoneConfirme": null,
       "remplacement": {
         "ancienNom": "Gorrum",
@@ -2865,7 +2865,14 @@
         "sha256": "b59581757fd6c51ba4044a0ad2a967b0631927aad090822d2164b6dfb8a7602e",
         "dimensions": "1016 × 1548"
       },
-      "formatCible": "WebP 504 × 768 qualité 90"
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "conversion": "Redimensionnement proportionnel Lanczos avec recadrage marginal centré, sans étirement.",
+      "conversionLocaleSHA256": "0d5350ddcc61170faebfc173454b0bfb3efcc6e4300181293e342b091fb7f60f",
+      "conversionLocaleFileId": "file_000000007748820a85bba400c78beed5",
+      "poidsOctets": 121156,
+      "gitBlobSHA": "78ffd14ba889dc8170e785386942a1bcfd836923",
+      "dimensionsVerifiees": "504 × 768",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0638b0b2bd1c8e896cd1979983e357a766bb31ac/portrait-24-04.webp"
     },
     {
       "id": "24-05",
@@ -2897,10 +2904,10 @@
       "nom": "Dalthyria",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Rare",
-      "statut": "valide_a_integrer",
-      "fichier": null,
+      "statut": "integre_depot",
+      "fichier": "portrait-24-06.webp",
       "validation": "Utilisateur, 10 décembre 2026 : portrait de Dalthyria validé.",
-      "integration": null,
+      "integration": "V0.9.9 : original validé vérifié par SHA-256, conversion WebP 504 × 768 qualité 90, blob Git vérifié, association et pré-cache ajoutés.",
       "affichageTelephoneConfirme": null,
       "remplacement": {
         "ancienNom": "Calith",
@@ -2914,8 +2921,15 @@
         "sha256": "44bf85fbddef5c982fe323cf7b16b8a5af3f44645bad46bca6b4bf84ddd71b53",
         "dimensions": "1024 × 1536"
       },
-      "formatCible": "portrait-24-06.webp, 504 × 768, qualité 90",
-      "note": "WebP précédemment livré sous portrait-24-11.webp ; utiliser 24-06 après correction de l’attribution d’identifiant. Repartir du PNG validé avec recadrage marginal proportionnel sans étirement."
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "note": "Identifiant définitif 24-06 ; remplace l’ancien téléchargement mal nommé 24-11. Conversion proportionnelle depuis le PNG validé.",
+      "conversion": "Redimensionnement proportionnel Lanczos avec recadrage marginal centré, sans étirement.",
+      "conversionLocaleSHA256": "ea2c95d5a52054a26caaa9295f8e1915bc6cc35391e6556c009dbf7c12a06e61",
+      "conversionLocaleFileId": "file_00000000f9648210ae639829790c5be2",
+      "poidsOctets": 161872,
+      "gitBlobSHA": "39f20a333688ee4e143f05cba9aec632209ef881",
+      "dimensionsVerifiees": "504 × 768",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0638b0b2bd1c8e896cd1979983e357a766bb31ac/portrait-24-06.webp"
     },
     {
       "id": "24-07",
@@ -3037,10 +3051,10 @@
       "nom": "Brenvol Whitebrow",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Rare",
-      "statut": "valide_a_integrer",
-      "fichier": null,
+      "statut": "integre_depot",
+      "fichier": "portrait-24-11.webp",
       "validation": "Utilisateur, 10 décembre 2026 : dernière version hybride avec symbole de Séluné validée.",
-      "integration": null,
+      "integration": "V0.9.9 : original validé vérifié par SHA-256, conversion WebP 504 × 768 qualité 90, blob Git vérifié, association et pré-cache ajoutés.",
       "affichageTelephoneConfirme": null,
       "descriptionValidee": "Brenvol sous forme hybride de loup-garou, tête entièrement lupine, pelage gris et blanc, armure de cuir clouté, arc et masse, accroupi auprès d’un jeune lycanthrope qu’il protège et rassure dans une forêt nocturne. Médaillon central ajouré en argent, deux yeux bleus et sept étoiles cerclées, arche et suspensions selon la référence fournie par le joueur. Autres ornements et scène conservés conformément à la dernière demande de retouche. Scène et détails interprétatifs validés.",
       "originalValide": {
@@ -3053,7 +3067,14 @@
         "fileId": "file_000000000948820aa67599986e1a9ceb",
         "nom": "shared_image(7).webp"
       },
-      "formatCible": "portrait-24-11.webp, 504 × 768, qualité 90"
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "conversion": "Redimensionnement proportionnel Lanczos avec recadrage marginal centré, sans étirement.",
+      "conversionLocaleSHA256": "be529b944eb1780aa1ec19dd19662bb04a20de2c58bd32ad7968b560c3a3129b",
+      "conversionLocaleFileId": "file_000000005438820aa989df279482872b",
+      "poidsOctets": 151388,
+      "gitBlobSHA": "2633e7a3683ef692b6d5ab8258dcf06218ad4419",
+      "dimensionsVerifiees": "504 × 768",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/0638b0b2bd1c8e896cd1979983e357a766bb31ac/portrait-24-11.webp"
     },
     {
       "id": "25-01",
@@ -3905,6 +3926,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 3,
+  "validesAIntegrer": 0,
   "correctionsValideesAIntegrer": 0
 }
