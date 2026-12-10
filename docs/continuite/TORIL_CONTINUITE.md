@@ -1,10 +1,10 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 10 décembre 2026. **V0.9.7 — Dalthyria remplace Calith ; Stormwing validé**.
+Dernière vérification : 10 décembre 2026. **V0.9.8 — Brenvol, onze Crocs-Boucliers**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-313 cartes, 31 factions et un indépendant ; 35 portraits présents et associés, 278 à créer ou vérifier, aucun validé en attente. Les portraits validés sont à préserver. Les anciens états ci-dessous sont historiques. Les huit personnages supplémentaires envisagés restent à documenter et valider selon les décisions ultérieures.
+314 cartes, 31 factions et un indépendant ; 35 portraits présents et associés, 2 validés en attente, 277 autres à créer ou vérifier. Les portraits validés sont à préserver. Les anciens états ci-dessous sont historiques. Les huit personnages supplémentaires envisagés restent à documenter et valider selon les décisions ultérieures.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` est historique ; les entrées de version ultérieures et le catalogue vivant `index.html` font foi pour les changements récents.
@@ -162,3 +162,6 @@ Demande utilisateur : remplacer les comparateurs symboliques (>, <, ≥, ≤, =)
 
 ## V0.9.7 — Dalthyria et validation de Stormwing
 10 décembre 2026 — Dalthyria remplace Calith 24-06, seul non-canon encore sans portrait des Crocs-Boucliers ; Stormwing validé par le joueur, original conservé et référencé, non intégré. Dalthyria : guerrière centaure, lieutenant, biographie d’après Champions of Valor pp. 146–147 (texte consulté, capture PDF inaccessible) ; 5/5 Rare, 3 500 PO, Charge fulgurante first:a6, efficacité indicative provisoire 51. Silvanus est une attribution de jeu, non un fait biographique, cohérente avec Races of Faerûn. ID conservé, cartes possédées et decks migrent implicitement ; aucun changement aux sauvegardes. Aucun nouveau test de balance ; syntaxe des cinq scripts et du SW vérifiée et modifications ciblées. 313 cartes, 35 portraits intégrés, 1 validé en attente, 277 autres à créer ou vérifier. Brenvol Whitebrow à intégrer seulement après décision sur une onzième place ou autre solution préservant les portraits validés. Dalthyria : portrait à créer et valider. Cache toril-pwa-v097-dalthyria. Déploiement Pages et rendu Android à confirmer.
+
+## V0.9.8 — Brenvol Whitebrow, onzième Crocs-Boucliers
+10 décembre 2026 — le joueur valide le passage à onze et Dalthyria, puis demande Brenvol. Pour respecter simultanément la limite et les trois canons demandés, Dalthyria garde 24-06 (Calith demeure retiré et archivé), Brenvol reçoit 24-11. Corrige l'annonce antérieure qui conservait Calith, incompatible avec onze places et les six canons. Brenvol, rôdeur humain loup-garou naturel de Séluné, fils de Brena, source Champions of Valor pp. 80, 144–145 ; texte consulté, capture PDF inaccessible. Rare 5/4, 3 400 PO, Embuscade de la Meute Blanche !first:oa5;W:rally4, efficacité indicative 52 provisoire, pas de simulation d'équilibrage. Les cinq scripts et le SW passent le contrôle syntaxique. Cache v098. Aucun portrait intégré ou supprimé. Dalthyria et Stormwing validés en attente ; Dalthyria doit utiliser le nom portrait-24-06.webp (ancien téléchargement nommé 24-11 par erreur). 314 cartes, 35 portraits intégrés, 2 validés en attente, 277 autres à créer ou vérifier. Déploiement Pages et rendu Android non vérifiés ; les appareils en multijoueur doivent être actualisés ensemble.

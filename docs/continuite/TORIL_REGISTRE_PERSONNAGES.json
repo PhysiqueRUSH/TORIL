@@ -3,7 +3,7 @@
   "catalogueVersion": "0.6.36",
   "catalogueCommit": "611cb89ef80328a794d0058d50d11fc15dd46238",
   "catalogueURL": "https://github.com/PhysiqueRUSH/TORIL/blob/611cb89ef80328a794d0058d50d11fc15dd46238/index.html",
-  "cards": 313,
+  "cards": 314,
   "factions": 31,
   "note": "Les statuts C/A/O sont ceux du catalogue, non une certification historique. Le socle combine catalogue et recherches ponctuelles; les enrichissements et le portrait sont des propositions originales pour TORIL, y compris les détails physiques non attestés. Les références de faction ne prouvent pas chaque détail individuel. Les périodes historiques coexistent selon les cartes. V0.7.0 : lire jeu_v070 pour les mécaniques publiées ; indices et raretés issus du catalogue expérimental retenu, pas une certification canonique exhaustive. V0.8.3 : la carte 07-05 utilise jeu_v0803 pour son talent ; le catalogue vivant reste prioritaire.",
   "factionsData": [
@@ -14295,6 +14295,12 @@
               }
             },
             "motif": "Remplacement canonique demandé, seul personnage non canon sans portrait restant."
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "statut": "valide_a_integrer",
+            "description": "Centaure adulte au corps bai sombre, chevelure châtain tressée, cotte de mailles et barde, lance en avant, arc et épée, fers magiques légèrement lumineux, mène une charge forestière avec d’autres centaures. Traits, peintures faciales et décor interprétatifs validés par le joueur.",
+            "originalFileId": "file_00000000605882109aea01628f5a7218"
           }
         },
         {
@@ -14576,6 +14582,34 @@
               "rules": "first:sb"
             },
             "divinite": "Lurue"
+          }
+        },
+        {
+          "id": "24-11",
+          "name": "Brenvol Whitebrow",
+          "factionId": 24,
+          "faction": "Crocs-Boucliers (Fangshields)",
+          "statusCatalogue": "C",
+          "socle": "Fils de Brena, le jeune rôdeur de Séluné sert de lien entre les métamorphes de Faerûn et les Crocs-Boucliers. À l’aise sous les étoiles et malheureux entre quatre murs, il accueille les nouvelles recrues autour d’un repas de camp. Quand le danger menace, son flair et son compagnon loup guident la Meute Blanche vers ceux qui ont besoin d’aide. Il traque les lycanthropes cruels sans imposer sa propre condition à autrui.",
+          "enrichissementTORIL": "Titre et talent éditoriaux TORIL. Aucun événement inédit présenté comme canon.",
+          "portraitTORIL": "Portrait fantasy peint vertical, Brenvol Whitebrow en forme humaine, jeune homme élancé au teint hâlé, joues rouges, haut front, long nez, cheveux gris blanchis, cuir clouté, arc court, masse lourde, flèches argentées, pièces d’argent au symbole de Séluné (deux yeux, sept étoiles), compagnon loup. Guet nocturne discret, scène interprétative. Aucun cadre ni texte.",
+          "referencesIndividuelles": [
+            "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Champions%20of%20Valor.pdf#page=145",
+            "https://www.realmshelps.net/faerun/organizations/fangshield.shtml"
+          ],
+          "sourcePrimaire": "Champions of Valor, pp. 80 et 144–145. Texte consulté, capture PDF indisponible.",
+          "jeu_v098": {
+            "rarete": "Rare",
+            "pouvoir": 5,
+            "letalite": 4,
+            "prixPO": 3400,
+            "efficaciteIndicative": 52,
+            "talent": {
+              "nom": "Embuscade de la Meute Blanche",
+              "effet": "Vous réagissez : −5 attaque adverse. Victoire : Prochain duel, même faction : +4 attaque.",
+              "rules": "!first:oa5;W:rally4"
+            },
+            "divinite": "Selûne"
           }
         }
       ],

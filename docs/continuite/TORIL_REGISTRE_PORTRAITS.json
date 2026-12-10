@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.7",
-  "commitVerifie": "9c867622a2c7e9460806ff0887117b365fe756db",
-  "total": 313,
+  "version": "0.9.8",
+  "commitVerifie": "e54711657045370a6e07769be84470d365e63cd0",
+  "total": 314,
   "integresDepot": 35,
-  "aCreerOuVerifier": 278,
+  "aCreerOuVerifier": 279,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "35 portraits intégrés, 1 validé en attente (Stormwing), 277 autres à créer ou vérifier. Dalthyria remplace Calith, portrait à créer et valider.",
+  "note": "314 cartes, 35 portraits intégrés, 2 validés en attente (Stormwing et Dalthyria), 277 autres à créer ou vérifier. Brenvol 24-11, portrait à créer.",
   "portraits": [
     {
       "id": "01-01",
@@ -2897,16 +2897,25 @@
       "nom": "Dalthyria",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Rare",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
+      "validation": "Utilisateur, 10 décembre 2026 : portrait de Dalthyria validé.",
       "integration": null,
       "affichageTelephoneConfirme": null,
       "remplacement": {
         "ancienNom": "Calith",
         "date": "2026-12-10",
         "motif": "Canon, sans portrait validé à remplacer."
-      }
+      },
+      "descriptionValidee": "Centaure adulte au corps bai sombre, chevelure châtain tressée, cotte de mailles et barde, lance en avant, arc et épée, fers magiques légèrement lumineux, mène une charge forestière avec d’autres centaures. Traits, peintures faciales et décor interprétatifs validés par le joueur.",
+      "originalValide": {
+        "fileId": "file_00000000605882109aea01628f5a7218",
+        "nom": "a_dramatic_highly_detailed_fantasy_realistic_illu.png",
+        "sha256": "44bf85fbddef5c982fe323cf7b16b8a5af3f44645bad46bca6b4bf84ddd71b53",
+        "dimensions": "1024 × 1536"
+      },
+      "formatCible": "portrait-24-06.webp, 504 × 768, qualité 90",
+      "note": "WebP précédemment livré sous portrait-24-11.webp ; utiliser 24-06 après correction de l’attribution d’identifiant. Repartir du PNG validé avec recadrage marginal proportionnel sans étirement."
     },
     {
       "id": "24-07",
@@ -3022,6 +3031,17 @@
       "originalLibraryId": "libfile_3c747a2da020819182729ef104c490bd",
       "originalFileId": "file_00000000e42c8243896467cd1c696118",
       "sha256WebP": "ba18193d08c4e2dae27bc68805beb903dbbd743512141bab9f9bab58fd1f5180"
+    },
+    {
+      "id": "24-11",
+      "nom": "Brenvol Whitebrow",
+      "faction": "Crocs-Boucliers (Fangshields)",
+      "rarete": "Rare",
+      "statut": "a_creer",
+      "fichier": null,
+      "validation": null,
+      "integration": null,
+      "affichageTelephoneConfirme": null
     },
     {
       "id": "25-01",
@@ -3873,6 +3893,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 1,
+  "validesAIntegrer": 2,
   "correctionsValideesAIntegrer": 0
 }
