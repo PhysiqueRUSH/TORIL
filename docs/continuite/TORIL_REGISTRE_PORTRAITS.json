@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "version": "0.10.4",
+  "version": "0.10.5",
   "commitVerifie": "df329344ed2f60ef031b3936b5f821de47b6187e",
   "total": 314,
   "integresDepot": 41,
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "314 cartes, 41 portraits intégrés, 273 à créer ou vérifier. V0.10.4 : choix initial de difficulté uniquement, aucun portrait modifié.",
+  "note": "314 cartes, 41 portraits intégrés, 273 à créer ou vérifier. V0.10.5 : icônes de difficulté à uploader, aucun portrait de personnage modifié.",
   "portraits": [
     {
       "id": "01-01",

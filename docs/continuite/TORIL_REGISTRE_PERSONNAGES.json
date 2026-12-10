@@ -23623,5 +23623,61 @@
   "interface_v0104": {
     "version": "0.10.4",
     "note": "Choix explicite du niveau ; aucun changement individuel."
+  },
+  "interface_v0105": {
+    "version": "0.10.5",
+    "difficultes": [
+      {
+        "id": "easy",
+        "nom": "1 · Kobold",
+        "fichier": "ui-difficulty-01-kobold.webp"
+      },
+      {
+        "id": "novice",
+        "nom": "2 · Gnoll",
+        "fichier": "ui-difficulty-02-gnoll.webp"
+      },
+      {
+        "id": "scout",
+        "nom": "3 · Minotaure",
+        "fichier": "ui-difficulty-03-minotaure.webp"
+      },
+      {
+        "id": "normal",
+        "nom": "4 · Troll",
+        "fichier": "ui-difficulty-04-troll.webp"
+      },
+      {
+        "id": "veteran",
+        "nom": "5 · Illithid",
+        "fichier": "ui-difficulty-05-illithid.webp"
+      },
+      {
+        "id": "champion",
+        "nom": "6 · Rakshasa",
+        "fichier": "ui-difficulty-06-rakshasa.webp"
+      },
+      {
+        "id": "expert",
+        "nom": "7 · Tyrannœil",
+        "fichier": "ui-difficulty-07-tyrannoeil.webp"
+      },
+      {
+        "id": "paragon",
+        "nom": "8 · Marilith",
+        "fichier": "ui-difficulty-08-marilith.webp"
+      },
+      {
+        "id": "archmage",
+        "nom": "9 · Balor",
+        "fichier": "ui-difficulty-09-balor.webp"
+      },
+      {
+        "id": "demigod",
+        "nom": "10 · Grand dracosire rouge",
+        "fichier": "ui-difficulty-10-dracosire-rouge.webp"
+      }
+    ],
+    "statut": "code_intégré_images_en_attente_upload_manuel"
   }
 }
