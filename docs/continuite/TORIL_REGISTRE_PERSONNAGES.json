@@ -14137,6 +14137,12 @@
                 "divinite": "Grumbar"
               }
             }
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "statut": "valide_a_integrer",
+            "description": "Aigle géant brun à tête et cou dorés, ailes déployées, serres tendues, anneau d’or, survol d’un ravin brumeux et d’un pont suspendu rompu, un voyageur appelle à l’aide. Illustration originale validée, ne pas régénérer.",
+            "originalFileId": "file_000000003f208210ae30ab6232ac9113"
           }
         },
         {
@@ -14204,58 +14210,91 @@
         },
         {
           "id": "24-06",
-          "name": "Calith",
+          "name": "Dalthyria",
           "factionId": 24,
           "faction": "Crocs-Boucliers (Fangshields)",
-          "statusCatalogue": "O",
-          "socle": "Jeune dragon de cuivre allié des Crocs-Boucliers.",
-          "enrichissementTORIL": "Il transforme des pièges de brigands en farces humiliantes et escorte les voyageurs à travers les collines où il a installé son antre.",
-          "portraitTORIL": "Dragon de cuivre jeune, écailles cuivre vert-de-gris, cornes fines, yeux turquoise, ailes souples, museau souriant, queue en crochet ; silhouette joyeuse et rusée.",
-          "referencesIndividuelles": [],
-          "jeu_v0643": {
-            "rarete": "Épique",
+          "statusCatalogue": "C",
+          "socle": "Lieutenant des centaures des Crocs-Boucliers, Dalthyria s’est vouée aux armes après la mort de l’un de ses trois enfants lors d’une attaque hobgobeline. Elle entraîne ses deux enfants survivants, tout en redoutant le jour où ils rejoindront ses rangs. Grâce à ses fers enchantés et à sa lance, elle mène les charges et les manœuvres de flanc, toujours prête à protéger les siens.",
+          "enrichissementTORIL": "Silvanus retenu comme patron de jeu, cohérent avec Races of Faerûn mais non attesté pour Dalthyria. Charge fulgurante et titre adaptations ludiques.",
+          "portraitTORIL": "Portrait vertical fantasy peint, style TORIL/Baldur’s Gate II, Dalthyria — centaure adulte, guerrière athlétique, lieutenant des Crocs-Boucliers. Quatre pattes équines et torse féminin humain, barde de mailles, lance de cavalerie, épée longue, arc composite, fers de rapidité. Charge protectrice, décor et traits individuels interprétatifs. Sans texte ni cadre.",
+          "referencesIndividuelles": [
+            "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Champions%20of%20Valor.pdf#page=147",
+            "https://www.realmshelps.net/faerun/organizations/fangshield.shtml",
+            "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Races%20of%20Faerun.pdf#page=135"
+          ],
+          "sourcePrimaire": "Champions of Valor, pp. 146–147, texte consulté, capture PDF indisponible.",
+          "jeu_v097": {
+            "rarete": "Rare",
             "pouvoir": 5,
-            "letalite": 6,
-            "prixPO": 9100
-          },
-          "jeu_v070": {
-            "rarete": "Peu commun",
-            "pouvoir": 5,
-            "letalite": 6,
-            "prixPO": 1200,
-            "efficaciteIndicative": 74,
+            "letalite": 5,
+            "prixPO": 3500,
+            "efficaciteIndicative": 51,
             "talent": {
-              "nom": "Souffle du dragon de cuivre",
-              "effet": "Si l’adversaire investit plus d’énergie que vous, vous réduisez le pouvoir adverse de 2 (sans le faire descendre sous 1).",
-              "rules": "om>m:op2"
+              "nom": "Charge fulgurante",
+              "effet": "Vous engagez : +6 attaque.",
+              "rules": "first:a6"
             },
-            "divinite": "Hlal"
+            "divinite": "Silvanus"
           },
-          "jeu_v090": {
-            "rarete": "Peu commun",
-            "pouvoir": 5,
-            "letalite": 6,
-            "prixPO": 1075,
-            "efficaciteIndicative": 59,
-            "talent": {
-              "nom": "Souffle du dragon de cuivre",
-              "effet": "Mise adverse > Votre mise : −2 pouvoir adverse (min. 1).",
-              "rules": "om>m:op2"
+          "remplacement": {
+            "date": "2026-12-10",
+            "ancienPersonnage": {
+              "id": "24-06",
+              "name": "Calith",
+              "factionId": 24,
+              "faction": "Crocs-Boucliers (Fangshields)",
+              "statusCatalogue": "O",
+              "socle": "Jeune dragon de cuivre allié des Crocs-Boucliers.",
+              "enrichissementTORIL": "Il transforme des pièges de brigands en farces humiliantes et escorte les voyageurs à travers les collines où il a installé son antre.",
+              "portraitTORIL": "Dragon de cuivre jeune, écailles cuivre vert-de-gris, cornes fines, yeux turquoise, ailes souples, museau souriant, queue en crochet ; silhouette joyeuse et rusée.",
+              "referencesIndividuelles": [],
+              "jeu_v0643": {
+                "rarete": "Épique",
+                "pouvoir": 5,
+                "letalite": 6,
+                "prixPO": 9100
+              },
+              "jeu_v070": {
+                "rarete": "Peu commun",
+                "pouvoir": 5,
+                "letalite": 6,
+                "prixPO": 1200,
+                "efficaciteIndicative": 74,
+                "talent": {
+                  "nom": "Souffle du dragon de cuivre",
+                  "effet": "Si l’adversaire investit plus d’énergie que vous, vous réduisez le pouvoir adverse de 2 (sans le faire descendre sous 1).",
+                  "rules": "om>m:op2"
+                },
+                "divinite": "Hlal"
+              },
+              "jeu_v090": {
+                "rarete": "Peu commun",
+                "pouvoir": 5,
+                "letalite": 6,
+                "prixPO": 1075,
+                "efficaciteIndicative": 59,
+                "talent": {
+                  "nom": "Souffle du dragon de cuivre",
+                  "effet": "Mise adverse > Votre mise : −2 pouvoir adverse (min. 1).",
+                  "rules": "om>m:op2"
+                },
+                "divinite": "Hlal"
+              },
+              "jeu_v092": {
+                "rarete": "Peu commun",
+                "pouvoir": 5,
+                "letalite": 6,
+                "prixPO": 1075,
+                "efficaciteIndicative": 59,
+                "talent": {
+                  "nom": "Souffle du dragon de cuivre",
+                  "effet": "L’adversaire mise plus d’énergie que vous : −2 pouvoir adverse (minimum 1).",
+                  "rules": "om>m:op2"
+                },
+                "divinite": "Hlal"
+              }
             },
-            "divinite": "Hlal"
-          },
-          "jeu_v092": {
-            "rarete": "Peu commun",
-            "pouvoir": 5,
-            "letalite": 6,
-            "prixPO": 1075,
-            "efficaciteIndicative": 59,
-            "talent": {
-              "nom": "Souffle du dragon de cuivre",
-              "effet": "L’adversaire mise plus d’énergie que vous : −2 pouvoir adverse (minimum 1).",
-              "rules": "om>m:op2"
-            },
-            "divinite": "Hlal"
+            "motif": "Remplacement canonique demandé, seul personnage non canon sans portrait restant."
           }
         },
         {

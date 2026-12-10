@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.6",
-  "commitVerifie": "bf079e5b4d67d5e3219462fed1340606282dc4ef",
+  "version": "0.9.7",
+  "commitVerifie": "9c867622a2c7e9460806ff0887117b365fe756db",
   "total": 313,
   "integresDepot": 35,
   "aCreerOuVerifier": 278,
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "35 portraits intégrés, 278 à créer ou vérifier, aucun validé en attente. Stormwing remplace Gorrum, portrait à créer et valider.",
+  "note": "35 portraits intégrés, 1 validé en attente (Stormwing), 277 autres à créer ou vérifier. Dalthyria remplace Calith, portrait à créer et valider.",
   "portraits": [
     {
       "id": "01-01",
@@ -2848,16 +2848,24 @@
       "nom": "Stormwing",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Peu commun",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
+      "validation": "Utilisateur, 10 décembre 2026 : portrait de Stormwing validé.",
       "integration": null,
       "affichageTelephoneConfirme": null,
       "remplacement": {
         "ancienNom": "Gorrum",
         "date": "2026-12-10",
         "motif": "Remplacement canonique ; aucun portrait antérieur validé."
-      }
+      },
+      "descriptionValidee": "Aigle géant brun à tête et cou dorés, ailes déployées, serres tendues, anneau d’or, survol d’un ravin brumeux et d’un pont suspendu rompu, un voyageur appelle à l’aide. Illustration originale validée, ne pas régénérer.",
+      "originalValide": {
+        "fileId": "file_000000003f208210ae30ab6232ac9113",
+        "nom": "l_aigle_d_or_au_dessus_des_brumes.png",
+        "sha256": "b59581757fd6c51ba4044a0ad2a967b0631927aad090822d2164b6dfb8a7602e",
+        "dimensions": "1016 × 1548"
+      },
+      "formatCible": "WebP 504 × 768 qualité 90"
     },
     {
       "id": "24-05",
@@ -2886,14 +2894,19 @@
     },
     {
       "id": "24-06",
-      "nom": "Calith",
+      "nom": "Dalthyria",
       "faction": "Crocs-Boucliers (Fangshields)",
-      "rarete": "Peu commun",
+      "rarete": "Rare",
       "statut": "a_creer",
       "fichier": null,
       "validation": null,
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "remplacement": {
+        "ancienNom": "Calith",
+        "date": "2026-12-10",
+        "motif": "Canon, sans portrait validé à remplacer."
+      }
     },
     {
       "id": "24-07",
@@ -3860,6 +3873,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 0,
+  "validesAIntegrer": 1,
   "correctionsValideesAIntegrer": 0
 }
