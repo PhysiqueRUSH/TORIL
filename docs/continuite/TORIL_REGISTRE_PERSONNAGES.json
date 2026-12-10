@@ -14592,7 +14592,7 @@
           "statusCatalogue": "C",
           "socle": "Fils de Brena, le jeune rôdeur de Séluné sert de lien entre les métamorphes de Faerûn et les Crocs-Boucliers. À l’aise sous les étoiles et malheureux entre quatre murs, il accueille les nouvelles recrues autour d’un repas de camp. Quand le danger menace, son flair et son compagnon loup guident la Meute Blanche vers ceux qui ont besoin d’aide. Il traque les lycanthropes cruels sans imposer sa propre condition à autrui.",
           "enrichissementTORIL": "Titre et talent éditoriaux TORIL. Aucun événement inédit présenté comme canon.",
-          "portraitTORIL": "Portrait fantasy peint vertical, Brenvol Whitebrow en forme humaine, jeune homme élancé au teint hâlé, joues rouges, haut front, long nez, cheveux gris blanchis, cuir clouté, arc court, masse lourde, flèches argentées, pièces d’argent au symbole de Séluné (deux yeux, sept étoiles), compagnon loup. Guet nocturne discret, scène interprétative. Aucun cadre ni texte.",
+          "portraitTORIL": "Brenvol sous forme hybride de loup-garou, tête entièrement lupine, pelage gris et blanc, armure de cuir clouté, arc et masse, accroupi auprès d’un jeune lycanthrope qu’il protège et rassure dans une forêt nocturne. Médaillon central ajouré en argent, deux yeux bleus et sept étoiles cerclées, arche et suspensions selon la référence fournie par le joueur. Autres ornements et scène conservés conformément à la dernière demande de retouche. Scène et détails interprétatifs validés.",
           "referencesIndividuelles": [
             "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Champions%20of%20Valor.pdf#page=145",
             "https://www.realmshelps.net/faerun/organizations/fangshield.shtml"
@@ -14610,6 +14610,12 @@
               "rules": "!first:oa5;W:rally4"
             },
             "divinite": "Selûne"
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "statut": "valide_a_integrer",
+            "description": "Brenvol sous forme hybride de loup-garou, tête entièrement lupine, pelage gris et blanc, armure de cuir clouté, arc et masse, accroupi auprès d’un jeune lycanthrope qu’il protège et rassure dans une forêt nocturne. Médaillon central ajouré en argent, deux yeux bleus et sept étoiles cerclées, arche et suspensions selon la référence fournie par le joueur. Autres ornements et scène conservés conformément à la dernière demande de retouche. Scène et détails interprétatifs validés.",
+            "originalFileId": "file_00000000dcc482109629ebb63589c11e"
           }
         }
       ],

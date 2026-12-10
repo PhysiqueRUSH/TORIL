@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "314 cartes, 35 portraits intégrés, 2 validés en attente (Stormwing et Dalthyria), 277 autres à créer ou vérifier. Brenvol 24-11, portrait à créer.",
+  "note": "314 cartes, 35 portraits intégrés, 3 validés en attente (Stormwing, Dalthyria, Brenvol), 276 autres à créer ou vérifier.",
   "portraits": [
     {
       "id": "01-01",
@@ -3037,11 +3037,23 @@
       "nom": "Brenvol Whitebrow",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Rare",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
+      "validation": "Utilisateur, 10 décembre 2026 : dernière version hybride avec symbole de Séluné validée.",
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Brenvol sous forme hybride de loup-garou, tête entièrement lupine, pelage gris et blanc, armure de cuir clouté, arc et masse, accroupi auprès d’un jeune lycanthrope qu’il protège et rassure dans une forêt nocturne. Médaillon central ajouré en argent, deux yeux bleus et sept étoiles cerclées, arche et suspensions selon la référence fournie par le joueur. Autres ornements et scène conservés conformément à la dernière demande de retouche. Scène et détails interprétatifs validés.",
+      "originalValide": {
+        "fileId": "file_00000000dcc482109629ebb63589c11e",
+        "nom": "a_highly_detailed_cinematic_fantasy_realistic_ill.png",
+        "sha256": "37972edc8e5880c81484c481927944cbbec9ecabb225adab1a0ac0e6f4efa911",
+        "dimensions": "1016 × 1548"
+      },
+      "referenceSymbole": {
+        "fileId": "file_000000000948820aa67599986e1a9ceb",
+        "nom": "shared_image(7).webp"
+      },
+      "formatCible": "portrait-24-11.webp, 504 × 768, qualité 90"
     },
     {
       "id": "25-01",
@@ -3893,6 +3905,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 2,
+  "validesAIntegrer": 3,
   "correctionsValideesAIntegrer": 0
 }
