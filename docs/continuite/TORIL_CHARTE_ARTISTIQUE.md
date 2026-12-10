@@ -50,3 +50,6 @@ Sherwood sur les textes, valeurs et champs ; recherche et sélecteurs dans les t
 V0.8.2 — Combats Passés : aucun cadre ni tuile encadrée. Statistiques posées directement sur le fond du jeu, titres et chiffres Sherwood, espacement vertical, barres fines sans bordure, emblèmes officiels déjà disponibles, noms de personnages cliquables sans fond de bouton. Ce choix remplace les panneaux de chroniques de la V0.8.0.
 
 V0.8.8 — Encyclopédie : titres de faction sur une ligne ou plusieurs selon la largeur, région sur une ligne distincte sous le nom, hiérarchie Sherwood, or clair pour la faction, gris doux pour la région et libellé discret or vieilli. Aucun portrait modifié ; panneaux et repli natif conservés.
+
+
+V0.10.0 : encyclopédie — emblème de faction à gauche, colonne fixe de 52 px, image contenue sans déformation, nom et région alignés dans la seconde colonne. Démarrage — écran d'allégeance dédié, cartes et dos de carte existants, trois coffres gratuits, Sherwood et palette or/bleu nuit, pas de nouvelle illustration ni cadre inventé. Talents et bonus rédigés en français complet, conditions et effets explicites, biographies affichées en immersion (pas de mention de source ou de canon), références préservées dans les registres.
