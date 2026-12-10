@@ -53,3 +53,6 @@ V0.8.8 — Encyclopédie : titres de faction sur une ligne ou plusieurs selon la
 
 
 V0.10.0 : encyclopédie — emblème de faction à gauche, colonne fixe de 52 px, image contenue sans déformation, nom et région alignés dans la seconde colonne. Démarrage — écran d'allégeance dédié, cartes et dos de carte existants, trois coffres gratuits, Sherwood et palette or/bleu nuit, pas de nouvelle illustration ni cadre inventé. Talents et bonus rédigés en français complet, conditions et effets explicites, biographies affichées en immersion (pas de mention de source ou de canon), références préservées dans les registres.
+
+
+V0.10.1 — Butin : le détail des gains est présenté dans une fenêtre utilisant les styles existants (Sherwood, or et bleu nuit), lignes lisibles avec facteurs à gauche et valeurs à droite. Fiches des personnages sans prime individuelle ; détail des gains conservé dans les nouveaux historiques, sans inventer de détail pour les anciens.

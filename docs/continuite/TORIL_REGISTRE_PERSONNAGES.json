@@ -23563,5 +23563,11 @@
       },
       "biographieJeu_v0100": "Né dans la maison Do’Urden à Menzoberranzan, Drizzt refuse la cruauté de la société drow et le culte de Lolth. Après des années d’errance dans l’Outreterre, il gagne la surface et devient un rôdeur du Nord. Avec sa panthère Guenhwyvar et les Compagnons du Hall, il défend ceux qui ont besoin de lui. Ses deux cimeterres, Twinkle et Icingdeath, sont indissociables de sa légende."
     }
-  ]
+  ],
+  "economieButin_v0101": {
+    "version": "0.10.1",
+    "commit": "df329344ed2f60ef031b3936b5f821de47b6187e",
+    "rapport": "docs/tests/BUTIN_V0101.json",
+    "note": "Aucune modification individuelle des personnages ; suppression des primes et calcul global du butin de combat. Le snapshot des caractéristiques reste celui de V0.10.0."
+  }
 }

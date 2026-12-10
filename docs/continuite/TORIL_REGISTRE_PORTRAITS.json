@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "version": "0.10.0",
-  "commitVerifie": "d571e146481e5b48e7f3d429b64d5f0b1da3946f",
+  "version": "0.10.1",
+  "commitVerifie": "df329344ed2f60ef031b3936b5f821de47b6187e",
   "total": 314,
   "integresDepot": 41,
   "aCreerOuVerifier": 273,
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "314 cartes, 41 portraits intégrés, aucun validé en attente, 273 à créer ou vérifier. Raretés et noms de faction alignés sur V0.10.0. Ne pas régénérer les portraits validés.",
+  "note": "314 cartes, 41 portraits intégrés, aucun validé en attente, 273 à créer ou vérifier. V0.10.1 : économie du combat uniquement, aucun portrait modifié. Ne pas régénérer les portraits validés.",
   "portraits": [
     {
       "id": "01-01",

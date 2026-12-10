@@ -269,5 +269,35 @@
       "invocations": 5,
       "merit": 1.935
     }
-  ]
+  ],
+  "additional": {
+    "games": 310,
+    "duels": 1187,
+    "actualFavors": 329,
+    "wins": 151,
+    "ko": 63,
+    "maxDust": 83,
+    "factors": {
+      "p": {
+        "gold": 546,
+        "dust": 54
+      },
+      "l": {
+        "gold": 544,
+        "dust": 54
+      },
+      "rarity": {
+        "gold": 540,
+        "dust": 54
+      }
+    },
+    "dom": {
+      "rules": true,
+      "detailRemoved": true,
+      "creditOnce": true,
+      "modal": true,
+      "archive": true,
+      "oldArchive": true
+    }
+  }
 }
