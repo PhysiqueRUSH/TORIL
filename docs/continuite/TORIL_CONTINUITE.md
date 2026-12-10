@@ -1,5 +1,5 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 10 décembre 2026. **V0.10.3 — difficultés du bestiaire**.
+Dernière vérification : 10 décembre 2026. **V0.10.4 — choix initial de difficulté**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
@@ -201,3 +201,7 @@ Sur demande du joueur, suppression de tous les textes explicatifs visibles avant
 
 ## V0.10.3 — Difficultés du bestiaire
 Proposition C explicitement validée par le joueur : 1 · Kobold ; 2 · Gnoll ; 3 · Minotaure ; 4 · Troll ; 5 · Illithid ; 6 · Rakshasa ; 7 · Tyrannœil ; 8 · Marilith ; 9 · Phaerimm vénérable ; 10 · Grand dracosire rouge. Renommage des dix libellés dans AI_LEVELS, réutilisés par le sélecteur, les historiques et le détail des gains. Identifiants internes, algorithmes IA, coefficients de récompense et sauvegardes inchangés. Écran de choix toujours sans explications. Cache toril-pwa-v0103-bestiaire. Syntaxe des scripts et correspondance des dix identifiants vérifiées ; déploiement Pages et rendu Android à confirmer. Aucun portrait modifié.
+
+
+## V0.10.4 — Choix initial de difficulté
+À l’ouverture de l’écran de combat IA sans partie active, le sélecteur affiche exactement « Choisir un niveau de difficulté ». Aucun niveau présélectionné ; Jouer reste désactivé jusqu’au choix explicite d’un des dix niveaux (et deck valide). Après sélection, le nom du niveau apparaît. Rejouer conserve le niveau du combat précédent ; quitter le combat réinitialise le choix. Aucun texte explicatif ajouté, aucune modification des IA, des gains, des personnages ni des portraits. Cache toril-pwa-v0104-choix-difficulte. Tests du rendu initial et sélectionné et syntaxe JavaScript réussis ; Pages et rendu Android à confirmer.
