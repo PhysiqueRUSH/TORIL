@@ -23573,5 +23573,51 @@
   "interface_v0102": {
     "version": "0.10.2",
     "note": "Écran de difficulté sans texte explicatif ; aucune modification des personnages."
+  },
+  "interface_v0103": {
+    "version": "0.10.3",
+    "difficultes": [
+      {
+        "id": "easy",
+        "nom": "1 · Kobold"
+      },
+      {
+        "id": "novice",
+        "nom": "2 · Gnoll"
+      },
+      {
+        "id": "scout",
+        "nom": "3 · Minotaure"
+      },
+      {
+        "id": "normal",
+        "nom": "4 · Troll"
+      },
+      {
+        "id": "veteran",
+        "nom": "5 · Illithid"
+      },
+      {
+        "id": "champion",
+        "nom": "6 · Rakshasa"
+      },
+      {
+        "id": "expert",
+        "nom": "7 · Tyrannœil"
+      },
+      {
+        "id": "paragon",
+        "nom": "8 · Marilith"
+      },
+      {
+        "id": "archmage",
+        "nom": "9 · Phaerimm vénérable"
+      },
+      {
+        "id": "demigod",
+        "nom": "10 · Grand dracosire rouge"
+      }
+    ],
+    "note": "Proposition C validée ; libellés seulement."
   }
 }

@@ -222,3 +222,7 @@ Suppression des primes individuelles de victoire et de prestige, de leur calcul 
 
 ## V0.10.2 — Écran de difficulté épuré
 Sur demande du joueur, suppression de tous les textes explicatifs visibles avant le combat IA : description du niveau, règles de mise et explication des gains. Seuls le titre, le sélecteur des dix difficultés et le bouton Jouer restent affichés. L’indication de deck insuffisant est conservée uniquement dans l’attribut title du bouton désactivé. Les règles, les IA, les gains, les historiques, les cartes et les portraits sont inchangés. Cache toril-pwa-v0102-difficulte. Contrôle du bloc HTML et de la syntaxe JavaScript réussi ; rendu Android et déploiement Pages non confirmés.
+
+
+## V0.10.3 — Difficultés du bestiaire
+Proposition C explicitement validée par le joueur : 1 · Kobold ; 2 · Gnoll ; 3 · Minotaure ; 4 · Troll ; 5 · Illithid ; 6 · Rakshasa ; 7 · Tyrannœil ; 8 · Marilith ; 9 · Phaerimm vénérable ; 10 · Grand dracosire rouge. Renommage des dix libellés dans AI_LEVELS, réutilisés par le sélecteur, les historiques et le détail des gains. Identifiants internes, algorithmes IA, coefficients de récompense et sauvegardes inchangés. Écran de choix toujours sans explications. Cache toril-pwa-v0103-bestiaire. Syntaxe des scripts et correspondance des dix identifiants vérifiées ; déploiement Pages et rendu Android à confirmer. Aucun portrait modifié.
