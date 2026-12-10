@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.11",
-  "commitVerifie": "c9dd377af379a92ffa89bb967ec599ca59380530",
+  "version": "0.9.12",
+  "commitVerifie": "13cd2f2f401f340892d4ddc831c01cfff6f877d9",
   "total": 314,
-  "integresDepot": 40,
-  "aCreerOuVerifier": 274,
+  "integresDepot": 41,
+  "aCreerOuVerifier": 273,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "314 cartes, 39 portraits intégrés, 0 validés en attente, 275 autres à créer ou vérifier. Ne pas régénérer les portraits validés.",
+  "note": "314 cartes, 41 portraits intégrés, 0 validés en attente, 273 autres à créer ou vérifier. Ne pas régénérer les portraits validés.",
   "portraits": [
     {
       "id": "01-01",
@@ -2866,11 +2866,26 @@
       "nom": "Étoile du Matin",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Rare",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "integre_depot",
+      "fichier": "portrait-24-03.webp",
+      "validation": "Illustration explicitement validée par le joueur le 10 décembre 2026.",
+      "integration": "Fichier, association MANUAL_PORTRAITS, descriptif artistique, version et pré-cache intégrés dans le même commit.",
+      "affichageTelephoneConfirme": null,
+      "date": "2026-12-10",
+      "description": "Licorne femelle blanche, puissante et athlétique, crinière humide indisciplinée, corne d’ivoire torsadée sans lueur, yeux brun doré, sabots fendus, cicatrice à l’épaule. Elle franchit un torrent forestier à l’aube, vigilante, sans harnachement ni magie visible. Scène et détails individuels interprétatifs validés par le joueur.",
+      "originalFileId": "file_00000000b9508210973d056ec033f0a7",
+      "originalLibraryFileId": "libfile_78f196eb00e481918053d289a8537d09",
+      "originalNom": "a_highly_detailed_realistic_fantasy_style_oil_pai.png",
+      "originalSHA256": "7e8bf17990b3fa255110e795b7bcbcb6af4656b1002ddc5e04e3c63ee8f70b6f",
+      "originalDimensions": "1018 × 1545",
+      "exportSHA256": "c67337605a86d40a997369d4f1ee4e7c96eaf9754e8644c5180fbc78dbe35d91",
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversion": "Recadrage latéral marginal centré, Lanczos, sans étirement.",
+      "gitBlobSHA": "ac75a609b5de8227262a19de9484d621359e8960",
+      "version": "0.9.12",
+      "commitIntegration": "13cd2f2f401f340892d4ddc831c01cfff6f877d9",
+      "dimensionsVerifiees": "504 × 768",
+      "descriptionValidee": "Licorne femelle blanche, puissante et athlétique, crinière humide indisciplinée, corne d’ivoire torsadée sans lueur, yeux brun doré, sabots fendus, cicatrice à l’épaule. Elle franchit un torrent forestier à l’aube, vigilante, sans harnachement ni magie visible. Scène et détails individuels interprétatifs validés par le joueur."
     },
     {
       "id": "24-04",

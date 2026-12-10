@@ -14037,7 +14037,7 @@
           "statusCatalogue": "C",
           "socle": "Licorne rôdeuse de Lurue, connue comme Light of the Morning Star, membre du cercle dirigeant des Crocs-Boucliers.",
           "enrichissementTORIL": "Elle conduit les voyageurs vers des refuges et représente la dignité des créatures que les chasseurs considèrent comme des trophées.",
-          "portraitTORIL": "Licorne féminine blanche, crinière argentée, yeux violets, corne torsadée nacrée, muscles fins, sabots lumineux, étoile naturelle au front ; lumière de sous-bois.",
+          "portraitTORIL": "Licorne femelle blanche, puissante et athlétique, crinière humide indisciplinée, corne d’ivoire torsadée sans lueur, yeux brun doré, sabots fendus, cicatrice à l’épaule. Elle franchit un torrent forestier à l’aube, vigilante, sans harnachement ni magie visible. Scène et détails individuels interprétatifs validés par le joueur.",
           "referencesIndividuelles": [
             "https://www.realmshelps.net/faerun/organizations/fangshield.shtml"
           ],
@@ -14085,6 +14085,25 @@
               "rules": "low:h2"
             },
             "divinite": "Lurue"
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "statut": "integre_depot",
+            "description": "Licorne femelle blanche, puissante et athlétique, crinière humide indisciplinée, corne d’ivoire torsadée sans lueur, yeux brun doré, sabots fendus, cicatrice à l’épaule. Elle franchit un torrent forestier à l’aube, vigilante, sans harnachement ni magie visible. Scène et détails individuels interprétatifs validés par le joueur.",
+            "originalFileId": "file_00000000b9508210973d056ec033f0a7",
+            "originalLibraryFileId": "libfile_78f196eb00e481918053d289a8537d09",
+            "originalNom": "a_highly_detailed_realistic_fantasy_style_oil_pai.png",
+            "originalSHA256": "7e8bf17990b3fa255110e795b7bcbcb6af4656b1002ddc5e04e3c63ee8f70b6f",
+            "originalDimensions": "1018 × 1545",
+            "fichier": "portrait-24-03.webp",
+            "exportSHA256": "c67337605a86d40a997369d4f1ee4e7c96eaf9754e8644c5180fbc78dbe35d91",
+            "formatCible": "WebP 504 × 768, qualité 90",
+            "conversion": "Recadrage latéral marginal centré, Lanczos, sans étirement.",
+            "gitBlobSHA": "ac75a609b5de8227262a19de9484d621359e8960",
+            "version": "0.9.12",
+            "commitIntegration": "13cd2f2f401f340892d4ddc831c01cfff6f877d9",
+            "dimensionsVerifiees": "504 × 768",
+            "integration": "Fichier, association MANUAL_PORTRAITS, descriptif artistique, version et pré-cache intégrés dans le même commit."
           }
         },
         {

@@ -1,10 +1,10 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 10 décembre 2026. **V0.9.11 — portrait de Brena Whitebrow intégré**.
+Dernière vérification : 10 décembre 2026. **V0.9.12 — portrait d’Étoile du Matin intégré**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-314 cartes, 31 factions et un indépendant ; 40 portraits intégrés, 0 validés en attente, 274 autres à créer ou vérifier.
+314 cartes, 31 factions et un indépendant ; 41 portraits intégrés, 0 validés en attente, 273 autres à créer ou vérifier.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` est historique ; les entrées de version ultérieures et le catalogue vivant `index.html` font foi pour les changements récents.
@@ -181,3 +181,7 @@ Portrait définitif 24-01 fourni et validé par le joueur, fichier WebP 504 × 7
 
 ## V0.9.11 — Brena Whitebrow — 10 décembre 2026
 Brena mature sous forme hybride de louve-garou, pelage gris et blanc, longue chevelure tressée, robe sacerdotale bleu nuit et argent, bâton en bois tenu à la main. Elle hurle sous la pleine lune sur un promontoire rocheux ; sa meute répond en contrebas, cairn et fleurs au premier plan. Scène de deuil interprétative, tenue et détails artistiques validés par le joueur ; ne pas régénérer. Original archivé en bibliothèque : libfile_09a16d9776e48191af5fa2bb3996124f ; SHA-256 6548d4824ff49903592ff0d9592c6f916f0bfa7938c63f412a4b0eb6f09d8a56. Export portrait-24-02.webp ; SHA-256 ffc87cb0a6c6896e32ff3cc01d41be6d7c2af7f95fb1f150d9d0b1a8039011d6 ; Git d4bcd7e1a64d3a9707358e8635dd31b1bade6782. Commit c9dd377af379a92ffa89bb967ec599ca59380530. Rare, 5/5, 3 500 PO, Lumière de Séluné, mécanique inchangée. Cache toril-pwa-v0911-brena. 314 cartes, 40 portraits intégrés, 0 validés en attente, 274 à créer ou vérifier. Fangshields : dix portraits intégrés sur onze ; prochaine étape Étoile du Matin (24-03). Déploiement Pages et affichage réel sur téléphone à confirmer.
+
+
+## V0.9.12 — Étoile du Matin — 10 décembre 2026
+Licorne femelle blanche, puissante et athlétique, crinière humide indisciplinée, corne d’ivoire torsadée sans lueur, yeux brun doré, sabots fendus, cicatrice à l’épaule. Elle franchit un torrent forestier à l’aube, vigilante, sans harnachement ni magie visible. Scène et détails individuels interprétatifs validés par le joueur. Original archivé en bibliothèque : libfile_78f196eb00e481918053d289a8537d09 ; SHA-256 7e8bf17990b3fa255110e795b7bcbcb6af4656b1002ddc5e04e3c63ee8f70b6f. Export portrait-24-03.webp ; SHA-256 c67337605a86d40a997369d4f1ee4e7c96eaf9754e8644c5180fbc78dbe35d91 ; Git ac75a609b5de8227262a19de9484d621359e8960. Commit 13cd2f2f401f340892d4ddc831c01cfff6f877d9. Rare, 5/5, 3 550 PO, Corne de Lurue, mécanique inchangée. Cache toril-pwa-v0912-etoile-du-matin. Contrôle visuel du WebP et syntaxique des cinq scripts et du service worker réussi. Copie intermédiaire privée sur Google Drive pour transfert. 314 cartes, 41 portraits intégrés, 0 validés en attente, 273 à créer ou vérifier. Crocs-Boucliers : 11 portraits intégrés sur 11 ; faction complète artistiquement. Prochain personnage selon choix du joueur. Déploiement Pages et affichage réel sur téléphone à confirmer.
