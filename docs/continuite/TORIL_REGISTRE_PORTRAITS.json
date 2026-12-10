@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.5",
-  "commitVerifie": "dc29d20bdb208a71b5e94923bbb2e5a7ee43201a",
+  "version": "0.9.6",
+  "commitVerifie": "bf079e5b4d67d5e3219462fed1340606282dc4ef",
   "total": 313,
   "integresDepot": 35,
   "aCreerOuVerifier": 278,
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "35 portraits intégrés, 278 à créer ou vérifier, aucun validé en attente. Borrin intégré ; ne pas régénérer les portraits validés.",
+  "note": "35 portraits intégrés, 278 à créer ou vérifier, aucun validé en attente. Stormwing remplace Gorrum, portrait à créer et valider.",
   "portraits": [
     {
       "id": "01-01",
@@ -2845,14 +2845,19 @@
     },
     {
       "id": "24-04",
-      "nom": "Gorrum",
+      "nom": "Stormwing",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Peu commun",
       "statut": "a_creer",
       "fichier": null,
       "validation": null,
       "integration": null,
-      "affichageTelephoneConfirme": null
+      "affichageTelephoneConfirme": null,
+      "remplacement": {
+        "ancienNom": "Gorrum",
+        "date": "2026-12-10",
+        "motif": "Remplacement canonique ; aucun portrait antérieur validé."
+      }
     },
     {
       "id": "24-05",

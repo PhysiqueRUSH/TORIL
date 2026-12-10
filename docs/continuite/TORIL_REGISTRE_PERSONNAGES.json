@@ -14052,58 +14052,91 @@
         },
         {
           "id": "24-04",
-          "name": "Gorrum",
+          "name": "Stormwing",
           "factionId": 24,
           "faction": "Crocs-Boucliers (Fangshields)",
-          "statusCatalogue": "O",
-          "socle": "Gargouille ailée bienveillante, garde nocturne d’un refuge isolé.",
-          "enrichissementTORIL": "Autrefois prise pour un monstre hostile, elle sauve des fugitifs d’un effondrement et choisit de surveiller leur nouveau sanctuaire.",
-          "portraitTORIL": "Gargouille de pierre grise, ailes membraneuses, museau massif, cornes irrégulières, mousse sur les épaules, fissures dorées, lanterne de refuge ; regard étonnamment doux.",
-          "referencesIndividuelles": [],
-          "jeu_v0643": {
-            "rarete": "Peu commun",
-            "pouvoir": 3,
-            "letalite": 6,
-            "prixPO": 700
-          },
-          "jeu_v070": {
-            "rarete": "Peu commun",
-            "pouvoir": 3,
-            "letalite": 6,
-            "prixPO": 1050,
-            "efficaciteIndicative": 60,
-            "talent": {
-              "nom": "Veille de pierre",
-              "effet": "Si vous investissez au maximum 1 point d’énergie, vous réduisez de 3 les dégâts directs que vous subissez (au minimum 1 dégât direct reste dû).",
-              "rules": "m<=1:rd3"
-            },
-            "divinite": "Grumbar"
-          },
-          "jeu_v090": {
+          "statusCatalogue": "C",
+          "socle": "Jeune aigle géant mâle, chaotique bon, rôdeur 6 de Lurue, membre des Fangshields et de la Stormwind Aerie. Troisième porteur du nom ; éclaireur et combattant aérien, contacts chez les Ménestrels et l’Enclave d’Émeraude, porteur d’un anneau d’invisibilité héréditaire.",
+          "enrichissementTORIL": "L’héritier des vents est un titre éditorial TORIL ; le talent adapte l’invisibilité à la mécanique existante, sans prétendre reproduire les règles D&D.",
+          "portraitTORIL": "Aigle géant mâle et jeune, plumes brunes, tête, cou et poitrine plus clairs, yeux noirs, bec et serres jaune-brun, pattes musculeuses. Anneau d’or héréditaire sur une serre, éventuellement amulette de protection naturelle. Scène de vol protecteur dans les terres sauvages, décor à valider ; aucune humanisation.",
+          "referencesIndividuelles": [
+            "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Champions%20of%20Valor.pdf#page=153",
+            "https://www.realmshelps.net/faerun/organizations/fangshield.shtml",
+            "https://www.d20srd.org/srd/monsters/eagleGiant.htm"
+          ],
+          "sourcePrimaire": "Champions of Valor (Wizards of the Coast, 2005), pp. 80 et 152 ; illustration Wayne England p. 152. Texte consulté, capture PDF indisponible.",
+          "jeu_v096": {
             "rarete": "Peu commun",
             "pouvoir": 3,
             "letalite": 6,
             "prixPO": 975,
             "efficaciteIndicative": 46,
             "talent": {
-              "nom": "Veille de pierre",
-              "effet": "Votre mise ≤ 1 : −3 dégâts subis (min. 1).",
-              "rules": "m<=1:rd3"
-            },
-            "divinite": "Grumbar"
-          },
-          "jeu_v092": {
-            "rarete": "Peu commun",
-            "pouvoir": 3,
-            "letalite": 6,
-            "prixPO": 975,
-            "efficaciteIndicative": 46,
-            "talent": {
-              "nom": "Veille de pierre",
+              "nom": "Anneau de l’aïeul",
               "effet": "Vous misez au maximum 1 point d’énergie : −3 dégâts subis (minimum 1).",
               "rules": "m<=1:rd3"
             },
-            "divinite": "Grumbar"
+            "divinite": "Lurue"
+          },
+          "remplacement": {
+            "date": "2026-12-10",
+            "motif": "Demande explicite du joueur de remplacer Gorrum par un Fangshield canonique ; identifiant et paramètres du duel conservés.",
+            "ancienPersonnage": {
+              "id": "24-04",
+              "name": "Gorrum",
+              "factionId": 24,
+              "faction": "Crocs-Boucliers (Fangshields)",
+              "statusCatalogue": "O",
+              "socle": "Gargouille ailée bienveillante, garde nocturne d’un refuge isolé.",
+              "enrichissementTORIL": "Autrefois prise pour un monstre hostile, elle sauve des fugitifs d’un effondrement et choisit de surveiller leur nouveau sanctuaire.",
+              "portraitTORIL": "Gargouille de pierre grise, ailes membraneuses, museau massif, cornes irrégulières, mousse sur les épaules, fissures dorées, lanterne de refuge ; regard étonnamment doux.",
+              "referencesIndividuelles": [],
+              "jeu_v0643": {
+                "rarete": "Peu commun",
+                "pouvoir": 3,
+                "letalite": 6,
+                "prixPO": 700
+              },
+              "jeu_v070": {
+                "rarete": "Peu commun",
+                "pouvoir": 3,
+                "letalite": 6,
+                "prixPO": 1050,
+                "efficaciteIndicative": 60,
+                "talent": {
+                  "nom": "Veille de pierre",
+                  "effet": "Si vous investissez au maximum 1 point d’énergie, vous réduisez de 3 les dégâts directs que vous subissez (au minimum 1 dégât direct reste dû).",
+                  "rules": "m<=1:rd3"
+                },
+                "divinite": "Grumbar"
+              },
+              "jeu_v090": {
+                "rarete": "Peu commun",
+                "pouvoir": 3,
+                "letalite": 6,
+                "prixPO": 975,
+                "efficaciteIndicative": 46,
+                "talent": {
+                  "nom": "Veille de pierre",
+                  "effet": "Votre mise ≤ 1 : −3 dégâts subis (min. 1).",
+                  "rules": "m<=1:rd3"
+                },
+                "divinite": "Grumbar"
+              },
+              "jeu_v092": {
+                "rarete": "Peu commun",
+                "pouvoir": 3,
+                "letalite": 6,
+                "prixPO": 975,
+                "efficaciteIndicative": 46,
+                "talent": {
+                  "nom": "Veille de pierre",
+                  "effet": "Vous misez au maximum 1 point d’énergie : −3 dégâts subis (minimum 1).",
+                  "rules": "m<=1:rd3"
+                },
+                "divinite": "Grumbar"
+              }
+            }
           }
         },
         {
