@@ -14373,7 +14373,7 @@
           "statusCatalogue": "O",
           "socle": "Minotaure prêtre de la paix et médiateur entre créatures et communautés humaines.",
           "enrichissementTORIL": "Il renonce aux traditions violentes de son ancienne bande après avoir été soigné par des voyageurs, puis consacre ses efforts aux trêves locales.",
-          "portraitTORIL": "Minotaure grand, pelage brun, cornes usées, yeux noisette, robe de lin crème sur cuir, bâton de pèlerin et symbole de paix ; visage calme.",
+          "portraitTORIL": "Minotaure massif au pelage brun, museau grisonnant, cornes usées, cicatrices, robe de lin crème et étoffes vertes et bleues, bâton de pèlerin, médaillon représentant une cascade. Assis près d'un pont de pierre et d'une rivière en automne, mains ouvertes, il facilite une trêve entre un humain et un hobgobelin. Scène et détails interprétatifs validés par le joueur.",
           "referencesIndividuelles": [],
           "jeu_v0643": {
             "rarete": "Commun",
@@ -14419,6 +14419,13 @@
               "rules": "loss:a5"
             },
             "divinite": "Eldath"
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "fichier": "portrait-24-09.webp",
+            "gitBlobSHA": "e77cb0f566c88dc276bc9e12b54bb8907cec7ca4",
+            "version": "0.9.5",
+            "description": "Minotaure massif au pelage brun, museau grisonnant, cornes usées, cicatrices, robe de lin crème et étoffes vertes et bleues, bâton de pèlerin, médaillon représentant une cascade. Assis près d'un pont de pierre et d'une rivière en automne, mains ouvertes, il facilite une trêve entre un humain et un hobgobelin. Scène et détails interprétatifs validés par le joueur."
           }
         },
         {
