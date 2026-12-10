@@ -1,10 +1,10 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 10 décembre 2026. **V0.9.3 — portrait de Dove Falconhand intégré**.
+Dernière vérification : 10 décembre 2026. **V0.9.4 — portrait d’Ossik intégré**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-313 cartes, 31 factions et un indépendant ; 33 portraits présents et associés, 280 à créer ou vérifier, aucun validé en attente. Les portraits validés sont à préserver. Les anciens états ci-dessous sont historiques. Les huit personnages supplémentaires envisagés restent à documenter et valider selon les décisions ultérieures.
+313 cartes, 31 factions et un indépendant ; 34 portraits présents et associés, 279 à créer ou vérifier, aucun validé en attente. Les portraits validés sont à préserver. Les anciens états ci-dessous sont historiques. Les huit personnages supplémentaires envisagés restent à documenter et valider selon les décisions ultérieures.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` est historique ; les entrées de version ultérieures et le catalogue vivant `index.html` font foi pour les changements récents.
@@ -150,3 +150,6 @@ Demande utilisateur : remplacer les comparateurs symboliques (>, <, ≥, ≤, =)
 
 ## V0.9.3 — portrait de Dove Falconhand
 10 décembre 2026 — Dove Falconhand 01-03 (Ménestrels, Légendaire), dernière illustration validée et intégrée sur demande expresse. Humaine athlétique au visage adulte, cheveux argentés tressés et attachés en queue-de-cheval, armure de plates argentée et bleu nuit, cape doublée de fourrure, pendentif vert, épée longue levée et bouclier. Elle protège ses compagnons dans les ruines elfiques enneigées de Cormanthor. Scène, motifs ornementaux, bouclier et détails du costume interprétatifs, non attestés comme emblèmes officiels. Dernière version inspirée de la référence fournie, validée par le joueur. PNG original 1016 × 1548 conservé ; WebP 504 × 768 qualité 90, redimensionnement proportionnel et contrôle visuel local. Empreinte du fichier transféré identique au Git blob e0946c19cca030f4c8df99d6c60ecf122322f11c. Association MANUAL_PORTRAITS et pré-cache ajoutés ; comparaison exacte du HTML hors association/version vérifiée. Aucune modification du catalogue, des autres portraits ou des sauvegardes. 313 cartes, 33 portraits intégrés, 280 à créer ou vérifier. Commit code 7695218216ef39d3cd1c0104a5815ebe6d88e9d1, cache toril-pwa-v093-dove-portrait. Déploiement Pages et affichage Android à confirmer. Prochain personnage selon choix du joueur ; Brega 07-09 demeure dans l'ordre antérieur.
+
+## V0.9.4 — portrait d’Ossik
+10 décembre 2026 — Ossik 24-05 (Crocs-Boucliers, Peu commun). Otyugh massif brun-olive, corps rugueux et plissé, gueule dentée, deux tentacules épineux et appendice oculaire. Dans une grotte parcourue d’une eau turquoise, il retire des débris avec un tentacule et tend une cruche ouvragée à un réfugié avec l’autre. Stalactites, mousses et champignons. Bienveillance exprimée par l’action, sans humaniser le visage. Scène et détails interprétatifs validés par le joueur. PNG original conservé ; WebP 504 × 768 qualité 90, 135 008 octets. Fichier uploadé par le joueur, blob Git b31c5a500d32f684f4098b9da0177e2ce7a2a85b identique au fichier local. Association MANUAL_PORTRAITS et pré-cache ajoutés, version 0.9.4. Syntaxe des cinq scripts et du service worker vérifiée, comparaison exacte hors association/version/cache effectuée. Aucune modification du catalogue, des autres portraits ou des sauvegardes. 313 cartes, 34 portraits intégrés, 279 à créer ou vérifier. Commit code c6de2a932f64ca9c0256260d58b78aa2f5ae769d, cache toril-pwa-v094-ossik-portrait. Déploiement Pages et rendu Android à confirmer. Prochain personnage selon choix du joueur.

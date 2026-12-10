@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.3",
-  "commitVerifie": "7695218216ef39d3cd1c0104a5815ebe6d88e9d1",
+  "version": "0.9.4",
+  "commitVerifie": "c6de2a932f64ca9c0256260d58b78aa2f5ae769d",
   "total": 313,
-  "integresDepot": 33,
-  "aCreerOuVerifier": 280,
+  "integresDepot": 34,
+  "aCreerOuVerifier": 279,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "33 portraits intégrés, 280 à créer ou vérifier, aucun validé en attente. Dove Falconhand intégrée, ne pas régénérer les portraits validés.",
+  "note": "34 portraits intégrés, 279 à créer ou vérifier, aucun validé en attente. Ossik intégré ; ne pas régénérer les portraits validés.",
   "portraits": [
     {
       "id": "01-01",
@@ -2859,11 +2859,25 @@
       "nom": "Ossik",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Peu commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "integre_depot",
+      "fichier": "portrait-24-05.webp",
+      "validation": "Utilisateur, 10 décembre 2026 : illustration du gardien des eaux souterraines validée et installation demandée.",
+      "integration": "V0.9.4 : WebP uploadé par le joueur, empreinte vérifiée, correspondance MANUAL_PORTRAITS et pré-cache ajoutés.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Otyugh massif brun-olive, corps rugueux et plissé, gueule dentée, deux tentacules épineux et appendice oculaire. Dans une grotte parcourue d’une eau turquoise, il retire des débris avec un tentacule et tend une cruche ouvragée à un réfugié avec l’autre. Stalactites, mousses et champignons. Bienveillance exprimée par l’action, sans humaniser le visage. Scène et détails interprétatifs validés par le joueur.",
+      "originalValide": {
+        "fileId": "file_000000004824820a82654bd02bd0f411",
+        "nom": "le_gardien_du_printemps_souterrain.png",
+        "sha256": "ae1289f6dc3a2263cf518a512dbeb8f5270aa0e3a14ccc133e3d41bbbac99faa",
+        "dimensions": "1016 × 1548"
+      },
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversionLocaleSHA256": "56e01743f55f5f63a6278e8761fcb45d7f0b6a7321dbcb8c29eb1cbbaf704b6f",
+      "conversionLocaleFileId": "file_00000000a974820a9361a6f22110256a",
+      "conversion": "Redimensionnement Lanczos, ratio conforme à l’arrondi au pixel près.",
+      "gitBlobSHA": "b31c5a500d32f684f4098b9da0177e2ce7a2a85b",
+      "dimensionsVerifiees": "504 × 768, décodage local et empreinte Git vérifiée",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/c6de2a932f64ca9c0256260d58b78aa2f5ae769d/portrait-24-05.webp"
     },
     {
       "id": "24-06",

@@ -14114,7 +14114,7 @@
           "statusCatalogue": "O",
           "socle": "Otyugh intelligent et bienveillant, gardien des eaux souterraines.",
           "enrichissementTORIL": "Il apprend à filtrer les déchets qui menacent une source et échange des objets trouvés contre des repas avec les réfugiés.",
-          "portraitTORIL": "Otyugh à corps ovoïde rugueux brun, trois pattes, deux longs tentacules épineux et pédoncule oculaire, gueule large, objets polis suspendus ; posture amicale.",
+          "portraitTORIL": "Otyugh massif brun-olive, corps rugueux et plissé, gueule dentée, deux tentacules épineux et appendice oculaire. Dans une grotte parcourue d’une eau turquoise, il retire des débris avec un tentacule et tend une cruche ouvragée à un réfugié avec l’autre. Stalactites, mousses et champignons. Bienveillance exprimée par l’action, sans humaniser le visage. Scène et détails interprétatifs validés par le joueur.",
           "referencesIndividuelles": [],
           "jeu_v0643": {
             "rarete": "Peu commun",
@@ -14160,6 +14160,13 @@
               "rules": "ahead:a5"
             },
             "divinite": "Eldath"
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "fichier": "portrait-24-05.webp",
+            "gitBlobSHA": "b31c5a500d32f684f4098b9da0177e2ce7a2a85b",
+            "version": "0.9.4",
+            "description": "Otyugh massif brun-olive, corps rugueux et plissé, gueule dentée, deux tentacules épineux et appendice oculaire. Dans une grotte parcourue d’une eau turquoise, il retire des débris avec un tentacule et tend une cruche ouvragée à un réfugié avec l’autre. Stalactites, mousses et champignons. Bienveillance exprimée par l’action, sans humaniser le visage. Scène et détails interprétatifs validés par le joueur."
           }
         },
         {
