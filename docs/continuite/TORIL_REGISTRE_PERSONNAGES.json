@@ -145,7 +145,7 @@
           "statusCatalogue": "C",
           "socle": "Rôdeuse, Élue de Mystra et sœur de Storm, elle a longtemps parcouru les Vaux et défendu leurs habitants.",
           "enrichissementTORIL": "Elle privilégie les patrouilles discrètes aux démonstrations de magie et ne laisse jamais un compagnon derrière elle.",
-          "portraitTORIL": "Grande humaine nerveuse, cheveux argentés tressés pour le combat, regard vigilant, cuir patiné, cape forestière, arc et épée ; traces de pluie et de poussière sur le visage.",
+          "portraitTORIL": "Humaine athlétique au visage adulte, cheveux argentés tressés et attachés en queue-de-cheval, armure de plates argentée et bleu nuit, cape doublée de fourrure, pendentif vert, épée longue levée et bouclier. Elle protège ses compagnons dans les ruines elfiques enneigées de Cormanthor. Scène, motifs ornementaux, bouclier et détails du costume interprétatifs, non attestés comme emblèmes officiels. Dernière version inspirée de la référence fournie, validée par le joueur.",
           "referencesIndividuelles": [],
           "jeu_v0643": {
             "rarete": "Légendaire",
@@ -191,6 +191,13 @@
               "rules": "loss:a7"
             },
             "divinite": "Mystra"
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "fichier": "portrait-01-03.webp",
+            "gitBlobSHA": "e0946c19cca030f4c8df99d6c60ecf122322f11c",
+            "version": "0.9.3",
+            "description": "Humaine athlétique au visage adulte, cheveux argentés tressés et attachés en queue-de-cheval, armure de plates argentée et bleu nuit, cape doublée de fourrure, pendentif vert, épée longue levée et bouclier. Elle protège ses compagnons dans les ruines elfiques enneigées de Cormanthor. Scène, motifs ornementaux, bouclier et détails du costume interprétatifs, non attestés comme emblèmes officiels. Dernière version inspirée de la référence fournie, validée par le joueur."
           }
         },
         {

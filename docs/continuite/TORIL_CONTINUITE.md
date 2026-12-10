@@ -1,10 +1,10 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 9 décembre 2026. **V0.8.9 — portrait d’Arilyn Moonblade intégré**.
+Dernière vérification : 10 décembre 2026. **V0.9.3 — portrait de Dove Falconhand intégré**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-312 cartes, 31 factions ; 79 communes, 67 peu communes, 54 rares, 44 épiques, 36 légendaires, 32 mythiques. 32 portraits présents et associés aux cartes ; 280 à créer ou vérifier, aucun validé en attente. Ne jamais régénérer un portrait validé sans demande. Les 8 personnages supplémentaires pour arriver à 320 restent à documenter et valider ; deux factions n’ont que 9 cartes et ne peuvent pas encore constituer un deck mono de 10.
+313 cartes, 31 factions et un indépendant ; 33 portraits présents et associés, 280 à créer ou vérifier, aucun validé en attente. Les portraits validés sont à préserver. Les anciens états ci-dessous sont historiques. Les huit personnages supplémentaires envisagés restent à documenter et valider selon les décisions ultérieures.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` est historique ; les entrées de version ultérieures et le catalogue vivant `index.html` font foi pour les changements récents.
@@ -147,3 +147,6 @@ Demande du joueur : restauration exacte des gains de poudre V0.8.14 (uniquement 
 
 ## V0.9.2 — descriptions en français sans signes de comparaison
 Demande utilisateur : remplacer les comparateurs symboliques (>, <, ≥, ≤, =) dans les pouvoirs par des mots français compréhensibles. Générateur de descriptions adapté : au moins, au maximum, plus/moins d’énergie que, autant d’énergie que, exactement, à partir de tel duel. Vérification des 344 descriptions (313 talents + 31 bonus) : aucune comparaison symbolique résiduelle. Les signes +/− d’effets numériques sont conservés pour une lecture rapide. Comparaison des règles, stats et prix inchangés ; aucune modification de gameplay, portraits, sauvegardes ni protocole. Syntaxe des 5 scripts et du SW validée. Commit d376eb4d22b9d0642125089a3b59969dbac8cf0b ; cache toril-pwa-v092-descriptions-fr. Déploiement GitHub Pages et rendu sur téléphone non vérifiés.
+
+## V0.9.3 — portrait de Dove Falconhand
+10 décembre 2026 — Dove Falconhand 01-03 (Ménestrels, Légendaire), dernière illustration validée et intégrée sur demande expresse. Humaine athlétique au visage adulte, cheveux argentés tressés et attachés en queue-de-cheval, armure de plates argentée et bleu nuit, cape doublée de fourrure, pendentif vert, épée longue levée et bouclier. Elle protège ses compagnons dans les ruines elfiques enneigées de Cormanthor. Scène, motifs ornementaux, bouclier et détails du costume interprétatifs, non attestés comme emblèmes officiels. Dernière version inspirée de la référence fournie, validée par le joueur. PNG original 1016 × 1548 conservé ; WebP 504 × 768 qualité 90, redimensionnement proportionnel et contrôle visuel local. Empreinte du fichier transféré identique au Git blob e0946c19cca030f4c8df99d6c60ecf122322f11c. Association MANUAL_PORTRAITS et pré-cache ajoutés ; comparaison exacte du HTML hors association/version vérifiée. Aucune modification du catalogue, des autres portraits ou des sauvegardes. 313 cartes, 33 portraits intégrés, 280 à créer ou vérifier. Commit code 7695218216ef39d3cd1c0104a5815ebe6d88e9d1, cache toril-pwa-v093-dove-portrait. Déploiement Pages et affichage Android à confirmer. Prochain personnage selon choix du joueur ; Brega 07-09 demeure dans l'ordre antérieur.

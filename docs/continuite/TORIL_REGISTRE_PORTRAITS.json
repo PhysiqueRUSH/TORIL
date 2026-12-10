@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-09",
-  "version": "0.9.1",
-  "commitVerifie": "2696096cfa0120c8863f0942043f9b25a56bffcd",
+  "date": "2026-12-10",
+  "version": "0.9.3",
+  "commitVerifie": "7695218216ef39d3cd1c0104a5815ebe6d88e9d1",
   "total": 313,
-  "integresDepot": 32,
-  "aCreerOuVerifier": 281,
+  "integresDepot": 33,
+  "aCreerOuVerifier": 280,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "32 portraits intégrés, 281 à créer ou vérifier, aucun validé en attente. Drizzt ajouté sans illustration ; respecter la validation individuelle et la charte.",
+  "note": "33 portraits intégrés, 280 à créer ou vérifier, aucun validé en attente. Dove Falconhand intégrée, ne pas régénérer les portraits validés.",
   "portraits": [
     {
       "id": "01-01",
@@ -69,11 +69,25 @@
       "nom": "Dove Falconhand",
       "faction": "Ménestrels",
       "rarete": "Légendaire",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "integre_depot",
+      "fichier": "portrait-01-03.webp",
+      "validation": "Utilisateur, 10 décembre 2026 : dernière version chevaleresque en armure, validation et demande d'installation explicites.",
+      "integration": "V0.9.3 : fichier WebP, correspondance MANUAL_PORTRAITS et pré-cache ajoutés dans le même commit.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Humaine athlétique au visage adulte, cheveux argentés tressés et attachés en queue-de-cheval, armure de plates argentée et bleu nuit, cape doublée de fourrure, pendentif vert, épée longue levée et bouclier. Elle protège ses compagnons dans les ruines elfiques enneigées de Cormanthor. Scène, motifs ornementaux, bouclier et détails du costume interprétatifs, non attestés comme emblèmes officiels. Dernière version inspirée de la référence fournie, validée par le joueur.",
+      "originalValide": {
+        "fileId": "file_00000000b6f4820a9fe0bdbc59949e1f",
+        "nom": "dove_falconhand_dans_les_ruines_elfiques_enneigées.png",
+        "sha256": "424526a9da97a827dc244365ec41dd81cc77a54d1df3bf632679a08fd8be2627",
+        "dimensions": "1016 × 1548"
+      },
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversionLocaleSHA256": "c618af802e0071761f106eff467c50f80cec7e5d3ae14447e90099046969fa37",
+      "conversionLocaleFileId": "file_0000000058488210bb42c2fd101393fb",
+      "conversion": "Redimensionnement proportionnel Lanczos ; ratio source déjà conforme à l'arrondi au pixel près, contrôle visuel local.",
+      "gitBlobSHA": "e0946c19cca030f4c8df99d6c60ecf122322f11c",
+      "dimensionsVerifiees": "504 × 768, décodage local et empreinte Git vérifiée",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/7695218216ef39d3cd1c0104a5815ebe6d88e9d1/portrait-01-03.webp"
     },
     {
       "id": "01-04",
