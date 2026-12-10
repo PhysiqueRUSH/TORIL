@@ -13960,7 +13960,7 @@
           "statusCatalogue": "C",
           "socle": "Prêtresse humaine loup-garou de Séluné, matriarche de la Meute Blanche et figure des Crocs-Boucliers.",
           "enrichissementTORIL": "Elle offre un exemple de lycanthropie vécue sans renoncer à la compassion ni à la foi.",
-          "portraitTORIL": "Femme mûre sous forme hybride de louve blanche, sourcils blancs, yeux bleu pâle, robe argentée et bleu nuit, croissant lunaire et bâton ; douceur vigilante.",
+          "portraitTORIL": "Brena mature sous forme hybride de louve-garou, pelage gris et blanc, longue chevelure tressée, robe sacerdotale bleu nuit et argent, bâton en bois tenu à la main. Elle hurle sous la pleine lune sur un promontoire rocheux ; sa meute répond en contrebas, cairn et fleurs au premier plan. Scène de deuil interprétative, tenue et détails artistiques validés par le joueur ; ne pas régénérer.",
           "referencesIndividuelles": [
             "https://www.realmshelps.net/faerun/organizations/fangshield.shtml"
           ],
@@ -14008,6 +14008,25 @@
               "rules": "loss:l1"
             },
             "divinite": "Selûne"
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "statut": "integre_depot",
+            "description": "Brena mature sous forme hybride de louve-garou, pelage gris et blanc, longue chevelure tressée, robe sacerdotale bleu nuit et argent, bâton en bois tenu à la main. Elle hurle sous la pleine lune sur un promontoire rocheux ; sa meute répond en contrebas, cairn et fleurs au premier plan. Scène de deuil interprétative, tenue et détails artistiques validés par le joueur ; ne pas régénérer.",
+            "originalFileId": "file_0000000069cc8210ae3fc0d350d9c1f5",
+            "originalLibraryFileId": "libfile_09a16d9776e48191af5fa2bb3996124f",
+            "originalNom": "prêtresse_louve_sous_la_pleine_lune.png",
+            "originalSHA256": "6548d4824ff49903592ff0d9592c6f916f0bfa7938c63f412a4b0eb6f09d8a56",
+            "originalDimensions": "1016 × 1548",
+            "fichier": "portrait-24-02.webp",
+            "exportSHA256": "ffc87cb0a6c6896e32ff3cc01d41be6d7c2af7f95fb1f150d9d0b1a8039011d6",
+            "formatCible": "WebP 504 × 768, qualité 90",
+            "conversion": "Recadrage latéral subpixel centré, Lanczos, sans étirement.",
+            "gitBlobSHA": "d4bcd7e1a64d3a9707358e8635dd31b1bade6782",
+            "version": "0.9.11",
+            "commitIntegration": "c9dd377af379a92ffa89bb967ec599ca59380530",
+            "dimensionsVerifiees": "504 × 768",
+            "integration": "Fichier, association MANUAL_PORTRAITS, descriptif artistique, version et pré-cache intégrés dans le même commit."
           }
         },
         {
