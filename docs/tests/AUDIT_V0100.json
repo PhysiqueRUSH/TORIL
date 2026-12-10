@@ -1,0 +1,415 @@
+{
+  "method": "930 parties par passe, 30 adversaires par faction, deux factions pures, politique de mise simple identique, graine déterministe et mêmes rencontres. Indice mixte historique/duels observés ; ne constitue pas un classement statistique définitif.",
+  "matches": 1860,
+  "duels": 7303,
+  "starterTests": 31,
+  "aiTests": 38,
+  "meanElite": 0.39594330400782024,
+  "changes": {
+    "01-01": [
+      "Maîtrise de la Trame",
+      "p4"
+    ],
+    "01-06": [
+      "Diversion mondaine",
+      "m<om:oa5"
+    ],
+    "02-02": [
+      "Vigilance de Goldenfields",
+      "!first&L:rd3"
+    ],
+    "09-08": [
+      "Rempart des galeries",
+      "om>=3&L:rd4"
+    ],
+    "09-09": [
+      "Ombre dans les ruelles",
+      "m<om:oa5"
+    ],
+    "09-10": [
+      "Coup de poing du guet",
+      "op>=5:a5"
+    ],
+    "12-09": [
+      "Pièges oubliés",
+      "first&L:rd4"
+    ],
+    "13-08": [
+      "Dette de sang",
+      "loss&low:a9"
+    ],
+    "14-03": [
+      "Emprise du dragon",
+      "ol>=5:oa5"
+    ],
+    "20-06": [
+      "Butin du survivant",
+      "W&m<=2:e3"
+    ],
+    "24-06": [
+      "Sentinelle des bois",
+      "om>=m:a6"
+    ],
+    "24-09": [
+      "Refus d’abandonner",
+      "loss&low:a7"
+    ],
+    "28-07": [
+      "Rassemblement des survivants",
+      "L:rally5"
+    ],
+    "31-05": [
+      "Poursuite obstinée",
+      "!first:oa7"
+    ],
+    "07-04": [
+      "Marchand de solutions",
+      "m=1:e1"
+    ],
+    "24-08": [
+      "Alerte du refuge",
+      "m=1:ns3"
+    ]
+  },
+  "changedPrices": 313,
+  "adjustments": [
+    {
+      "id": 8,
+      "before": "W:h2;oh<=8:a4;oh>8:a3",
+      "after": "W:h2;oh<=8:a3;oh>8:a2",
+      "pct": 65
+    },
+    {
+      "id": 22,
+      "before": "om>=2:ol1;m>=2:a3",
+      "after": "om>=2:ol1;m>=2:a2",
+      "pct": 61.7
+    },
+    {
+      "id": 27,
+      "before": "!first:a8;first:a4",
+      "after": "!first:a7;first:a3",
+      "pct": 65
+    }
+  ],
+  "factions": [
+    {
+      "id": 1,
+      "name": "Ménestrels",
+      "oldBonus": "om>=3:sb;om<=2:a5",
+      "newBonus": "om>=4:sb;om<=3:a3",
+      "elite": 0.5833333333333334,
+      "initialWinRate": 0.49166666666666664,
+      "finalWinRate": 0.49166666666666664,
+      "n": 60
+    },
+    {
+      "id": 2,
+      "name": "Enclave d'Émeraude",
+      "oldBonus": "L:ns2;low:h2;a1",
+      "newBonus": "L:ns2;low:h2;a1",
+      "elite": 0.4,
+      "initialWinRate": 0.5083333333333333,
+      "finalWinRate": 0.5083333333333333,
+      "n": 60
+    },
+    {
+      "id": 3,
+      "name": "Eldreth Veluuthra",
+      "oldBonus": "!elf:a6;elf:a4",
+      "newBonus": "!elf:a6;elf:a4",
+      "elite": 0.5,
+      "initialWinRate": 0.525,
+      "finalWinRate": 0.525,
+      "n": 60
+    },
+    {
+      "id": 4,
+      "name": "Société du Kraken",
+      "oldBonus": "W:dr1;L:sn3;a2",
+      "newBonus": "W:dr1;L:sn3;a2",
+      "elite": 0.4,
+      "initialWinRate": 0.4583333333333333,
+      "finalWinRate": 0.4583333333333333,
+      "n": 60
+    },
+    {
+      "id": 5,
+      "name": "Shadovars",
+      "oldBonus": "!first:oa7;first:a3",
+      "newBonus": "!first:oa4;first:a2",
+      "elite": 0.9,
+      "initialWinRate": 0.5416666666666666,
+      "finalWinRate": 0.55,
+      "n": 60
+    },
+    {
+      "id": 6,
+      "name": "Zhentarim",
+      "oldBonus": "W:e1;L:na4;a1",
+      "newBonus": "W:e1;L:na4;a1",
+      "elite": 0.4,
+      "initialWinRate": 0.38333333333333336,
+      "finalWinRate": 0.38333333333333336,
+      "n": 60
+    },
+    {
+      "id": 7,
+      "name": "Voleurs de l'Ombre",
+      "oldBonus": "L:e1;!first:oa4;a4",
+      "newBonus": "L:e1;!first:oa4;a4",
+      "elite": 0.3,
+      "initialWinRate": 0.48333333333333334,
+      "finalWinRate": 0.48333333333333334,
+      "n": 60
+    },
+    {
+      "id": 8,
+      "name": "Masques de la Nuit",
+      "oldBonus": "W:h2;oh<=8:a4;oh>8:a3",
+      "newBonus": "W:h2;oh<=8:a3;oh>8:a2",
+      "elite": 0.3,
+      "initialWinRate": 0.65,
+      "finalWinRate": 0.6333333333333333,
+      "n": 60
+    },
+    {
+      "id": 9,
+      "name": "Guilde de Xanathar",
+      "oldBonus": "om>=3:st;om<=2:a4;a1",
+      "newBonus": "om>=3:st;om<=2:a4;a1",
+      "elite": 0.2,
+      "initialWinRate": 0.425,
+      "finalWinRate": 0.425,
+      "n": 60
+    },
+    {
+      "id": 10,
+      "name": "Rundeen",
+      "oldBonus": "en>=oe:a8;en<oe:a3",
+      "newBonus": "en>=oe:a8;en<oe:a3",
+      "elite": 0.2,
+      "initialWinRate": 0.4666666666666667,
+      "finalWinRate": 0.4666666666666667,
+      "n": 60
+    },
+    {
+      "id": 11,
+      "name": "Magiciens Rouges de Thay",
+      "oldBonus": "a6",
+      "newBonus": "a4",
+      "elite": 0.7,
+      "initialWinRate": 0.4083333333333333,
+      "finalWinRate": 0.4083333333333333,
+      "n": 60
+    },
+    {
+      "id": 12,
+      "name": "Confrérie des Arcanes",
+      "oldBonus": "m>=3:p1,a3;m<=2:a5",
+      "newBonus": "m>=3:p1,a3;m<=2:a5",
+      "elite": 0.2,
+      "initialWinRate": 0.5416666666666666,
+      "finalWinRate": 0.5583333333333333,
+      "n": 60
+    },
+    {
+      "id": 13,
+      "name": "Rune Tordue",
+      "oldBonus": "L:rd2;om>=3:oa2",
+      "newBonus": "L:rd1;om>=3:oa2",
+      "elite": 0.8,
+      "initialWinRate": 0.43333333333333335,
+      "finalWinRate": 0.43333333333333335,
+      "n": 60
+    },
+    {
+      "id": 14,
+      "name": "Culte du Dragon",
+      "oldBonus": "r>=2:l1;m>=3:a3;m<=2:a2",
+      "newBonus": "r>=2:l1;m>=3:a2;m<=2:a1",
+      "elite": 0.4,
+      "initialWinRate": 0.44166666666666665,
+      "finalWinRate": 0.44166666666666665,
+      "n": 60
+    },
+    {
+      "id": 15,
+      "name": "Najara",
+      "oldBonus": "om>=3:op1min3;om<=2:oa4",
+      "newBonus": "om>=3:op1min3;om<=2:oa4",
+      "elite": 0.5,
+      "initialWinRate": 0.5166666666666667,
+      "finalWinRate": 0.5166666666666667,
+      "n": 60
+    },
+    {
+      "id": 16,
+      "name": "Maison Se'Sehen",
+      "oldBonus": "W:poi2;opo>0:a5;a1",
+      "newBonus": "W:poi2;opo>0:a5;a1",
+      "elite": 0.4444444444444444,
+      "initialWinRate": 0.5416666666666666,
+      "finalWinRate": 0.5416666666666666,
+      "n": 60
+    },
+    {
+      "id": 17,
+      "name": "Maison Extaminos",
+      "oldBonus": "op1min3;W:poi1;a2",
+      "newBonus": "op1min3;W:poi1;a2",
+      "elite": 0.2222222222222222,
+      "initialWinRate": 0.625,
+      "finalWinRate": 0.625,
+      "n": 60
+    },
+    {
+      "id": 18,
+      "name": "Poing Enflammé",
+      "oldBonus": "m<=2:a7;m>=3:a2",
+      "newBonus": "m<=2:a7;m>=3:a2",
+      "elite": 0.3,
+      "initialWinRate": 0.4083333333333333,
+      "finalWinRate": 0.43333333333333335,
+      "n": 60
+    },
+    {
+      "id": 19,
+      "name": "Dragons Pourpres",
+      "oldBonus": "L:ns3;first:a3;a2",
+      "newBonus": "L:ns3;first:a3;a2",
+      "elite": 0.2,
+      "initialWinRate": 0.5416666666666666,
+      "finalWinRate": 0.5416666666666666,
+      "n": 60
+    },
+    {
+      "id": 20,
+      "name": "Bregan D'aerthe",
+      "oldBonus": "om>=m:a6;om<m:a3",
+      "newBonus": "om>=m:a6;om<m:a3",
+      "elite": 0.4,
+      "initialWinRate": 0.4583333333333333,
+      "finalWinRate": 0.4583333333333333,
+      "n": 60
+    },
+    {
+      "id": 21,
+      "name": "Maison Baenre",
+      "oldBonus": "l1;m>=3:a6",
+      "newBonus": "l1;m>=3:a4",
+      "elite": 0.6,
+      "initialWinRate": 0.55,
+      "finalWinRate": 0.55,
+      "n": 60
+    },
+    {
+      "id": 22,
+      "name": "Clan Battlehammer",
+      "oldBonus": "om>=2:ol2;m>=2:a3",
+      "newBonus": "om>=2:ol1;m>=2:a2",
+      "elite": 0.6,
+      "initialWinRate": 0.6166666666666667,
+      "finalWinRate": 0.5833333333333334,
+      "n": 60
+    },
+    {
+      "id": 23,
+      "name": "Tribu du Loup Gris",
+      "oldBonus": "m>=3:p1,a2;m<=2:a6",
+      "newBonus": "m>=3:p1,a2;m<=2:a6",
+      "elite": 0.1,
+      "initialWinRate": 0.43333333333333335,
+      "finalWinRate": 0.45,
+      "n": 60
+    },
+    {
+      "id": 24,
+      "name": "Crocs-Boucliers",
+      "oldBonus": "L:ns3;W:x1;a3",
+      "newBonus": "L:ns3;W:x1;a3",
+      "elite": 0.09090909090909091,
+      "initialWinRate": 0.575,
+      "finalWinRate": 0.575,
+      "n": 60
+    },
+    {
+      "id": 25,
+      "name": "Ono Kumi",
+      "oldBonus": "om>=2:op1min3;m=0:a5;m>=1:a3",
+      "newBonus": "om>=2:op1min3;m=1:a5;m>=2:a3",
+      "elite": 0.3,
+      "initialWinRate": 0.425,
+      "finalWinRate": 0.43333333333333335,
+      "n": 60
+    },
+    {
+      "id": 26,
+      "name": "Confrérie de la Flamme Véritable",
+      "oldBonus": "m>=2:a6;a2",
+      "newBonus": "m>=2:a6;a2",
+      "elite": 0.3,
+      "initialWinRate": 0.5,
+      "finalWinRate": 0.5166666666666667,
+      "n": 60
+    },
+    {
+      "id": 27,
+      "name": "Les Éternels",
+      "oldBonus": "!first:a8;first:a4",
+      "newBonus": "!first:a7;first:a3",
+      "elite": 0.4,
+      "initialWinRate": 0.65,
+      "finalWinRate": 0.6083333333333333,
+      "n": 60
+    },
+    {
+      "id": 28,
+      "name": "Légion Dorée",
+      "oldBonus": "W:na5;first:a5;!first:a2",
+      "newBonus": "W:na5;first:a5;!first:a2",
+      "elite": 0.4,
+      "initialWinRate": 0.5166666666666667,
+      "finalWinRate": 0.5166666666666667,
+      "n": 60
+    },
+    {
+      "id": 29,
+      "name": "Main de Vipère",
+      "oldBonus": "low:l1,a5;!low:a3",
+      "newBonus": "low:l1,a5;!low:a3",
+      "elite": 0.3333333333333333,
+      "initialWinRate": 0.4083333333333333,
+      "finalWinRate": 0.4083333333333333,
+      "n": 60
+    },
+    {
+      "id": 30,
+      "name": "Flotte Impériale Elfique",
+      "oldBonus": "first:a8;!first:a2",
+      "newBonus": "first:a8;!first:a2",
+      "elite": 0.4,
+      "initialWinRate": 0.45,
+      "finalWinRate": 0.45,
+      "n": 60
+    },
+    {
+      "id": 31,
+      "name": "Néogis",
+      "oldBonus": "om>=2:oa5;om<=1:a3",
+      "newBonus": "om>=2:oa5;om<=1:a3",
+      "elite": 0.4,
+      "initialWinRate": 0.525,
+      "finalWinRate": 0.525,
+      "n": 60
+    }
+  ],
+  "rarities": {
+    "Commun": 10,
+    "Peu commun": 77,
+    "Rare": 102,
+    "Épique": 51,
+    "Légendaire": 42,
+    "Mythique": 32
+  }
+}
