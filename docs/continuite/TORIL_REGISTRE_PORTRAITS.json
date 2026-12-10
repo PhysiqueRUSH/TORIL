@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.4",
-  "commitVerifie": "c6de2a932f64ca9c0256260d58b78aa2f5ae769d",
+  "version": "0.9.5",
+  "commitVerifie": "dc29d20bdb208a71b5e94923bbb2e5a7ee43201a",
   "total": 313,
-  "integresDepot": 34,
-  "aCreerOuVerifier": 279,
+  "integresDepot": 35,
+  "aCreerOuVerifier": 278,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "34 portraits intégrés, 279 à créer ou vérifier, aucun validé en attente. Ossik intégré ; ne pas régénérer les portraits validés.",
+  "note": "35 portraits intégrés, 278 à créer ou vérifier, aucun validé en attente. Borrin intégré ; ne pas régénérer les portraits validés.",
   "portraits": [
     {
       "id": "01-01",
@@ -2948,11 +2948,25 @@
       "nom": "Borrin",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Commun",
-      "statut": "a_creer",
-      "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "statut": "integre_depot",
+      "fichier": "portrait-24-09.webp",
+      "validation": "Utilisateur, 10 décembre 2026 : illustration du médiateur validée et installation demandée.",
+      "integration": "V0.9.5 : WebP transféré, empreinte vérifiée, correspondance MANUAL_PORTRAITS et pré-cache ajoutés dans le même commit.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Minotaure massif au pelage brun, museau grisonnant, cornes usées, cicatrices, robe de lin crème et étoffes vertes et bleues, bâton de pèlerin, médaillon représentant une cascade. Assis près d'un pont de pierre et d'une rivière en automne, mains ouvertes, il facilite une trêve entre un humain et un hobgobelin. Scène et détails interprétatifs validés par le joueur.",
+      "originalValide": {
+        "fileId": "file_0000000068b88246908dd724f19944e8",
+        "nom": "a_highly_detailed_fantasy_illustration_realistic_d.png",
+        "sha256": "feca8534d96ba264d36ff71c58fea629283788616cee47b4916b972d53ebbf6a",
+        "dimensions": "1024 × 1536"
+      },
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "conversionLocaleSHA256": "cfbb4977ba3647887a62cfaef5992f3c65ca5b21640caef8f1917a4d8ac4eca8",
+      "conversionLocaleFileId": "file_0000000035ec81f489ab73dee9f830c9",
+      "conversion": "Fichier WebP déjà livré, conservé exactement ; redimensionnement direct Lanczos de 1024 × 1536 à 504 × 768, compression horizontale relative de 1,56 % ; original inchangé.",
+      "gitBlobSHA": "e77cb0f566c88dc276bc9e12b54bb8907cec7ca4",
+      "dimensionsVerifiees": "504 × 768, décodage local et empreinte Git vérifiée",
+      "urlVersionVerifiee": "https://github.com/PhysiqueRUSH/TORIL/blob/dc29d20bdb208a71b5e94923bbb2e5a7ee43201a/portrait-24-09.webp"
     },
     {
       "id": "24-10",
