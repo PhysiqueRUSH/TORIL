@@ -1,10 +1,10 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 10 décembre 2026. **V0.9.9 — trois portraits canoniques des Crocs-Boucliers intégrés**.
+Dernière vérification : 10 décembre 2026. **V0.9.10 — portrait de Kul Kulann intégré**.
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-314 cartes, 31 factions et un indépendant ; 38 portraits intégrés, 1 validé en attente (Kul Kulann), 275 autres à créer ou vérifier.
+314 cartes, 31 factions et un indépendant ; 39 portraits intégrés, 0 validés en attente, 275 autres à créer ou vérifier.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` est historique ; les entrées de version ultérieures et le catalogue vivant `index.html` font foi pour les changements récents.
@@ -174,3 +174,6 @@ Brenvol 24-11 : Brenvol sous forme hybride de loup-garou, tête entièrement lup
 
 ## Validation du portrait de Kul Kulann — 10 décembre 2026
 Wemic adulte très musclé, crinière noire grisonnante, armure patinée et cape verte, appliquant de la peinture de guerre rouge sur le visage d'un jeune loup-garou hybride agenouillé. Campement dans une savane, bouclier de bois marqué de cinq griffures au premier plan, lance posée. Fibules décoratives, aucun étendard visible. Scène et détails interprétatifs validés par le joueur dans l'image définitive fournie. L'image fournie prime sur les essais précédents dans les dunes et sur les demandes de retouche antérieures. Original file_000000008b908210b795df789b8461c3, SHA-256 994193891df7d5088bcbd49544bcacbcf57e062701eb7c5969293e7cfeb2c0eb. Export portrait-24-01.webp, SHA-256 7785ba1dc6acd10587bfce2636b274b04482d71abca038dd0cae653264f17b0e, 504 × 768 WebP qualité 90, recadrage latéral centré sans étirement. Original joint à la conversation ; export livré, non transféré au dépôt. Aucun changement de code ni de gameplay. 314 cartes, 38 portraits intégrés, 1 validé en attente, 275 autres à créer ou vérifier. Crocs-Boucliers : 8 intégrés, Kul Kulann validé, Brena Whitebrow et Étoile du Matin à créer. Prochaine étape : Brena Whitebrow, puis Étoile du Matin et intégration du lot.
+
+## V0.9.10 — intégration de Kul Kulann — 10 décembre 2026
+Portrait définitif 24-01 fourni et validé par le joueur, fichier WebP 504 × 768 qualité 90 conservé sans nouvelle conversion. SHA-256 et empreinte Git vérifiés : 48415e47b7f6f0d3aac5eb304087d54111167415. Fichier, association MANUAL_PORTRAITS, version affichée et pré-cache intégrés dans le commit 1448ad4be2b94b2ee52649e8ee933ccb34c11c40. Cache toril-pwa-v0910-kul-kulann. Aucune modification du gameplay, des autres portraits ou des sauvegardes. Copie intermédiaire privée sur Google Drive pour transfert. 314 cartes, 39 portraits intégrés, 0 validés en attente, 275 autres à créer ou vérifier. Ne pas régénérer les portraits validés. Fangshields : neuf portraits intégrés sur onze ; Brena Whitebrow et Étoile du Matin restent à créer et valider. Déploiement Pages et rendu sur téléphone non confirmés à ce stade.

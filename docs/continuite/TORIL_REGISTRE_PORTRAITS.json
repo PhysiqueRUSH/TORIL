@@ -1,9 +1,9 @@
 {
   "date": "2026-12-10",
-  "version": "0.9.9",
-  "commitVerifie": "0638b0b2bd1c8e896cd1979983e357a766bb31ac",
+  "version": "0.9.10",
+  "commitVerifie": "1448ad4be2b94b2ee52649e8ee933ccb34c11c40",
   "total": 314,
-  "integresDepot": 38,
+  "integresDepot": 39,
   "aCreerOuVerifier": 275,
   "lot1": [
     "24-08",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "314 cartes, 38 portraits intégrés, 1 validé en attente (Kul Kulann), 275 autres à créer ou vérifier. Ne pas régénérer les portraits validés.",
+  "note": "314 cartes, 39 portraits intégrés, 0 validés en attente, 275 autres à créer ou vérifier. Ne pas régénérer les portraits validés.",
   "portraits": [
     {
       "id": "01-01",
@@ -2815,10 +2815,10 @@
       "nom": "Kul Kulann",
       "faction": "Crocs-Boucliers (Fangshields)",
       "rarete": "Mythique",
-      "statut": "valide_a_integrer",
+      "statut": "integre_depot",
       "fichier": "portrait-24-01.webp",
       "validation": "Image définitive fournie par le joueur le 10 décembre 2026 ; ne pas régénérer.",
-      "integration": null,
+      "integration": "Fichier, association MANUAL_PORTRAITS et pré-cache intégrés dans le même commit.",
       "affichageTelephoneConfirme": null,
       "date": "2026-12-10",
       "description": "Wemic adulte très musclé, crinière noire grisonnante, armure patinée et cape verte, appliquant de la peinture de guerre rouge sur le visage d'un jeune loup-garou hybride agenouillé. Campement dans une savane, bouclier de bois marqué de cinq griffures au premier plan, lance posée. Fibules décoratives, aucun étendard visible. Scène et détails interprétatifs validés par le joueur dans l'image définitive fournie.",
@@ -2829,7 +2829,11 @@
       "exportSHA256": "7785ba1dc6acd10587bfce2636b274b04482d71abca038dd0cae653264f17b0e",
       "formatCible": "WebP 504 × 768, qualité 90",
       "conversion": "Recadrage latéral marginal centré, Lanczos, sans étirement.",
-      "descriptionValidee": "Wemic adulte très musclé, crinière noire grisonnante, armure patinée et cape verte, appliquant de la peinture de guerre rouge sur le visage d'un jeune loup-garou hybride agenouillé. Campement dans une savane, bouclier de bois marqué de cinq griffures au premier plan, lance posée. Fibules décoratives, aucun étendard visible. Scène et détails interprétatifs validés par le joueur dans l'image définitive fournie."
+      "descriptionValidee": "Wemic adulte très musclé, crinière noire grisonnante, armure patinée et cape verte, appliquant de la peinture de guerre rouge sur le visage d'un jeune loup-garou hybride agenouillé. Campement dans une savane, bouclier de bois marqué de cinq griffures au premier plan, lance posée. Fibules décoratives, aucun étendard visible. Scène et détails interprétatifs validés par le joueur dans l'image définitive fournie.",
+      "gitBlobSHA": "48415e47b7f6f0d3aac5eb304087d54111167415",
+      "version": "0.9.10",
+      "commitIntegration": "1448ad4be2b94b2ee52649e8ee933ccb34c11c40",
+      "dimensionsVerifiees": "504 × 768"
     },
     {
       "id": "24-02",
@@ -3936,6 +3940,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 1,
+  "validesAIntegrer": 0,
   "correctionsValideesAIntegrer": 0
 }

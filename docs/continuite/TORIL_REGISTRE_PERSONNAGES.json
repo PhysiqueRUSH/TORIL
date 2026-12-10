@@ -13935,7 +13935,7 @@
           },
           "portraitValide": {
             "date": "2026-12-10",
-            "statut": "valide_a_integrer",
+            "statut": "integre_depot",
             "description": "Wemic adulte très musclé, crinière noire grisonnante, armure patinée et cape verte, appliquant de la peinture de guerre rouge sur le visage d'un jeune loup-garou hybride agenouillé. Campement dans une savane, bouclier de bois marqué de cinq griffures au premier plan, lance posée. Fibules décoratives, aucun étendard visible. Scène et détails interprétatifs validés par le joueur dans l'image définitive fournie.",
             "originalFileId": "file_000000008b908210b795df789b8461c3",
             "originalNom": "image(4).webp",
@@ -13944,7 +13944,12 @@
             "fichier": "portrait-24-01.webp",
             "exportSHA256": "7785ba1dc6acd10587bfce2636b274b04482d71abca038dd0cae653264f17b0e",
             "formatCible": "WebP 504 × 768, qualité 90",
-            "conversion": "Recadrage latéral marginal centré, Lanczos, sans étirement."
+            "conversion": "Recadrage latéral marginal centré, Lanczos, sans étirement.",
+            "gitBlobSHA": "48415e47b7f6f0d3aac5eb304087d54111167415",
+            "version": "0.9.10",
+            "commitIntegration": "1448ad4be2b94b2ee52649e8ee933ccb34c11c40",
+            "dimensionsVerifiees": "504 × 768",
+            "integration": "Fichier, association MANUAL_PORTRAITS et pré-cache intégrés dans le même commit."
           }
         },
         {
