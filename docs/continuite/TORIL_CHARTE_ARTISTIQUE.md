@@ -56,3 +56,7 @@ V0.10.0 : encyclopédie — emblème de faction à gauche, colonne fixe de 52 px
 
 
 V0.10.1 — Butin : le détail des gains est présenté dans une fenêtre utilisant les styles existants (Sherwood, or et bleu nuit), lignes lisibles avec facteurs à gauche et valeurs à droite. Fiches des personnages sans prime individuelle ; détail des gains conservé dans les nouveaux historiques, sans inventer de détail pour les anciens.
+
+
+## V0.10.2 — Écran de difficulté épuré
+Sur demande du joueur, suppression de tous les textes explicatifs visibles avant le combat IA : description du niveau, règles de mise et explication des gains. Seuls le titre, le sélecteur des dix difficultés et le bouton Jouer restent affichés. L’indication de deck insuffisant est conservée uniquement dans l’attribut title du bouton désactivé. Les règles, les IA, les gains, les historiques, les cartes et les portraits sont inchangés. Cache toril-pwa-v0102-difficulte. Contrôle du bloc HTML et de la syntaxe JavaScript réussi ; rendu Android et déploiement Pages non confirmés.

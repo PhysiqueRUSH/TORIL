@@ -23569,5 +23569,9 @@
     "commit": "df329344ed2f60ef031b3936b5f821de47b6187e",
     "rapport": "docs/tests/BUTIN_V0101.json",
     "note": "Aucune modification individuelle des personnages ; suppression des primes et calcul global du butin de combat. Le snapshot des caractéristiques reste celui de V0.10.0."
+  },
+  "interface_v0102": {
+    "version": "0.10.2",
+    "note": "Écran de difficulté sans texte explicatif ; aucune modification des personnages."
   }
 }
