@@ -13932,6 +13932,19 @@
               "rules": "L:rd4;W:ns2"
             },
             "divinite": "Nobanion"
+          },
+          "portraitValide": {
+            "date": "2026-12-10",
+            "statut": "valide_a_integrer",
+            "description": "Wemic adulte très musclé, crinière noire grisonnante, armure patinée et cape verte, appliquant de la peinture de guerre rouge sur le visage d'un jeune loup-garou hybride agenouillé. Campement dans une savane, bouclier de bois marqué de cinq griffures au premier plan, lance posée. Fibules décoratives, aucun étendard visible. Scène et détails interprétatifs validés par le joueur dans l'image définitive fournie.",
+            "originalFileId": "file_000000008b908210b795df789b8461c3",
+            "originalNom": "image(4).webp",
+            "originalSHA256": "994193891df7d5088bcbd49544bcacbcf57e062701eb7c5969293e7cfeb2c0eb",
+            "originalDimensions": "1024 × 1536",
+            "fichier": "portrait-24-01.webp",
+            "exportSHA256": "7785ba1dc6acd10587bfce2636b274b04482d71abca038dd0cae653264f17b0e",
+            "formatCible": "WebP 504 × 768, qualité 90",
+            "conversion": "Recadrage latéral marginal centré, Lanczos, sans étirement."
           }
         },
         {
