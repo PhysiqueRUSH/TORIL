@@ -1,5 +1,5 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 11 décembre 2026. **V0.10.34 — Aventure, lisibilité et audio.**
+Dernière vérification : 11 décembre 2026. **V0.10.35 — croix originale restaurée, stabilité graphique.**
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
@@ -452,3 +452,7 @@ Dagnabbit 22-02 et Banak 22-03 (sans bannière) validés, identifiants originaux
 - Les quatre illustrations, les textes originaux et la carte animée validée sont conservés sans changement. Suppression des sous-titres et des contrôles pendant la narration ; toucher l’image suspend/reprend. Après la fin effective de la piste, flèches et icône Rejouer ; dernière flèche vers le premier trajet. Aucune avance automatique. En cas d’échec audio, écran de réessai sans sous-titres ni fausse fin de narration.
 - Priorité aux quatre MP3 facultatifs `adventure-22-intro-01.mp3` à `adventure-22-intro-04.mp3` à la racine ; les pistes ne sont pas encore fournies. Repli synthèse vocale française du navigateur, pause native (limites Android possibles) ; les MP3 permettront une reprise précise. Aucun service de voix externe ni clé API dans le jeu.
 - Équipe : portraits, quatre emplacements nominatifs, compteur, coche et bordure dorée, retrait sur le même portrait, actualisation sur place sans saut du défilement, départ uniquement avec quatre cartes possédées ; difficulté et sauvegarde inchangées. Boutons de fermeture : cadre carré stable et croix vectorielle, y compris fiches, menus, combats, multijoueur, roster et Bazaar. Cache `toril-pwa-v01034-aventure-ux`. Aucun changement du catalogue ou des portraits. Contrôles statiques du code ; test réel audio et affichage mobile à confirmer.
+
+
+## V0.10.35 — Rétablissement de la croix validée
+À la demande explicite du joueur, restauration de la croix graphique d’origine `ui-action-close.webp` (repli `ui-action-close.svg`) et de son cadre `ui-button-square.webp`, sans régénération ni modification des assets. Le cadre est carré, non étiré, non compressible et l’icône centrée avec ratio conservé ; règles prioritaires ciblées sur les boutons de fermeture (y compris Aventure), pas les autres boutons. Cache PWA `toril-pwa-v01035-croix-originale`, assets de fermeture précachés. La nouvelle logique de sélection, de narration et de carte V0.10.34 reste intacte. Syntaxe JS vérifiée et comparaison des scripts Aventure inchangés ; rendu Android à confirmer.
