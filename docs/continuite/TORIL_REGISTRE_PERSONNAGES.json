@@ -23875,7 +23875,15 @@
         "nom": "Plaines Étincelantes",
         "source": "https://anyflip.com/ogyal/dzxa/basic/51-100",
         "lienCanonique": "Plaines Étincelantes (Shining Plains), région d’une des trois bases semi-permanentes attestées par Champions of Valor p. 78 ; point précis non nommé.",
-        "illustration": null
+        "illustration": "arena-24-plaines-etincelantes.webp",
+        "statutIllustration": "validée ; code intégré ; upload manuel du WebP restant",
+        "genId": "70fa1f8b-28d9-459e-bb2c-d6ca83f97acd",
+        "dimensions": [
+          937,
+          1678
+        ],
+        "sha256": "eb01c77caeeecae0b522e9ffcca0e7ca3a98acc81c6f78d2135eb3b775e2ece9",
+        "noteArt": "Arche naturelle interprétée, herbes étincelantes, aucun centaure ni bâtiment. Ne pas régénérer."
       },
       {
         "factionId": 25,
