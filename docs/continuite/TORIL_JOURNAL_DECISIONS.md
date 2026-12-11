@@ -432,3 +432,8 @@ Validation utilisateur à 08 h 45 (heure de Paris), suivie de « Installons la �
 ## 11 décembre 2026 — V0.10.30 : létalité de Régis à 2
 - Demande du joueur : Régis 22-07, Létalité 5 → 2. Pouvoir 4, rubis (m<=1:op3), rareté actuelle Rare, prix 2050 PO et portrait validé inchangés. Efficacité indicative non recalculée ; équilibrage global non testé.
 - Code 95b533e435ca58ccff22a989906dbc354c56b666 ; cache 49cbf394613b88d61cb78a70a988d897787e15c1, toril-pwa-v01030-regis-letalite. Compilation des cinq scripts et du service worker réussie ; contrôle de la carte et comparaison du code hors changements ciblés réussis. Déploiement Pages et affichage réel non vérifiés. Prochain portrait : Dagna 22-08.
+
+
+## 11 décembre 2026 — V0.10.31 : Régis légendaire à 18 000 PO
+- Demande du joueur : augmenter fortement le prix et la rareté de Régis 22-07 compte tenu de son rubis. Rétablissement de la rareté Légendaire et du prix historique de 18 000 PO (contre Rare, 2050 PO). Prix choisi dans la partie haute des légendaires du catalogue (14 000 à 18 300 PO avant modification), deuxième du clan derrière Bruenor. Pouvoir 4, Létalité 2, talent m<=1:op3 et portrait validé inchangés. Efficacité indicative non recalculée, équilibrage global non simulé.
+- Code 52b22c7b974ad2357e637e2049151bc7083ead72 ; cache 1f1f6a1aa9f787f0f9d3b38881095b0e4d5b39aa, toril-pwa-v01031-regis-legendaire. Compilation des cinq scripts et du service worker et comparaison des modifications ciblées réussies. Déploiement Pages et affichage réel non vérifiés. Prochain portrait : Dagna 22-08.
