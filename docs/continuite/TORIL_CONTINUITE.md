@@ -383,3 +383,9 @@ Dagnabbit 22-02 et Banak 22-03 (sans bannière) validés, identifiants originaux
 ## 11 décembre 2026 — V0.10.28 : Wulfgar 4/6
 - Demande explicite du joueur : intervertir le 4 et le 6 de Wulfgar 22-06. Pouvoir 6 → 4, Létalité 4 → 6. Rareté Légendaire, talent Aegis-fang (low:p1), prix 15 500 PO, portrait validé et toutes les autres données inchangés. Efficacité indicative non recalculée ; aucun test statistique d'équilibrage effectué pour cette correction ciblée.
 - Code main 730736b2119e6fce35a95d7a6d47ec3bace5b470 ; cache 157881a0147b6a29ad6244c759de89b2de82bfec, toril-pwa-v01028-wulfgar. Compilation des cinq scripts et du service worker réussie. Pages et affichage réel non vérifiés. Point de reprise portraits : Régis 22-07 ; les cinq WebP du pack Battlehammer restent à vérifier après upload.
+
+
+## 11 décembre 2026 — Régis 22-07 : portrait validé (6/9 du lot Battlehammer)
+- Validation explicite du joueur : « Validé ». Original exact archivé en bibliothèque : /TORIL-Regis-22-07-original-valide.png ; file_000000008a34820ab39fd00cf26ca864 ; original file_0000000064d8820ab44891996fc8c41a ; SHA-256 196e52851dd4977ef405271722b922a102f4578d2bff561c1308dfc04067ceea ; 1024 × 1536. Halfelin adulte rond, boucles brunes, gilet vert brodé, pieds nus, sur une table du Coutelas à Luskan, rubis hypnotique devant un pirate. Scène originale TORIL. Ne pas régénérer.
+- Format cible portrait-22-07.webp, 504 × 768 qualité 90 ; conversion et intégration non réalisées. Catalogue constaté au commit 62daf29dfe8a114d7d4efe4970e1da5a60288ce0 : Rare, 4/5, 2050 PO ; divergence avec la rareté Légendaire demandée antérieurement, à traiter séparément. Aucun changement de code ni de statistiques.
+- 7/10 portraits du clan validés ou intégrés ; prochain : Dagna 22-08 (7/9), puis Gandalug Battlehammer et Stumpet Rakingclaw. Campagne narrative indépendante.
