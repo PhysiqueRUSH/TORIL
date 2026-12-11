@@ -23771,7 +23771,15 @@
         "nom": "Eltabbar",
         "source": "https://www.dndbeyond.com/posts/2225-welcome-to-thay-a-travelers-guide-to-the-red",
         "lienCanonique": "Eltabbar, capitale historique de Thay et centre politique des Magiciens Rouges.",
-        "illustration": null
+        "illustration": "arena-11-eltabbar.webp",
+        "statutIllustration": "validée par le joueur le 2026-12-11 ; WebP préparé ; non intégré",
+        "genId": "b288a418-2417-4542-a759-be0b3ccbf8ae",
+        "dimensions": [
+          862,
+          1825
+        ],
+        "sha256": "14bfd2bab201d0e7bfb807afe5fd7064eadbe383d46427ee8f7cfdc4af19c69d",
+        "noteArt": "Eltabbar vers 1372 CV : esplanade dégagée, palais baroques, tours arcaniques, canaux et ponts, étoffes rouges unies, crépuscule. Composition et emplacement exact interprétés artistiquement. Aucun personnage ni emblème inventé. Ne pas régénérer."
       },
       {
         "factionId": 12,
