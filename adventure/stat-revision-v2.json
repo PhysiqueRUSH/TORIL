@@ -1,0 +1,6606 @@
+{
+  "count": 314,
+  "changed": 314,
+  "unknown": 57,
+  "violations": [],
+  "meanBefore": 15.68895966029724,
+  "meanAfter": 13.60244161358811,
+  "above18Before": 451,
+  "above18After": 110,
+  "entries": [
+    {
+      "id": "00-01",
+      "name": "Drizzt Do'Urden",
+      "race": "Drow épique",
+      "before": [
+        17,
+        25,
+        22,
+        17,
+        21,
+        19
+      ],
+      "after": [
+        14,
+        20,
+        16,
+        13,
+        16,
+        15
+      ]
+    },
+    {
+      "id": "01-01",
+      "name": "Elminster",
+      "race": "Élu humain",
+      "before": [
+        13,
+        18,
+        24,
+        24,
+        18,
+        17
+      ],
+      "after": [
+        9,
+        15,
+        13,
+        18,
+        18,
+        16
+      ]
+    },
+    {
+      "id": "01-02",
+      "name": "Storm Silverhand",
+      "race": "Élue humaine",
+      "before": [
+        17,
+        18,
+        22,
+        18,
+        18,
+        23
+      ],
+      "after": [
+        14,
+        16,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "01-03",
+      "name": "Dove Falconhand",
+      "race": "Élue humaine",
+      "before": [
+        19,
+        20,
+        20,
+        14,
+        20,
+        16
+      ],
+      "after": [
+        16,
+        18,
+        16,
+        12,
+        16,
+        13
+      ]
+    },
+    {
+      "id": "01-04",
+      "name": "Alustriel Silverhand",
+      "race": "Élue humaine",
+      "before": [
+        10,
+        17,
+        21,
+        24,
+        20,
+        23
+      ],
+      "after": [
+        8,
+        14,
+        12,
+        18,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "01-05",
+      "name": "Arilyn Moonblade",
+      "race": "Demi-elfe",
+      "before": [
+        17,
+        18,
+        18,
+        15,
+        14,
+        17
+      ],
+      "after": [
+        16,
+        18,
+        15,
+        13,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "01-06",
+      "name": "Danilo Thann",
+      "race": "Humain",
+      "before": [
+        10,
+        14,
+        12,
+        16,
+        12,
+        17
+      ],
+      "after": [
+        10,
+        13,
+        11,
+        15,
+        12,
+        16
+      ]
+    },
+    {
+      "id": "01-07",
+      "name": "Artus Cimber",
+      "race": "Humain",
+      "before": [
+        15,
+        16,
+        17,
+        15,
+        16,
+        15
+      ],
+      "after": [
+        14,
+        15,
+        15,
+        13,
+        15,
+        13
+      ]
+    },
+    {
+      "id": "01-08",
+      "name": "Myrmeen Lhal",
+      "race": "Humain",
+      "before": [
+        14,
+        13,
+        14,
+        10,
+        13,
+        13
+      ],
+      "after": [
+        13,
+        12,
+        13,
+        10,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "01-09",
+      "name": "Olive Ruskettle",
+      "race": "Halfling",
+      "before": [
+        9,
+        17,
+        12,
+        12,
+        10,
+        15
+      ],
+      "after": [
+        8,
+        16,
+        11,
+        11,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "01-10",
+      "name": "Thwip Ironbottom",
+      "race": "Gnome",
+      "before": [
+        8,
+        13,
+        12,
+        16,
+        11,
+        10
+      ],
+      "after": [
+        7,
+        12,
+        11,
+        15,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "01-11",
+      "name": "Jaheira",
+      "race": "Demi-elfe",
+      "before": [
+        16,
+        17,
+        17,
+        14,
+        18,
+        15
+      ],
+      "after": [
+        15,
+        15,
+        15,
+        13,
+        17,
+        13
+      ]
+    },
+    {
+      "id": "01-12",
+      "name": "Atad Yeux-Jaunes",
+      "race": "Yuan-ti sang-pur",
+      "before": [
+        13,
+        17,
+        15,
+        13,
+        14,
+        13
+      ],
+      "after": [
+        12,
+        16,
+        13,
+        12,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "02-01",
+      "name": "Shadowmoon Crystalembers",
+      "race": "Race non confirmée",
+      "before": [
+        12,
+        16,
+        19,
+        21,
+        24,
+        21
+      ],
+      "after": [
+        9,
+        13,
+        15,
+        16,
+        18,
+        17
+      ]
+    },
+    {
+      "id": "02-02",
+      "name": "Ghalvin Dragonmoor",
+      "race": "Demi-elfe",
+      "before": [
+        16,
+        18,
+        16,
+        12,
+        17,
+        14
+      ],
+      "after": [
+        14,
+        15,
+        14,
+        11,
+        16,
+        12
+      ]
+    },
+    {
+      "id": "02-03",
+      "name": "Shinthala Deepcrest",
+      "race": "Race non confirmée",
+      "before": [
+        11,
+        14,
+        16,
+        17,
+        19,
+        19
+      ],
+      "after": [
+        10,
+        12,
+        13,
+        15,
+        16,
+        15
+      ]
+    },
+    {
+      "id": "02-04",
+      "name": "Ashenford Torinbow",
+      "race": "Elfe",
+      "before": [
+        10,
+        17,
+        14,
+        15,
+        16,
+        17
+      ],
+      "after": [
+        9,
+        15,
+        12,
+        14,
+        15,
+        14
+      ]
+    },
+    {
+      "id": "02-05",
+      "name": "Haarn Brightoak",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        14,
+        18,
+        16,
+        21,
+        15
+      ],
+      "after": [
+        14,
+        13,
+        15,
+        14,
+        17,
+        13
+      ]
+    },
+    {
+      "id": "02-06",
+      "name": "Delaan Winterhound",
+      "race": "Demi-elfe",
+      "before": [
+        15,
+        17,
+        15,
+        12,
+        16,
+        14
+      ],
+      "after": [
+        14,
+        15,
+        13,
+        11,
+        15,
+        12
+      ]
+    },
+    {
+      "id": "02-07",
+      "name": "Liaga Kintree",
+      "race": "Race non confirmée",
+      "before": [
+        10,
+        12,
+        11,
+        13,
+        13,
+        13
+      ],
+      "after": [
+        9,
+        11,
+        10,
+        12,
+        12,
+        11
+      ]
+    },
+    {
+      "id": "02-08",
+      "name": "Morista Malkin",
+      "race": "Naine",
+      "before": [
+        15,
+        15,
+        17,
+        11,
+        14,
+        10
+      ],
+      "after": [
+        14,
+        13,
+        16,
+        10,
+        13,
+        9
+      ]
+    },
+    {
+      "id": "02-09",
+      "name": "Screaming Wind",
+      "race": "Tabaxi",
+      "before": [
+        15,
+        19,
+        15,
+        11,
+        15,
+        11
+      ],
+      "after": [
+        13,
+        18,
+        13,
+        10,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "02-10",
+      "name": "Amarith Coppervein",
+      "race": "Naine",
+      "before": [
+        13,
+        11,
+        17,
+        10,
+        13,
+        9
+      ],
+      "after": [
+        12,
+        10,
+        15,
+        9,
+        12,
+        8
+      ]
+    },
+    {
+      "id": "03-01",
+      "name": "Torynnar Rhaevaern",
+      "race": "Baelnorn",
+      "before": [
+        9,
+        17,
+        22,
+        24,
+        22,
+        20
+      ],
+      "after": [
+        8,
+        13,
+        16,
+        20,
+        18,
+        17
+      ]
+    },
+    {
+      "id": "03-02",
+      "name": "Ysuran Auondril",
+      "race": "Elfe",
+      "before": [
+        9,
+        17,
+        15,
+        19,
+        15,
+        15
+      ],
+      "after": [
+        8,
+        15,
+        12,
+        17,
+        14,
+        13
+      ]
+    },
+    {
+      "id": "03-03",
+      "name": "Shalendra Floshin",
+      "race": "Elfe solaire",
+      "before": [
+        12,
+        17,
+        13,
+        17,
+        13,
+        14
+      ],
+      "after": [
+        11,
+        15,
+        11,
+        15,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "03-04",
+      "name": "Dralmorrer Borngray",
+      "race": "Elfe",
+      "before": [
+        16,
+        18,
+        16,
+        16,
+        15,
+        16
+      ],
+      "after": [
+        14,
+        16,
+        14,
+        15,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "03-05",
+      "name": "Bhyrindar Tellynnan",
+      "race": "Elfe lycanthrope",
+      "before": [
+        20,
+        19,
+        19,
+        11,
+        15,
+        14
+      ],
+      "after": [
+        19,
+        18,
+        17,
+        10,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "03-06",
+      "name": "Talindra Amalith",
+      "race": "Elfe",
+      "before": [
+        16,
+        19,
+        16,
+        15,
+        16,
+        18
+      ],
+      "after": [
+        14,
+        17,
+        14,
+        13,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "03-07",
+      "name": "Eldaerneth",
+      "race": "Elfe",
+      "before": [
+        11,
+        17,
+        12,
+        13,
+        12,
+        12
+      ],
+      "after": [
+        10,
+        15,
+        10,
+        12,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "03-08",
+      "name": "Saeval Calaudra",
+      "race": "Elfe",
+      "before": [
+        14,
+        19,
+        14,
+        13,
+        13,
+        13
+      ],
+      "after": [
+        13,
+        17,
+        12,
+        12,
+        12,
+        11
+      ]
+    },
+    {
+      "id": "03-09",
+      "name": "Ganethra Elderwand",
+      "race": "Elfe",
+      "before": [
+        10,
+        15,
+        12,
+        14,
+        15,
+        11
+      ],
+      "after": [
+        9,
+        13,
+        10,
+        13,
+        14,
+        10
+      ]
+    },
+    {
+      "id": "03-10",
+      "name": "Talianus Sentherune",
+      "race": "Elfe",
+      "before": [
+        12,
+        14,
+        12,
+        11,
+        12,
+        10
+      ],
+      "after": [
+        11,
+        13,
+        11,
+        10,
+        11,
+        9
+      ]
+    },
+    {
+      "id": "04-01",
+      "name": "Slarkrethel",
+      "race": "Kraken",
+      "before": [
+        32,
+        14,
+        30,
+        26,
+        22,
+        25
+      ],
+      "after": [
+        28,
+        11,
+        23,
+        19,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "04-02",
+      "name": "Tholtz Daggerdark",
+      "race": "Race non confirmée",
+      "before": [
+        14,
+        17,
+        16,
+        16,
+        14,
+        19
+      ],
+      "after": [
+        13,
+        15,
+        14,
+        14,
+        13,
+        16
+      ]
+    },
+    {
+      "id": "04-03",
+      "name": "Meritid Archneie",
+      "race": "Race non confirmée",
+      "before": [
+        12,
+        13,
+        15,
+        15,
+        18,
+        15
+      ],
+      "after": [
+        11,
+        12,
+        13,
+        13,
+        16,
+        14
+      ]
+    },
+    {
+      "id": "04-04",
+      "name": "Alahar Khaumfros",
+      "race": "Race non confirmée",
+      "before": [
+        11,
+        13,
+        13,
+        16,
+        12,
+        17
+      ],
+      "after": [
+        10,
+        12,
+        11,
+        14,
+        11,
+        15
+      ]
+    },
+    {
+      "id": "04-05",
+      "name": "Rethnor",
+      "race": "Humain",
+      "before": [
+        18,
+        18,
+        17,
+        13,
+        14,
+        18
+      ],
+      "after": [
+        16,
+        15,
+        15,
+        12,
+        13,
+        16
+      ]
+    },
+    {
+      "id": "04-06",
+      "name": "Rool",
+      "race": "Demi-orque",
+      "before": [
+        19,
+        17,
+        16,
+        10,
+        13,
+        9
+      ],
+      "after": [
+        17,
+        15,
+        14,
+        9,
+        11,
+        8
+      ]
+    },
+    {
+      "id": "04-07",
+      "name": "Ghald",
+      "race": "Sahuagin",
+      "before": [
+        18,
+        17,
+        17,
+        10,
+        14,
+        10
+      ],
+      "after": [
+        17,
+        15,
+        15,
+        9,
+        13,
+        9
+      ]
+    },
+    {
+      "id": "04-08",
+      "name": "Khaspere Drylund",
+      "race": "Humain",
+      "before": [
+        10,
+        13,
+        12,
+        14,
+        11,
+        16
+      ],
+      "after": [
+        9,
+        12,
+        11,
+        13,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "04-09",
+      "name": "Sittl",
+      "race": "Malenti",
+      "before": [
+        12,
+        16,
+        13,
+        12,
+        13,
+        14
+      ],
+      "after": [
+        11,
+        14,
+        12,
+        11,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "04-10",
+      "name": "Vestress",
+      "race": "Illithid",
+      "before": [
+        10,
+        15,
+        16,
+        22,
+        18,
+        19
+      ],
+      "after": [
+        8,
+        13,
+        14,
+        20,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "05-01",
+      "name": "Telamont Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        12,
+        19,
+        22,
+        25,
+        22,
+        22
+      ],
+      "after": [
+        10,
+        16,
+        17,
+        20,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "05-02",
+      "name": "Rivalen Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        13,
+        18,
+        21,
+        21,
+        24,
+        23
+      ],
+      "after": [
+        11,
+        16,
+        16,
+        18,
+        20,
+        19
+      ]
+    },
+    {
+      "id": "05-03",
+      "name": "Brennus Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        10,
+        19,
+        19,
+        24,
+        21,
+        18
+      ],
+      "after": [
+        9,
+        16,
+        15,
+        20,
+        17,
+        16
+      ]
+    },
+    {
+      "id": "05-04",
+      "name": "Clariburnus Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        20,
+        19,
+        19,
+        14,
+        16,
+        18
+      ],
+      "after": [
+        18,
+        17,
+        16,
+        12,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "05-05",
+      "name": "Aglarel Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        16,
+        18,
+        15,
+        13,
+        14,
+        14
+      ],
+      "after": [
+        14,
+        16,
+        13,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "05-06",
+      "name": "Hadrhune",
+      "race": "Ombre néthérisse",
+      "before": [
+        11,
+        17,
+        18,
+        22,
+        17,
+        18
+      ],
+      "after": [
+        10,
+        15,
+        14,
+        18,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "05-07",
+      "name": "Melegaunt Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        12,
+        18,
+        20,
+        24,
+        19,
+        21
+      ],
+      "after": [
+        10,
+        16,
+        16,
+        19,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "05-08",
+      "name": "Escanor Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        20,
+        19,
+        19,
+        12,
+        15,
+        17
+      ],
+      "after": [
+        18,
+        16,
+        16,
+        11,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "05-09",
+      "name": "Yder Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        19,
+        18,
+        20,
+        13,
+        17,
+        16
+      ],
+      "after": [
+        17,
+        16,
+        17,
+        12,
+        15,
+        14
+      ]
+    },
+    {
+      "id": "05-10",
+      "name": "Lamorak Tanthul",
+      "race": "Ombre néthérisse",
+      "before": [
+        10,
+        18,
+        17,
+        21,
+        19,
+        19
+      ],
+      "after": [
+        9,
+        15,
+        14,
+        17,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "06-01",
+      "name": "Fzoul Chembryl",
+      "race": "Humain épique",
+      "before": [
+        16,
+        14,
+        21,
+        19,
+        24,
+        23
+      ],
+      "after": [
+        13,
+        12,
+        16,
+        15,
+        18,
+        18
+      ]
+    },
+    {
+      "id": "06-02",
+      "name": "Manshoon",
+      "race": "Humain épique",
+      "before": [
+        10,
+        17,
+        19,
+        24,
+        19,
+        22
+      ],
+      "after": [
+        8,
+        14,
+        14,
+        18,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "06-03",
+      "name": "Sememmon",
+      "race": "Humain épique",
+      "before": [
+        11,
+        16,
+        19,
+        23,
+        20,
+        19
+      ],
+      "after": [
+        9,
+        13,
+        14,
+        18,
+        17,
+        16
+      ]
+    },
+    {
+      "id": "06-04",
+      "name": "Ashemmi",
+      "race": "Humain",
+      "before": [
+        9,
+        14,
+        13,
+        18,
+        14,
+        14
+      ],
+      "after": [
+        8,
+        12,
+        11,
+        16,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "06-05",
+      "name": "Scyllua Darkhope",
+      "race": "Humain",
+      "before": [
+        18,
+        16,
+        18,
+        13,
+        16,
+        17
+      ],
+      "after": [
+        17,
+        14,
+        16,
+        12,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "06-06",
+      "name": "Teldorn Darkhope",
+      "race": "Humain",
+      "before": [
+        13,
+        12,
+        15,
+        14,
+        17,
+        16
+      ],
+      "after": [
+        12,
+        11,
+        13,
+        12,
+        16,
+        14
+      ]
+    },
+    {
+      "id": "06-07",
+      "name": "Xulla",
+      "race": "Tyrannœil",
+      "before": [
+        10,
+        14,
+        19,
+        17,
+        14,
+        17
+      ],
+      "after": [
+        8,
+        12,
+        16,
+        16,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "06-08",
+      "name": "Jamna Gleamsilver",
+      "race": "Gnome",
+      "before": [
+        9,
+        16,
+        12,
+        13,
+        10,
+        11
+      ],
+      "after": [
+        8,
+        15,
+        10,
+        12,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "06-09",
+      "name": "Ziraj",
+      "race": "Demi-orque",
+      "before": [
+        18,
+        16,
+        16,
+        10,
+        13,
+        10
+      ],
+      "after": [
+        17,
+        14,
+        14,
+        9,
+        12,
+        9
+      ]
+    },
+    {
+      "id": "06-10",
+      "name": "Skath",
+      "race": "Tieffelin",
+      "before": [
+        14,
+        14,
+        13,
+        11,
+        10,
+        10
+      ],
+      "after": [
+        12,
+        12,
+        11,
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "07-01",
+      "name": "Aran Linvail",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        23,
+        19,
+        18,
+        18,
+        22
+      ],
+      "after": [
+        14,
+        18,
+        15,
+        15,
+        15,
+        18
+      ]
+    },
+    {
+      "id": "07-02",
+      "name": "Renal Bloodscalp",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        21,
+        18,
+        16,
+        16,
+        20
+      ],
+      "after": [
+        14,
+        17,
+        15,
+        14,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "07-03",
+      "name": "Mae'Var",
+      "race": "Race non confirmée",
+      "before": [
+        15,
+        17,
+        15,
+        13,
+        11,
+        16
+      ],
+      "after": [
+        13,
+        15,
+        13,
+        12,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "07-04",
+      "name": "Gaelan Bayle",
+      "race": "Race non confirmée",
+      "before": [
+        13,
+        15,
+        14,
+        14,
+        13,
+        17
+      ],
+      "after": [
+        12,
+        13,
+        12,
+        13,
+        12,
+        16
+      ]
+    },
+    {
+      "id": "07-05",
+      "name": "Mook",
+      "race": "Race non confirmée",
+      "before": [
+        13,
+        18,
+        14,
+        12,
+        15,
+        12
+      ],
+      "after": [
+        12,
+        16,
+        12,
+        11,
+        13,
+        11
+      ]
+    },
+    {
+      "id": "07-06",
+      "name": "Arkanis Gath",
+      "race": "Race non confirmée",
+      "before": [
+        20,
+        24,
+        20,
+        14,
+        16,
+        13
+      ],
+      "after": [
+        17,
+        18,
+        16,
+        12,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "07-07",
+      "name": "Ama",
+      "race": "Race non confirmée",
+      "before": [
+        10,
+        14,
+        12,
+        10,
+        12,
+        10
+      ],
+      "after": [
+        9,
+        13,
+        10,
+        9,
+        11,
+        9
+      ]
+    },
+    {
+      "id": "07-08",
+      "name": "Arledrian",
+      "race": "Elfe",
+      "before": [
+        10,
+        15,
+        11,
+        14,
+        11,
+        12
+      ],
+      "after": [
+        9,
+        14,
+        10,
+        13,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "07-09",
+      "name": "Brega",
+      "race": "Race non confirmée",
+      "before": [
+        13,
+        13,
+        13,
+        10,
+        11,
+        10
+      ],
+      "after": [
+        12,
+        12,
+        11,
+        9,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "07-10",
+      "name": "Mitsu",
+      "race": "Halfling",
+      "before": [
+        9,
+        17,
+        12,
+        13,
+        11,
+        10
+      ],
+      "after": [
+        8,
+        16,
+        11,
+        12,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "08-01",
+      "name": "Orlak II",
+      "race": "Vampire",
+      "before": [
+        20,
+        21,
+        24,
+        24,
+        21,
+        24
+      ],
+      "after": [
+        18,
+        19,
+        19,
+        19,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "08-02",
+      "name": "Tebryn Dhialael",
+      "race": "Vampire",
+      "before": [
+        19,
+        22,
+        21,
+        17,
+        18,
+        21
+      ],
+      "after": [
+        17,
+        20,
+        17,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "08-03",
+      "name": "Dahlia Vhammos",
+      "race": "Vampire",
+      "before": [
+        14,
+        17,
+        16,
+        15,
+        14,
+        19
+      ],
+      "after": [
+        13,
+        16,
+        14,
+        13,
+        13,
+        17
+      ]
+    },
+    {
+      "id": "08-04",
+      "name": "Phultan Hammerwand",
+      "race": "Vampire",
+      "before": [
+        19,
+        15,
+        17,
+        14,
+        13,
+        14
+      ],
+      "after": [
+        17,
+        13,
+        15,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "08-05",
+      "name": "Le Chevalier du Crépuscule",
+      "race": "Vampire",
+      "before": [
+        19,
+        16,
+        17,
+        12,
+        14,
+        14
+      ],
+      "after": [
+        18,
+        14,
+        15,
+        11,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "08-06",
+      "name": "Victor Dhostar",
+      "race": "Humain épique",
+      "before": [
+        17,
+        19,
+        18,
+        17,
+        16,
+        22
+      ],
+      "after": [
+        14,
+        16,
+        15,
+        15,
+        14,
+        18
+      ]
+    },
+    {
+      "id": "08-07",
+      "name": "Kreed",
+      "race": "Vampire",
+      "before": [
+        18,
+        19,
+        16,
+        11,
+        12,
+        12
+      ],
+      "after": [
+        16,
+        17,
+        14,
+        10,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "08-08",
+      "name": "Rinara",
+      "race": "Race non confirmée",
+      "before": [
+        11,
+        15,
+        12,
+        12,
+        11,
+        11
+      ],
+      "after": [
+        10,
+        14,
+        10,
+        11,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "08-09",
+      "name": "Sorenth Gorender",
+      "race": "Vampire",
+      "before": [
+        15,
+        16,
+        16,
+        15,
+        14,
+        17
+      ],
+      "after": [
+        14,
+        14,
+        14,
+        13,
+        13,
+        16
+      ]
+    },
+    {
+      "id": "08-10",
+      "name": "Katheera Urdo",
+      "race": "Race non confirmée",
+      "before": [
+        9,
+        13,
+        11,
+        13,
+        11,
+        15
+      ],
+      "after": [
+        8,
+        12,
+        10,
+        12,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "09-01",
+      "name": "Xanathar",
+      "race": "Tyrannœil",
+      "before": [
+        10,
+        16,
+        25,
+        24,
+        21,
+        22
+      ],
+      "after": [
+        10,
+        14,
+        20,
+        21,
+        17,
+        19
+      ]
+    },
+    {
+      "id": "09-02",
+      "name": "Ahmaergo",
+      "race": "Nain",
+      "before": [
+        18,
+        13,
+        18,
+        10,
+        12,
+        13
+      ],
+      "after": [
+        17,
+        12,
+        16,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "09-03",
+      "name": "Nihiloor",
+      "race": "Illithid",
+      "before": [
+        10,
+        15,
+        16,
+        22,
+        18,
+        18
+      ],
+      "after": [
+        8,
+        13,
+        14,
+        20,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "09-04",
+      "name": "Nar'l Xibrindas",
+      "race": "Drow",
+      "before": [
+        9,
+        17,
+        13,
+        18,
+        14,
+        15
+      ],
+      "after": [
+        8,
+        15,
+        11,
+        17,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "09-05",
+      "name": "Noska Ur'gray",
+      "race": "Nain",
+      "before": [
+        16,
+        12,
+        17,
+        9,
+        10,
+        9
+      ],
+      "after": [
+        14,
+        11,
+        15,
+        8,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "09-06",
+      "name": "Slan Thurbel",
+      "race": "Humain",
+      "before": [
+        17,
+        15,
+        16,
+        12,
+        13,
+        15
+      ],
+      "after": [
+        15,
+        13,
+        14,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "09-07",
+      "name": "Grum’shar",
+      "race": "Demi-orque",
+      "before": [
+        14,
+        11,
+        13,
+        11,
+        10,
+        10
+      ],
+      "after": [
+        13,
+        10,
+        11,
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "09-08",
+      "name": "Thorvin Twinbeard",
+      "race": "Nain",
+      "before": [
+        12,
+        12,
+        15,
+        17,
+        12,
+        10
+      ],
+      "after": [
+        11,
+        11,
+        13,
+        15,
+        11,
+        9
+      ]
+    },
+    {
+      "id": "09-09",
+      "name": "Shindia Darkeyes",
+      "race": "Demi-drow",
+      "before": [
+        13,
+        19,
+        14,
+        15,
+        13,
+        15
+      ],
+      "after": [
+        12,
+        17,
+        12,
+        13,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "09-10",
+      "name": "Ott Steeltoes",
+      "race": "Nain",
+      "before": [
+        15,
+        13,
+        16,
+        10,
+        12,
+        12
+      ],
+      "after": [
+        14,
+        12,
+        14,
+        9,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "10-01",
+      "name": "Fahd al Nisr",
+      "race": "Race non confirmée",
+      "before": [
+        15,
+        19,
+        19,
+        21,
+        19,
+        24
+      ],
+      "after": [
+        13,
+        16,
+        15,
+        17,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "10-02",
+      "name": "Crymara al Rundeen",
+      "race": "Humaine",
+      "before": [
+        18,
+        17,
+        18,
+        13,
+        16,
+        18
+      ],
+      "after": [
+        16,
+        15,
+        15,
+        12,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "10-03",
+      "name": "Kalil yi Tulmon",
+      "race": "Race non confirmée",
+      "before": [
+        12,
+        15,
+        14,
+        16,
+        13,
+        17
+      ],
+      "after": [
+        11,
+        13,
+        12,
+        14,
+        12,
+        15
+      ]
+    },
+    {
+      "id": "10-04",
+      "name": "Hassana",
+      "race": "Genasi d’eau",
+      "before": [
+        13,
+        17,
+        16,
+        15,
+        16,
+        13
+      ],
+      "after": [
+        12,
+        15,
+        14,
+        13,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "10-05",
+      "name": "Nurih al Suhal",
+      "race": "Humain",
+      "before": [
+        10,
+        11,
+        12,
+        14,
+        11,
+        13
+      ],
+      "after": [
+        9,
+        10,
+        10,
+        13,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "10-06",
+      "name": "Zerak",
+      "race": "Githyanki",
+      "before": [
+        17,
+        17,
+        16,
+        14,
+        12,
+        11
+      ],
+      "after": [
+        15,
+        15,
+        14,
+        13,
+        11,
+        10
+      ]
+    },
+    {
+      "id": "10-07",
+      "name": "Mina",
+      "race": "Genasi d’air",
+      "before": [
+        11,
+        17,
+        12,
+        11,
+        12,
+        12
+      ],
+      "after": [
+        10,
+        15,
+        10,
+        10,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "10-08",
+      "name": "Bollus",
+      "race": "Race non confirmée",
+      "before": [
+        12,
+        12,
+        13,
+        11,
+        13,
+        12
+      ],
+      "after": [
+        11,
+        11,
+        11,
+        10,
+        12,
+        11
+      ]
+    },
+    {
+      "id": "10-09",
+      "name": "Eshra",
+      "race": "Doppelganger",
+      "before": [
+        12,
+        16,
+        14,
+        15,
+        12,
+        15
+      ],
+      "after": [
+        11,
+        14,
+        12,
+        14,
+        11,
+        14
+      ]
+    },
+    {
+      "id": "10-10",
+      "name": "Nabil",
+      "race": "Triton",
+      "before": [
+        14,
+        13,
+        14,
+        10,
+        12,
+        11
+      ],
+      "after": [
+        13,
+        12,
+        12,
+        9,
+        11,
+        10
+      ]
+    },
+    {
+      "id": "11-01",
+      "name": "Szass Tam",
+      "race": "Liche",
+      "before": [
+        11,
+        17,
+        25,
+        27,
+        23,
+        24
+      ],
+      "after": [
+        9,
+        14,
+        19,
+        22,
+        20,
+        19
+      ]
+    },
+    {
+      "id": "11-02",
+      "name": "Lallara Mediocros",
+      "race": "Humaine épique",
+      "before": [
+        9,
+        16,
+        20,
+        24,
+        23,
+        18
+      ],
+      "after": [
+        8,
+        13,
+        14,
+        18,
+        18,
+        15
+      ]
+    },
+    {
+      "id": "11-03",
+      "name": "Samas Kul",
+      "race": "Humain épique",
+      "before": [
+        10,
+        13,
+        19,
+        21,
+        17,
+        20
+      ],
+      "after": [
+        9,
+        11,
+        13,
+        17,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "11-04",
+      "name": "Aznar Thrul",
+      "race": "Humain épique",
+      "before": [
+        12,
+        15,
+        19,
+        23,
+        16,
+        17
+      ],
+      "after": [
+        10,
+        13,
+        14,
+        18,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "11-05",
+      "name": "Nevron",
+      "race": "Humain épique",
+      "before": [
+        12,
+        15,
+        18,
+        22,
+        17,
+        17
+      ],
+      "after": [
+        10,
+        13,
+        13,
+        17,
+        15,
+        15
+      ]
+    },
+    {
+      "id": "11-06",
+      "name": "Mythrell'aa",
+      "race": "Humaine épique",
+      "before": [
+        9,
+        21,
+        20,
+        25,
+        19,
+        22
+      ],
+      "after": [
+        8,
+        17,
+        13,
+        18,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "11-07",
+      "name": "Lauzoril",
+      "race": "Humain épique",
+      "before": [
+        10,
+        16,
+        20,
+        24,
+        19,
+        24
+      ],
+      "after": [
+        9,
+        13,
+        14,
+        18,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "11-08",
+      "name": "Yaphyll",
+      "race": "Humaine épique",
+      "before": [
+        9,
+        14,
+        14,
+        20,
+        19,
+        13
+      ],
+      "after": [
+        8,
+        12,
+        11,
+        17,
+        16,
+        12
+      ]
+    },
+    {
+      "id": "11-09",
+      "name": "Druxus Rhym",
+      "race": "Humain épique",
+      "before": [
+        11,
+        13,
+        15,
+        20,
+        15,
+        14
+      ],
+      "after": [
+        10,
+        11,
+        12,
+        17,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "11-10",
+      "name": "Dmitra Flass",
+      "race": "Humaine",
+      "before": [
+        9,
+        13,
+        13,
+        16,
+        13,
+        17
+      ],
+      "after": [
+        8,
+        12,
+        11,
+        14,
+        12,
+        15
+      ]
+    },
+    {
+      "id": "12-01",
+      "name": "Arklem Greeth",
+      "race": "Liche",
+      "before": [
+        11,
+        18,
+        24,
+        26,
+        22,
+        24
+      ],
+      "after": [
+        9,
+        15,
+        19,
+        22,
+        19,
+        19
+      ]
+    },
+    {
+      "id": "12-02",
+      "name": "Valindra Shadowmantle",
+      "race": "Liche elfique",
+      "before": [
+        10,
+        20,
+        22,
+        25,
+        20,
+        22
+      ],
+      "after": [
+        8,
+        16,
+        18,
+        21,
+        18,
+        18
+      ]
+    },
+    {
+      "id": "12-03",
+      "name": "Akar Kessell",
+      "race": "Humain",
+      "before": [
+        9,
+        13,
+        14,
+        17,
+        12,
+        16
+      ],
+      "after": [
+        8,
+        12,
+        12,
+        15,
+        11,
+        14
+      ]
+    },
+    {
+      "id": "12-04",
+      "name": "Jaluth Alaerth",
+      "race": "Race non confirmée",
+      "before": [
+        9,
+        15,
+        15,
+        19,
+        15,
+        15
+      ],
+      "after": [
+        8,
+        13,
+        13,
+        16,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "12-05",
+      "name": "Nimreth Aragodar",
+      "race": "Race non confirmée",
+      "before": [
+        9,
+        14,
+        15,
+        19,
+        16,
+        13
+      ],
+      "after": [
+        8,
+        12,
+        13,
+        17,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "12-06",
+      "name": "Laelran Aelorothi",
+      "race": "Fey’ri",
+      "before": [
+        9,
+        16,
+        12,
+        16,
+        12,
+        14
+      ],
+      "after": [
+        8,
+        15,
+        10,
+        15,
+        11,
+        13
+      ]
+    },
+    {
+      "id": "12-07",
+      "name": "Wyrran Alastrarra",
+      "race": "Elfe solaire",
+      "before": [
+        8,
+        15,
+        12,
+        17,
+        12,
+        13
+      ],
+      "after": [
+        7,
+        14,
+        10,
+        16,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "12-08",
+      "name": "Eltuth Oyim",
+      "race": "Race non confirmée",
+      "before": [
+        11,
+        14,
+        15,
+        18,
+        17,
+        14
+      ],
+      "after": [
+        10,
+        12,
+        13,
+        16,
+        15,
+        13
+      ]
+    },
+    {
+      "id": "12-09",
+      "name": "Thold Ramaeras",
+      "race": "Race non confirmée",
+      "before": [
+        10,
+        12,
+        13,
+        16,
+        14,
+        11
+      ],
+      "after": [
+        9,
+        11,
+        11,
+        14,
+        12,
+        10
+      ]
+    },
+    {
+      "id": "12-10",
+      "name": "Phaen",
+      "race": "Race non confirmée",
+      "before": [
+        8,
+        12,
+        11,
+        15,
+        11,
+        10
+      ],
+      "after": [
+        7,
+        11,
+        10,
+        14,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "13-01",
+      "name": "Shangalar",
+      "race": "Liche",
+      "before": [
+        11,
+        18,
+        26,
+        27,
+        23,
+        23
+      ],
+      "after": [
+        9,
+        15,
+        20,
+        22,
+        20,
+        19
+      ]
+    },
+    {
+      "id": "13-02",
+      "name": "Sapphiraktar",
+      "race": "Dracoliche",
+      "before": [
+        28,
+        13,
+        25,
+        23,
+        20,
+        20
+      ],
+      "after": [
+        25,
+        11,
+        22,
+        19,
+        17,
+        17
+      ]
+    },
+    {
+      "id": "13-03",
+      "name": "Shyressa",
+      "race": "Vampire",
+      "before": [
+        20,
+        22,
+        21,
+        19,
+        19,
+        24
+      ],
+      "after": [
+        18,
+        20,
+        17,
+        17,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "13-04",
+      "name": "Rhangaun",
+      "race": "Liche",
+      "before": [
+        10,
+        16,
+        19,
+        23,
+        19,
+        18
+      ],
+      "after": [
+        9,
+        14,
+        16,
+        19,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "13-05",
+      "name": "Vaxall",
+      "race": "Tyrannœil mort-vivant",
+      "before": [
+        10,
+        15,
+        20,
+        22,
+        18,
+        18
+      ],
+      "after": [
+        8,
+        13,
+        18,
+        19,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "13-06",
+      "name": "Jymahna",
+      "race": "Liche",
+      "before": [
+        10,
+        14,
+        15,
+        18,
+        15,
+        17
+      ],
+      "after": [
+        9,
+        12,
+        13,
+        16,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "13-07",
+      "name": "Rysellan",
+      "race": "Liche",
+      "before": [
+        12,
+        18,
+        23,
+        25,
+        20,
+        22
+      ],
+      "after": [
+        10,
+        15,
+        18,
+        21,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "13-08",
+      "name": "Jhaniloth Puiral",
+      "race": "Liche",
+      "before": [
+        10,
+        13,
+        16,
+        18,
+        17,
+        14
+      ],
+      "after": [
+        9,
+        12,
+        14,
+        16,
+        15,
+        13
+      ]
+    },
+    {
+      "id": "13-09",
+      "name": "Ralayan",
+      "race": "Alhoon",
+      "before": [
+        10,
+        17,
+        21,
+        24,
+        20,
+        20
+      ],
+      "after": [
+        8,
+        15,
+        18,
+        22,
+        18,
+        17
+      ]
+    },
+    {
+      "id": "13-10",
+      "name": "Priamon Rakesk",
+      "race": "Liche",
+      "before": [
+        10,
+        17,
+        21,
+        25,
+        19,
+        18
+      ],
+      "after": [
+        8,
+        15,
+        17,
+        21,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "14-01",
+      "name": "Sammaster",
+      "race": "Liche",
+      "before": [
+        12,
+        18,
+        24,
+        25,
+        22,
+        23
+      ],
+      "after": [
+        10,
+        15,
+        19,
+        22,
+        19,
+        19
+      ]
+    },
+    {
+      "id": "14-02",
+      "name": "Algashon Nathaire",
+      "race": "Humain épique",
+      "before": [
+        14,
+        15,
+        20,
+        19,
+        22,
+        22
+      ],
+      "after": [
+        12,
+        13,
+        15,
+        16,
+        18,
+        17
+      ]
+    },
+    {
+      "id": "14-03",
+      "name": "Zotulla",
+      "race": "Humain",
+      "before": [
+        13,
+        13,
+        14,
+        15,
+        15,
+        14
+      ],
+      "after": [
+        12,
+        12,
+        12,
+        13,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "14-04",
+      "name": "Malygris",
+      "race": "Dracoliche",
+      "before": [
+        25,
+        12,
+        23,
+        18,
+        15,
+        17
+      ],
+      "after": [
+        23,
+        10,
+        20,
+        16,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "14-05",
+      "name": "Daurgothoth",
+      "race": "Dracoliche",
+      "before": [
+        28,
+        13,
+        27,
+        24,
+        21,
+        22
+      ],
+      "after": [
+        26,
+        11,
+        23,
+        20,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "14-06",
+      "name": "Orinskar",
+      "race": "Ogre",
+      "before": [
+        22,
+        10,
+        18,
+        7,
+        10,
+        9
+      ],
+      "after": [
+        20,
+        9,
+        16,
+        6,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "14-07",
+      "name": "Kaela Ulsant",
+      "race": "Humain",
+      "before": [
+        10,
+        12,
+        13,
+        12,
+        16,
+        13
+      ],
+      "after": [
+        9,
+        11,
+        11,
+        11,
+        15,
+        12
+      ]
+    },
+    {
+      "id": "14-08",
+      "name": "Reveilaein Brant",
+      "race": "Demi-dragon mort-vivant",
+      "before": [
+        19,
+        13,
+        16,
+        13,
+        12,
+        13
+      ],
+      "after": [
+        17,
+        12,
+        14,
+        12,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "14-09",
+      "name": "Winn Kardzen",
+      "race": "Demi-elfe",
+      "before": [
+        10,
+        14,
+        13,
+        17,
+        14,
+        12
+      ],
+      "after": [
+        9,
+        12,
+        11,
+        15,
+        13,
+        11
+      ]
+    },
+    {
+      "id": "14-10",
+      "name": "Theldar Hammerfist",
+      "race": "Demi-orque",
+      "before": [
+        17,
+        12,
+        15,
+        8,
+        11,
+        10
+      ],
+      "after": [
+        16,
+        11,
+        13,
+        7,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "15-01",
+      "name": "Terpenzi",
+      "race": "Ha-naga osseux",
+      "before": [
+        23,
+        18,
+        26,
+        23,
+        23,
+        24
+      ],
+      "after": [
+        21,
+        15,
+        21,
+        20,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "15-02",
+      "name": "Ebarnaje",
+      "race": "Naga ténébreux",
+      "before": [
+        14,
+        20,
+        20,
+        22,
+        20,
+        23
+      ],
+      "after": [
+        12,
+        18,
+        17,
+        19,
+        17,
+        19
+      ]
+    },
+    {
+      "id": "15-03",
+      "name": "Ssenstyr Sresshin",
+      "race": "Yuan-ti sang-mêlé",
+      "before": [
+        14,
+        17,
+        17,
+        19,
+        16,
+        19
+      ],
+      "after": [
+        12,
+        15,
+        14,
+        17,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "15-04",
+      "name": "Amiskal",
+      "race": "Homme-lézard",
+      "before": [
+        22,
+        15,
+        20,
+        10,
+        15,
+        16
+      ],
+      "after": [
+        19,
+        13,
+        17,
+        9,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "15-05",
+      "name": "Ithkyxan",
+      "race": "Naga spirituel",
+      "before": [
+        13,
+        17,
+        17,
+        19,
+        17,
+        19
+      ],
+      "after": [
+        11,
+        15,
+        14,
+        17,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "15-06",
+      "name": "L’un des Sept",
+      "race": "Naga ténébreux",
+      "before": [
+        13,
+        17,
+        15,
+        17,
+        15,
+        16
+      ],
+      "after": [
+        11,
+        15,
+        13,
+        15,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "15-07",
+      "name": "Garde spirituel royal",
+      "race": "Naga spirituel",
+      "before": [
+        13,
+        16,
+        15,
+        16,
+        16,
+        16
+      ],
+      "after": [
+        11,
+        14,
+        13,
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "15-08",
+      "name": "Yuan-tillithid",
+      "race": "Yuan-tillithid",
+      "before": [
+        11,
+        15,
+        14,
+        19,
+        15,
+        15
+      ],
+      "after": [
+        10,
+        13,
+        12,
+        17,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "15-09",
+      "name": "Prêtresse ophidienne",
+      "race": "Ophidien",
+      "before": [
+        10,
+        12,
+        12,
+        11,
+        14,
+        13
+      ],
+      "after": [
+        9,
+        11,
+        10,
+        10,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "15-10",
+      "name": "Helskar",
+      "race": "Yuan-ti souillé",
+      "before": [
+        11,
+        14,
+        12,
+        13,
+        11,
+        13
+      ],
+      "after": [
+        10,
+        12,
+        10,
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "16-01",
+      "name": "Luaire Farwander",
+      "race": "Yuan-ti sang-pur",
+      "before": [
+        17,
+        23,
+        19,
+        21,
+        19,
+        23
+      ],
+      "after": [
+        15,
+        19,
+        15,
+        18,
+        16,
+        19
+      ]
+    },
+    {
+      "id": "16-02",
+      "name": "Ishar",
+      "race": "Yuan-ti sang-mêlé",
+      "before": [
+        13,
+        16,
+        16,
+        21,
+        16,
+        16
+      ],
+      "after": [
+        12,
+        14,
+        14,
+        18,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "16-03",
+      "name": "Medusanna Mhairdaul",
+      "race": "Yuan-ti",
+      "before": [
+        12,
+        16,
+        17,
+        18,
+        21,
+        19
+      ],
+      "after": [
+        10,
+        14,
+        14,
+        16,
+        18,
+        17
+      ]
+    },
+    {
+      "id": "16-04",
+      "name": "Zhekk",
+      "race": "Yuan-ti abomination",
+      "before": [
+        23,
+        16,
+        19,
+        11,
+        14,
+        13
+      ],
+      "after": [
+        20,
+        14,
+        16,
+        10,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "16-05",
+      "name": "Thessrik",
+      "race": "Yuan-ti sang-mêlé",
+      "before": [
+        18,
+        14,
+        15,
+        10,
+        12,
+        10
+      ],
+      "after": [
+        16,
+        12,
+        13,
+        9,
+        11,
+        9
+      ]
+    },
+    {
+      "id": "16-06",
+      "name": "Naasira",
+      "race": "Yuan-ti sang-pur",
+      "before": [
+        13,
+        19,
+        13,
+        16,
+        14,
+        17
+      ],
+      "after": [
+        12,
+        17,
+        11,
+        14,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "16-07",
+      "name": "Sarsor yi Tashluta",
+      "race": "Yuan-ti sang-pur",
+      "before": [
+        15,
+        19,
+        17,
+        18,
+        16,
+        20
+      ],
+      "after": [
+        13,
+        17,
+        15,
+        16,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "16-08",
+      "name": "Ssorak",
+      "race": "Histachii",
+      "before": [
+        15,
+        12,
+        13,
+        6,
+        9,
+        7
+      ],
+      "after": [
+        14,
+        11,
+        11,
+        6,
+        8,
+        6
+      ]
+    },
+    {
+      "id": "16-10",
+      "name": "Tziss",
+      "race": "Yuan-ti sang-mêlé",
+      "before": [
+        14,
+        15,
+        13,
+        10,
+        12,
+        9
+      ],
+      "after": [
+        12,
+        13,
+        11,
+        9,
+        10,
+        8
+      ]
+    },
+    {
+      "id": "17-01",
+      "name": "Dediana Extaminos",
+      "race": "Yuan-ti sang-mêlé",
+      "before": [
+        17,
+        18,
+        20,
+        22,
+        21,
+        24
+      ],
+      "after": [
+        15,
+        16,
+        17,
+        19,
+        18,
+        20
+      ]
+    },
+    {
+      "id": "17-02",
+      "name": "Dmetrio Extaminos",
+      "race": "Yuan-ti sang-pur",
+      "before": [
+        13,
+        17,
+        17,
+        20,
+        16,
+        20
+      ],
+      "after": [
+        12,
+        15,
+        14,
+        17,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "17-03",
+      "name": "Shevron Extaminos",
+      "race": "Humain",
+      "before": [
+        16,
+        13,
+        16,
+        12,
+        17,
+        16
+      ],
+      "after": [
+        14,
+        12,
+        14,
+        11,
+        15,
+        14
+      ]
+    },
+    {
+      "id": "17-04",
+      "name": "Osran Extaminos",
+      "race": "Yuan-ti",
+      "before": [
+        12,
+        15,
+        14,
+        16,
+        18,
+        16
+      ],
+      "after": [
+        11,
+        13,
+        12,
+        14,
+        16,
+        14
+      ]
+    },
+    {
+      "id": "17-05",
+      "name": "Ssibalentanamas",
+      "race": "Naga spirituel",
+      "before": [
+        12,
+        16,
+        16,
+        17,
+        19,
+        17
+      ],
+      "after": [
+        11,
+        14,
+        14,
+        15,
+        17,
+        15
+      ]
+    },
+    {
+      "id": "17-06",
+      "name": "Zhalor",
+      "race": "Extaminaar",
+      "before": [
+        10,
+        14,
+        12,
+        16,
+        12,
+        12
+      ],
+      "after": [
+        9,
+        13,
+        10,
+        15,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "17-07",
+      "name": "Extaminaar",
+      "race": "Extaminaar",
+      "before": [
+        12,
+        13,
+        12,
+        12,
+        10,
+        13
+      ],
+      "after": [
+        11,
+        12,
+        10,
+        11,
+        9,
+        12
+      ]
+    },
+    {
+      "id": "17-08",
+      "name": "Merek",
+      "race": "Histachii",
+      "before": [
+        15,
+        11,
+        13,
+        6,
+        9,
+        7
+      ],
+      "after": [
+        14,
+        10,
+        11,
+        6,
+        8,
+        6
+      ]
+    },
+    {
+      "id": "17-09",
+      "name": "Ssilena",
+      "race": "Yuan-ti sang-pur",
+      "before": [
+        9,
+        13,
+        11,
+        15,
+        12,
+        12
+      ],
+      "after": [
+        8,
+        12,
+        10,
+        14,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "18-01",
+      "name": "Eltan",
+      "race": "Humain épique",
+      "before": [
+        22,
+        19,
+        22,
+        18,
+        20,
+        24
+      ],
+      "after": [
+        18,
+        15,
+        17,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "18-02",
+      "name": "Scar",
+      "race": "Humain",
+      "before": [
+        18,
+        17,
+        18,
+        16,
+        16,
+        17
+      ],
+      "after": [
+        16,
+        15,
+        16,
+        14,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "18-03",
+      "name": "Angelo Dosan",
+      "race": "Humain",
+      "before": [
+        16,
+        16,
+        15,
+        13,
+        12,
+        16
+      ],
+      "after": [
+        14,
+        14,
+        13,
+        12,
+        11,
+        14
+      ]
+    },
+    {
+      "id": "18-04",
+      "name": "Bence Duncan",
+      "race": "Race non confirmée",
+      "before": [
+        15,
+        13,
+        15,
+        10,
+        12,
+        12
+      ],
+      "after": [
+        13,
+        12,
+        13,
+        9,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "18-05",
+      "name": "Ulder Ravengard",
+      "race": "Humain épique",
+      "before": [
+        20,
+        18,
+        20,
+        16,
+        18,
+        22
+      ],
+      "after": [
+        17,
+        15,
+        17,
+        13,
+        15,
+        17
+      ]
+    },
+    {
+      "id": "18-06",
+      "name": "Gretta",
+      "race": "Gnome",
+      "before": [
+        9,
+        15,
+        12,
+        15,
+        11,
+        10
+      ],
+      "after": [
+        8,
+        13,
+        10,
+        14,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "18-07",
+      "name": "Lotgeir Shortcloak",
+      "race": "Halfling",
+      "before": [
+        12,
+        17,
+        14,
+        10,
+        12,
+        12
+      ],
+      "after": [
+        11,
+        16,
+        12,
+        9,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "18-08",
+      "name": "Lendali Firehair",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        16,
+        16,
+        13,
+        14,
+        16
+      ],
+      "after": [
+        14,
+        14,
+        14,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "18-09",
+      "name": "Thadwick",
+      "race": "Nain",
+      "before": [
+        16,
+        12,
+        17,
+        10,
+        14,
+        10
+      ],
+      "after": [
+        14,
+        11,
+        15,
+        9,
+        13,
+        9
+      ]
+    },
+    {
+      "id": "18-10",
+      "name": "Vai",
+      "race": "Humaine",
+      "before": [
+        14,
+        15,
+        14,
+        12,
+        14,
+        13
+      ],
+      "after": [
+        13,
+        13,
+        12,
+        11,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "19-01",
+      "name": "Azoun IV",
+      "race": "Humain épique",
+      "before": [
+        23,
+        19,
+        22,
+        16,
+        20,
+        24
+      ],
+      "after": [
+        18,
+        15,
+        17,
+        13,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "19-02",
+      "name": "Alusair Obarskyr",
+      "race": "Humaine épique",
+      "before": [
+        20,
+        19,
+        20,
+        15,
+        17,
+        20
+      ],
+      "after": [
+        17,
+        16,
+        16,
+        13,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "19-03",
+      "name": "Bren Tallsword",
+      "race": "Race non confirmée",
+      "before": [
+        17,
+        14,
+        17,
+        11,
+        14,
+        13
+      ],
+      "after": [
+        15,
+        12,
+        15,
+        10,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "19-04",
+      "name": "Ondyn Thundersword",
+      "race": "Race non confirmée",
+      "before": [
+        18,
+        14,
+        16,
+        10,
+        14,
+        14
+      ],
+      "after": [
+        16,
+        12,
+        14,
+        9,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "19-05",
+      "name": "Dutharr",
+      "race": "Race non confirmée",
+      "before": [
+        13,
+        12,
+        14,
+        13,
+        13,
+        13
+      ],
+      "after": [
+        12,
+        11,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "19-06",
+      "name": "Thomdor",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        14,
+        17,
+        12,
+        15,
+        15
+      ],
+      "after": [
+        14,
+        13,
+        15,
+        11,
+        14,
+        13
+      ]
+    },
+    {
+      "id": "19-07",
+      "name": "Dunstan Cormaeril",
+      "race": "Race non confirmée",
+      "before": [
+        13,
+        13,
+        12,
+        10,
+        11,
+        12
+      ],
+      "after": [
+        12,
+        12,
+        10,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "19-08",
+      "name": "Thursk Dembarron",
+      "race": "Race non confirmée",
+      "before": [
+        15,
+        16,
+        15,
+        14,
+        14,
+        16
+      ],
+      "after": [
+        13,
+        14,
+        13,
+        13,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "19-09",
+      "name": "Talonar Winter",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        16,
+        16,
+        12,
+        15,
+        14
+      ],
+      "after": [
+        14,
+        14,
+        14,
+        11,
+        14,
+        13
+      ]
+    },
+    {
+      "id": "19-10",
+      "name": "Gerain Huntcrown",
+      "race": "Race non confirmée",
+      "before": [
+        15,
+        14,
+        15,
+        17,
+        15,
+        16
+      ],
+      "after": [
+        13,
+        13,
+        13,
+        15,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "20-01",
+      "name": "Jarlaxle",
+      "race": "Drow épique",
+      "before": [
+        18,
+        25,
+        22,
+        23,
+        20,
+        25
+      ],
+      "after": [
+        14,
+        20,
+        16,
+        18,
+        16,
+        20
+      ]
+    },
+    {
+      "id": "20-02",
+      "name": "Kimmuriel Oblodra",
+      "race": "Drow épique",
+      "before": [
+        10,
+        20,
+        20,
+        26,
+        22,
+        20
+      ],
+      "after": [
+        8,
+        17,
+        15,
+        20,
+        18,
+        17
+      ]
+    },
+    {
+      "id": "20-03",
+      "name": "Rai-guy Bondalek",
+      "race": "Drow",
+      "before": [
+        12,
+        18,
+        17,
+        21,
+        20,
+        17
+      ],
+      "after": [
+        10,
+        16,
+        14,
+        18,
+        17,
+        15
+      ]
+    },
+    {
+      "id": "20-04",
+      "name": "Valas Hune",
+      "race": "Drow",
+      "before": [
+        13,
+        19,
+        13,
+        13,
+        14,
+        11
+      ],
+      "after": [
+        12,
+        17,
+        11,
+        12,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "20-05",
+      "name": "Berg'inyon Baenre",
+      "race": "Drow",
+      "before": [
+        17,
+        19,
+        15,
+        12,
+        13,
+        14
+      ],
+      "after": [
+        16,
+        17,
+        13,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "20-06",
+      "name": "Visaj",
+      "race": "Drow",
+      "before": [
+        15,
+        19,
+        16,
+        19,
+        16,
+        20
+      ],
+      "after": [
+        13,
+        17,
+        14,
+        16,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "20-07",
+      "name": "Soluun Xibrindas",
+      "race": "Drow",
+      "before": [
+        16,
+        19,
+        15,
+        12,
+        11,
+        12
+      ],
+      "after": [
+        14,
+        17,
+        13,
+        11,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "20-08",
+      "name": "Fel’rekt Lafeen",
+      "race": "Drow",
+      "before": [
+        14,
+        20,
+        14,
+        14,
+        13,
+        14
+      ],
+      "after": [
+        12,
+        18,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "20-09",
+      "name": "Beniago",
+      "race": "Drow",
+      "before": [
+        15,
+        18,
+        15,
+        15,
+        14,
+        17
+      ],
+      "after": [
+        13,
+        16,
+        13,
+        13,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "20-10",
+      "name": "Krebbyg Masq’il’yr",
+      "race": "Drow",
+      "before": [
+        14,
+        20,
+        14,
+        13,
+        15,
+        12
+      ],
+      "after": [
+        12,
+        18,
+        12,
+        12,
+        13,
+        11
+      ]
+    },
+    {
+      "id": "21-01",
+      "name": "Triel Baenre",
+      "race": "Drow épique",
+      "before": [
+        11,
+        20,
+        23,
+        23,
+        26,
+        24
+      ],
+      "after": [
+        9,
+        17,
+        16,
+        19,
+        18,
+        20
+      ]
+    },
+    {
+      "id": "21-02",
+      "name": "Gromph Baenre",
+      "race": "Drow épique",
+      "before": [
+        10,
+        21,
+        20,
+        27,
+        21,
+        20
+      ],
+      "after": [
+        8,
+        17,
+        15,
+        20,
+        17,
+        17
+      ]
+    },
+    {
+      "id": "21-03",
+      "name": "Quenthel Baenre",
+      "race": "Drow épique",
+      "before": [
+        13,
+        20,
+        22,
+        21,
+        25,
+        23
+      ],
+      "after": [
+        11,
+        17,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "21-04",
+      "name": "Jeggred Baenre",
+      "race": "Draegloth",
+      "before": [
+        26,
+        16,
+        23,
+        10,
+        12,
+        10
+      ],
+      "after": [
+        23,
+        14,
+        20,
+        8,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "21-05",
+      "name": "Yvonnel Baenre",
+      "race": "Drow épique",
+      "before": [
+        11,
+        19,
+        23,
+        24,
+        25,
+        25
+      ],
+      "after": [
+        9,
+        16,
+        16,
+        19,
+        18,
+        20
+      ]
+    },
+    {
+      "id": "21-06",
+      "name": "Dantrag Baenre",
+      "race": "Drow",
+      "before": [
+        19,
+        21,
+        18,
+        14,
+        13,
+        15
+      ],
+      "after": [
+        17,
+        19,
+        15,
+        12,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "21-07",
+      "name": "Bladen'Kerst Baenre",
+      "race": "Drow",
+      "before": [
+        10,
+        15,
+        12,
+        14,
+        17,
+        12
+      ],
+      "after": [
+        9,
+        13,
+        10,
+        13,
+        15,
+        11
+      ]
+    },
+    {
+      "id": "21-08",
+      "name": "Vendes Baenre",
+      "race": "Drow",
+      "before": [
+        10,
+        17,
+        15,
+        18,
+        18,
+        15
+      ],
+      "after": [
+        9,
+        15,
+        12,
+        16,
+        16,
+        13
+      ]
+    },
+    {
+      "id": "21-09",
+      "name": "Methil El-Viddenvelp",
+      "race": "Illithid",
+      "before": [
+        9,
+        15,
+        14,
+        21,
+        18,
+        17
+      ],
+      "after": [
+        8,
+        13,
+        12,
+        19,
+        16,
+        15
+      ]
+    },
+    {
+      "id": "21-10",
+      "name": "Nauzhror Baenre",
+      "race": "Drow",
+      "before": [
+        9,
+        15,
+        12,
+        17,
+        14,
+        12
+      ],
+      "after": [
+        8,
+        13,
+        10,
+        15,
+        13,
+        11
+      ]
+    },
+    {
+      "id": "22-01",
+      "name": "Bruenor Battlehammer",
+      "race": "Nain épique",
+      "before": [
+        23,
+        17,
+        25,
+        15,
+        20,
+        21
+      ],
+      "after": [
+        18,
+        13,
+        19,
+        13,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "22-02",
+      "name": "Dagnabbit",
+      "race": "Nain",
+      "before": [
+        17,
+        13,
+        17,
+        11,
+        12,
+        12
+      ],
+      "after": [
+        15,
+        12,
+        15,
+        10,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "22-03",
+      "name": "Banak Brawnanvil",
+      "race": "Nain",
+      "before": [
+        19,
+        15,
+        20,
+        13,
+        17,
+        16
+      ],
+      "after": [
+        17,
+        13,
+        18,
+        12,
+        15,
+        14
+      ]
+    },
+    {
+      "id": "22-04",
+      "name": "Thibbledorf Pwent",
+      "race": "Nain",
+      "before": [
+        20,
+        14,
+        22,
+        9,
+        11,
+        12
+      ],
+      "after": [
+        18,
+        12,
+        19,
+        8,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "22-05",
+      "name": "Catti-brie",
+      "race": "Humaine épique",
+      "before": [
+        17,
+        23,
+        19,
+        17,
+        17,
+        18
+      ],
+      "after": [
+        14,
+        18,
+        15,
+        13,
+        15,
+        15
+      ]
+    },
+    {
+      "id": "22-06",
+      "name": "Wulfgar",
+      "race": "Humain épique",
+      "before": [
+        25,
+        17,
+        23,
+        10,
+        15,
+        17
+      ],
+      "after": [
+        18,
+        14,
+        17,
+        8,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "22-07",
+      "name": "Régis",
+      "race": "Halfling",
+      "before": [
+        10,
+        18,
+        14,
+        13,
+        13,
+        18
+      ],
+      "after": [
+        8,
+        16,
+        12,
+        12,
+        12,
+        16
+      ]
+    },
+    {
+      "id": "22-08",
+      "name": "Dagna",
+      "race": "Nain",
+      "before": [
+        16,
+        12,
+        16,
+        12,
+        14,
+        12
+      ],
+      "after": [
+        14,
+        11,
+        15,
+        11,
+        13,
+        11
+      ]
+    },
+    {
+      "id": "22-09",
+      "name": "Gandalug Battlehammer",
+      "race": "Nain épique",
+      "before": [
+        21,
+        15,
+        24,
+        16,
+        19,
+        20
+      ],
+      "after": [
+        17,
+        12,
+        19,
+        14,
+        16,
+        16
+      ]
+    },
+    {
+      "id": "22-10",
+      "name": "Stumpet Rakingclaw",
+      "race": "Naine",
+      "before": [
+        10,
+        11,
+        16,
+        14,
+        18,
+        12
+      ],
+      "after": [
+        9,
+        10,
+        15,
+        12,
+        16,
+        11
+      ]
+    },
+    {
+      "id": "23-01",
+      "name": "Alrik Tenstone",
+      "race": "Humain lycanthrope",
+      "before": [
+        24,
+        21,
+        23,
+        15,
+        19,
+        22
+      ],
+      "after": [
+        20,
+        18,
+        19,
+        13,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "23-02",
+      "name": "Hadrik Longtooth",
+      "race": "Humain lycanthrope",
+      "before": [
+        18,
+        18,
+        17,
+        11,
+        14,
+        12
+      ],
+      "after": [
+        17,
+        16,
+        15,
+        10,
+        13,
+        11
+      ]
+    },
+    {
+      "id": "23-03",
+      "name": "Skarn",
+      "race": "Humain lycanthrope",
+      "before": [
+        20,
+        16,
+        18,
+        10,
+        12,
+        10
+      ],
+      "after": [
+        19,
+        14,
+        16,
+        9,
+        11,
+        9
+      ]
+    },
+    {
+      "id": "23-04",
+      "name": "Clovis Greenteeth",
+      "race": "Humain",
+      "before": [
+        11,
+        13,
+        14,
+        16,
+        19,
+        16
+      ],
+      "after": [
+        10,
+        12,
+        12,
+        14,
+        17,
+        14
+      ]
+    },
+    {
+      "id": "23-05",
+      "name": "Ulfr",
+      "race": "Humain lycanthrope",
+      "before": [
+        15,
+        17,
+        15,
+        10,
+        13,
+        10
+      ],
+      "after": [
+        14,
+        15,
+        13,
+        9,
+        12,
+        9
+      ]
+    },
+    {
+      "id": "23-06",
+      "name": "Bera",
+      "race": "Humaine lycanthrope",
+      "before": [
+        18,
+        17,
+        18,
+        11,
+        15,
+        14
+      ],
+      "after": [
+        16,
+        15,
+        16,
+        10,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "23-07",
+      "name": "Torg",
+      "race": "Humain lycanthrope",
+      "before": [
+        17,
+        13,
+        15,
+        8,
+        10,
+        9
+      ],
+      "after": [
+        15,
+        12,
+        13,
+        7,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "23-08",
+      "name": "Asta",
+      "race": "Humaine lycanthrope",
+      "before": [
+        11,
+        13,
+        13,
+        13,
+        15,
+        11
+      ],
+      "after": [
+        10,
+        12,
+        11,
+        12,
+        14,
+        10
+      ]
+    },
+    {
+      "id": "23-09",
+      "name": "Eirik",
+      "race": "Humain lycanthrope",
+      "before": [
+        16,
+        19,
+        16,
+        11,
+        16,
+        11
+      ],
+      "after": [
+        15,
+        17,
+        14,
+        10,
+        14,
+        10
+      ]
+    },
+    {
+      "id": "23-10",
+      "name": "Myrka",
+      "race": "Humaine lycanthrope",
+      "before": [
+        12,
+        17,
+        12,
+        10,
+        12,
+        11
+      ],
+      "after": [
+        11,
+        15,
+        10,
+        9,
+        11,
+        10
+      ]
+    },
+    {
+      "id": "24-01",
+      "name": "Kul Kulann",
+      "race": "Wemic",
+      "before": [
+        24,
+        19,
+        23,
+        16,
+        21,
+        23
+      ],
+      "after": [
+        21,
+        16,
+        19,
+        14,
+        18,
+        18
+      ]
+    },
+    {
+      "id": "24-02",
+      "name": "Brena Whitebrow",
+      "race": "Humaine lycanthrope",
+      "before": [
+        14,
+        15,
+        16,
+        16,
+        19,
+        16
+      ],
+      "after": [
+        13,
+        14,
+        14,
+        14,
+        17,
+        14
+      ]
+    },
+    {
+      "id": "24-03",
+      "name": "Étoile du Matin",
+      "race": "Licorne",
+      "before": [
+        18,
+        17,
+        17,
+        12,
+        17,
+        16
+      ],
+      "after": [
+        17,
+        15,
+        15,
+        10,
+        15,
+        14
+      ]
+    },
+    {
+      "id": "24-04",
+      "name": "Stormwing",
+      "race": "Aigle géant",
+      "before": [
+        15,
+        17,
+        15,
+        10,
+        14,
+        10
+      ],
+      "after": [
+        14,
+        16,
+        13,
+        9,
+        13,
+        9
+      ]
+    },
+    {
+      "id": "24-05",
+      "name": "Ossik",
+      "race": "Otyugh",
+      "before": [
+        22,
+        10,
+        20,
+        7,
+        13,
+        8
+      ],
+      "after": [
+        20,
+        9,
+        18,
+        6,
+        12,
+        7
+      ]
+    },
+    {
+      "id": "24-06",
+      "name": "Dalthyria",
+      "race": "Centaure",
+      "before": [
+        20,
+        17,
+        17,
+        10,
+        14,
+        13
+      ],
+      "after": [
+        18,
+        15,
+        15,
+        9,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "24-07",
+      "name": "Vessira",
+      "race": "Naga gardienne",
+      "before": [
+        14,
+        16,
+        16,
+        18,
+        17,
+        17
+      ],
+      "after": [
+        12,
+        14,
+        14,
+        16,
+        15,
+        15
+      ]
+    },
+    {
+      "id": "24-08",
+      "name": "Nim",
+      "race": "Tressym",
+      "before": [
+        6,
+        19,
+        10,
+        12,
+        12,
+        10
+      ],
+      "after": [
+        5,
+        18,
+        8,
+        11,
+        11,
+        9
+      ]
+    },
+    {
+      "id": "24-09",
+      "name": "Borrin",
+      "race": "Minotaure",
+      "before": [
+        21,
+        12,
+        18,
+        12,
+        18,
+        13
+      ],
+      "after": [
+        19,
+        11,
+        16,
+        10,
+        16,
+        12
+      ]
+    },
+    {
+      "id": "24-10",
+      "name": "Pell",
+      "race": "Pixie",
+      "before": [
+        6,
+        19,
+        9,
+        15,
+        13,
+        15
+      ],
+      "after": [
+        5,
+        18,
+        8,
+        14,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "24-11",
+      "name": "Brenvol Whitebrow",
+      "race": "Humain lycanthrope",
+      "before": [
+        17,
+        18,
+        16,
+        11,
+        15,
+        13
+      ],
+      "after": [
+        15,
+        16,
+        14,
+        10,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "25-01",
+      "name": "Ono Noburo",
+      "race": "Race non confirmée",
+      "before": [
+        19,
+        23,
+        20,
+        20,
+        19,
+        23
+      ],
+      "after": [
+        16,
+        18,
+        16,
+        17,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "25-02",
+      "name": "Ono Arieki",
+      "race": "Race non confirmée",
+      "before": [
+        17,
+        22,
+        18,
+        17,
+        17,
+        20
+      ],
+      "after": [
+        15,
+        17,
+        15,
+        15,
+        15,
+        17
+      ]
+    },
+    {
+      "id": "25-03",
+      "name": "Ono Chomei",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        18,
+        15,
+        13,
+        14,
+        15
+      ],
+      "after": [
+        14,
+        16,
+        13,
+        12,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "25-04",
+      "name": "Ono Taneichi",
+      "race": "Race non confirmée",
+      "before": [
+        17,
+        21,
+        17,
+        16,
+        16,
+        16
+      ],
+      "after": [
+        15,
+        18,
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "25-05",
+      "name": "Ono Umakai",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        19,
+        15,
+        12,
+        13,
+        12
+      ],
+      "after": [
+        14,
+        17,
+        13,
+        11,
+        12,
+        11
+      ]
+    },
+    {
+      "id": "25-06",
+      "name": "Ono Chuemon",
+      "race": "Race non confirmée",
+      "before": [
+        15,
+        19,
+        14,
+        13,
+        15,
+        11
+      ],
+      "after": [
+        13,
+        17,
+        12,
+        12,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "25-07",
+      "name": "Ono Sanekata",
+      "race": "Race non confirmée",
+      "before": [
+        12,
+        16,
+        12,
+        11,
+        13,
+        10
+      ],
+      "after": [
+        11,
+        14,
+        10,
+        10,
+        12,
+        9
+      ]
+    },
+    {
+      "id": "25-08",
+      "name": "Ono Minbu",
+      "race": "Race non confirmée",
+      "before": [
+        10,
+        15,
+        11,
+        14,
+        11,
+        14
+      ],
+      "after": [
+        9,
+        13,
+        9,
+        13,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "25-09",
+      "name": "Ono Heishiro",
+      "race": "Race non confirmée",
+      "before": [
+        11,
+        15,
+        12,
+        13,
+        11,
+        13
+      ],
+      "after": [
+        10,
+        13,
+        10,
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "25-10",
+      "name": "Ono Sabero",
+      "race": "Race non confirmée",
+      "before": [
+        13,
+        13,
+        13,
+        10,
+        10,
+        10
+      ],
+      "after": [
+        12,
+        12,
+        11,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "26-01",
+      "name": "Ali al-Lazan",
+      "race": "Humain épique",
+      "before": [
+        11,
+        19,
+        22,
+        26,
+        22,
+        23
+      ],
+      "after": [
+        9,
+        15,
+        15,
+        18,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "26-02",
+      "name": "Kerima al-Zahir",
+      "race": "Race non confirmée",
+      "before": [
+        10,
+        16,
+        18,
+        22,
+        18,
+        17
+      ],
+      "after": [
+        9,
+        14,
+        14,
+        18,
+        16,
+        15
+      ]
+    },
+    {
+      "id": "26-03",
+      "name": "Nar-Aidiya",
+      "race": "Humain épique",
+      "before": [
+        12,
+        15,
+        19,
+        22,
+        17,
+        20
+      ],
+      "after": [
+        10,
+        13,
+        15,
+        18,
+        15,
+        17
+      ]
+    },
+    {
+      "id": "26-04",
+      "name": "Jamal",
+      "race": "Genasi de feu",
+      "before": [
+        12,
+        13,
+        13,
+        16,
+        12,
+        12
+      ],
+      "after": [
+        11,
+        12,
+        11,
+        14,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "26-05",
+      "name": "Nura",
+      "race": "Naine",
+      "before": [
+        10,
+        10,
+        15,
+        15,
+        12,
+        9
+      ],
+      "after": [
+        9,
+        9,
+        13,
+        14,
+        11,
+        8
+      ]
+    },
+    {
+      "id": "26-06",
+      "name": "Azim",
+      "race": "Genasi de feu",
+      "before": [
+        12,
+        15,
+        16,
+        18,
+        15,
+        15
+      ],
+      "after": [
+        11,
+        13,
+        14,
+        16,
+        14,
+        13
+      ]
+    },
+    {
+      "id": "26-07",
+      "name": "Farah",
+      "race": "Humaine",
+      "before": [
+        9,
+        14,
+        12,
+        17,
+        13,
+        13
+      ],
+      "after": [
+        8,
+        12,
+        10,
+        15,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "26-08",
+      "name": "Tariq",
+      "race": "Gnome",
+      "before": [
+        8,
+        13,
+        12,
+        15,
+        14,
+        10
+      ],
+      "after": [
+        7,
+        12,
+        10,
+        14,
+        13,
+        9
+      ]
+    },
+    {
+      "id": "26-09",
+      "name": "Samira",
+      "race": "Tieffeline",
+      "before": [
+        9,
+        16,
+        12,
+        16,
+        13,
+        13
+      ],
+      "after": [
+        8,
+        14,
+        10,
+        15,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "26-10",
+      "name": "Hakim",
+      "race": "Halfling",
+      "before": [
+        8,
+        14,
+        11,
+        13,
+        12,
+        11
+      ],
+      "after": [
+        7,
+        13,
+        10,
+        12,
+        11,
+        10
+      ]
+    },
+    {
+      "id": "27-01",
+      "name": "Marwan al-Jabal",
+      "race": "Race non confirmée",
+      "before": [
+        18,
+        23,
+        20,
+        22,
+        21,
+        24
+      ],
+      "after": [
+        15,
+        18,
+        16,
+        17,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "27-02",
+      "name": "Yusuf bin Ayyub",
+      "race": "Race non confirmée",
+      "before": [
+        19,
+        22,
+        20,
+        16,
+        18,
+        20
+      ],
+      "after": [
+        16,
+        17,
+        16,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "27-03",
+      "name": "Aziz al-Asra",
+      "race": "Garou-lion",
+      "before": [
+        19,
+        15,
+        17,
+        10,
+        12,
+        11
+      ],
+      "after": [
+        17,
+        13,
+        15,
+        9,
+        11,
+        10
+      ]
+    },
+    {
+      "id": "27-04",
+      "name": "Sayida ibn Afa",
+      "race": "Race non confirmée",
+      "before": [
+        9,
+        14,
+        11,
+        15,
+        13,
+        14
+      ],
+      "after": [
+        8,
+        12,
+        10,
+        14,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "27-05",
+      "name": "Farouk Abd al-Bazan",
+      "race": "Efreeti",
+      "before": [
+        23,
+        16,
+        20,
+        19,
+        16,
+        19
+      ],
+      "after": [
+        21,
+        14,
+        18,
+        17,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "27-06",
+      "name": "Akim al-Kalaas",
+      "race": "Humain",
+      "before": [
+        10,
+        15,
+        17,
+        20,
+        18,
+        21
+      ],
+      "after": [
+        9,
+        13,
+        14,
+        17,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "27-07",
+      "name": "Essafah al-Qadibi",
+      "race": "Race non confirmée",
+      "before": [
+        10,
+        14,
+        14,
+        18,
+        15,
+        15
+      ],
+      "after": [
+        9,
+        12,
+        12,
+        16,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "27-08",
+      "name": "Jezeed al-Kadarosti",
+      "race": "Garou-lion",
+      "before": [
+        17,
+        14,
+        15,
+        9,
+        11,
+        9
+      ],
+      "after": [
+        15,
+        12,
+        13,
+        8,
+        10,
+        8
+      ]
+    },
+    {
+      "id": "27-09",
+      "name": "Jamila al-Zahab",
+      "race": "Garou-lionne",
+      "before": [
+        20,
+        18,
+        18,
+        11,
+        14,
+        13
+      ],
+      "after": [
+        18,
+        16,
+        16,
+        10,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "27-10",
+      "name": "Batina al-Shaat",
+      "race": "Naine",
+      "before": [
+        12,
+        12,
+        17,
+        15,
+        18,
+        14
+      ],
+      "after": [
+        11,
+        11,
+        15,
+        13,
+        16,
+        12
+      ]
+    },
+    {
+      "id": "28-01",
+      "name": "Cordell",
+      "race": "Humain épique",
+      "before": [
+        22,
+        20,
+        22,
+        19,
+        19,
+        25
+      ],
+      "after": [
+        18,
+        16,
+        17,
+        16,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "28-02",
+      "name": "Darien",
+      "race": "Drow albinos",
+      "before": [
+        10,
+        18,
+        17,
+        22,
+        17,
+        20
+      ],
+      "after": [
+        9,
+        16,
+        14,
+        18,
+        15,
+        17
+      ]
+    },
+    {
+      "id": "28-03",
+      "name": "Halloran",
+      "race": "Humain épique",
+      "before": [
+        20,
+        20,
+        20,
+        15,
+        17,
+        20
+      ],
+      "after": [
+        17,
+        16,
+        16,
+        13,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "28-04",
+      "name": "Alvarro",
+      "race": "Race non confirmée",
+      "before": [
+        17,
+        16,
+        16,
+        12,
+        13,
+        15
+      ],
+      "after": [
+        15,
+        14,
+        14,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "28-05",
+      "name": "Garrant",
+      "race": "Race non confirmée",
+      "before": [
+        17,
+        15,
+        17,
+        11,
+        14,
+        14
+      ],
+      "after": [
+        15,
+        13,
+        15,
+        10,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "28-06",
+      "name": "Daggrande",
+      "race": "Nain",
+      "before": [
+        18,
+        17,
+        20,
+        14,
+        16,
+        15
+      ],
+      "after": [
+        17,
+        15,
+        18,
+        12,
+        14,
+        13
+      ]
+    },
+    {
+      "id": "28-07",
+      "name": "Grimes",
+      "race": "Race non confirmée",
+      "before": [
+        16,
+        16,
+        16,
+        13,
+        13,
+        15
+      ],
+      "after": [
+        14,
+        14,
+        14,
+        12,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "28-08",
+      "name": "Domincus",
+      "race": "Humain",
+      "before": [
+        12,
+        13,
+        15,
+        15,
+        19,
+        17
+      ],
+      "after": [
+        11,
+        12,
+        13,
+        13,
+        17,
+        15
+      ]
+    },
+    {
+      "id": "28-09",
+      "name": "Grabert",
+      "race": "Race non confirmée",
+      "before": [
+        12,
+        12,
+        14,
+        11,
+        12,
+        10
+      ],
+      "after": [
+        11,
+        11,
+        12,
+        10,
+        11,
+        9
+      ]
+    },
+    {
+      "id": "28-10",
+      "name": "Valez",
+      "race": "Race non confirmée",
+      "before": [
+        11,
+        16,
+        12,
+        11,
+        13,
+        10
+      ],
+      "after": [
+        10,
+        14,
+        10,
+        10,
+        12,
+        9
+      ]
+    },
+    {
+      "id": "29-01",
+      "name": "Hoxitl",
+      "race": "Humain métamorphosé",
+      "before": [
+        24,
+        18,
+        25,
+        24,
+        24,
+        25
+      ],
+      "after": [
+        20,
+        15,
+        19,
+        19,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "29-02",
+      "name": "Shatil",
+      "race": "Humain épique",
+      "before": [
+        17,
+        19,
+        20,
+        20,
+        20,
+        21
+      ],
+      "after": [
+        15,
+        16,
+        16,
+        17,
+        17,
+        17
+      ]
+    },
+    {
+      "id": "29-03",
+      "name": "Spirali",
+      "race": "Drow",
+      "before": [
+        16,
+        19,
+        15,
+        12,
+        14,
+        13
+      ],
+      "after": [
+        14,
+        17,
+        13,
+        11,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "29-04",
+      "name": "Blackfist",
+      "race": "Ogre",
+      "before": [
+        23,
+        12,
+        19,
+        7,
+        10,
+        9
+      ],
+      "after": [
+        21,
+        11,
+        17,
+        6,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "29-05",
+      "name": "Kallict",
+      "race": "Race non confirmée",
+      "before": [
+        11,
+        13,
+        13,
+        15,
+        16,
+        13
+      ],
+      "after": [
+        10,
+        12,
+        11,
+        13,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "29-06",
+      "name": "L’Ancêtre",
+      "race": "Drow épique",
+      "before": [
+        10,
+        19,
+        23,
+        27,
+        23,
+        24
+      ],
+      "after": [
+        8,
+        17,
+        16,
+        20,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "29-07",
+      "name": "Kizzlok",
+      "race": "Drow",
+      "before": [
+        16,
+        18,
+        15,
+        14,
+        14,
+        13
+      ],
+      "after": [
+        14,
+        16,
+        13,
+        13,
+        13,
+        12
+      ]
+    },
+    {
+      "id": "29-08",
+      "name": "Dackto",
+      "race": "Drider",
+      "before": [
+        16,
+        14,
+        14,
+        10,
+        11,
+        9
+      ],
+      "after": [
+        14,
+        13,
+        12,
+        9,
+        10,
+        8
+      ]
+    },
+    {
+      "id": "29-09",
+      "name": "Hittok",
+      "race": "Drow",
+      "before": [
+        9,
+        15,
+        12,
+        16,
+        13,
+        11
+      ],
+      "after": [
+        8,
+        13,
+        10,
+        15,
+        12,
+        10
+      ]
+    },
+    {
+      "id": "29-10",
+      "name": "Zitli",
+      "race": "Race non confirmée",
+      "before": [
+        10,
+        11,
+        12,
+        14,
+        15,
+        12
+      ],
+      "after": [
+        9,
+        10,
+        10,
+        13,
+        14,
+        11
+      ]
+    },
+    {
+      "id": "29-11",
+      "name": "Hamhock",
+      "race": "Ogre",
+      "before": [
+        22,
+        11,
+        19,
+        8,
+        11,
+        10
+      ],
+      "after": [
+        20,
+        10,
+        17,
+        7,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "29-12",
+      "name": "Darien",
+      "race": "Drow albinos épique",
+      "before": [
+        11,
+        21,
+        21,
+        25,
+        19,
+        23
+      ],
+      "after": [
+        9,
+        17,
+        15,
+        20,
+        17,
+        19
+      ]
+    },
+    {
+      "id": "30-01",
+      "name": "Aldyn Leafbower",
+      "race": "Elfe épique",
+      "before": [
+        19,
+        24,
+        22,
+        22,
+        22,
+        25
+      ],
+      "after": [
+        16,
+        19,
+        17,
+        18,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "30-02",
+      "name": "Uliananor Cirathorn",
+      "race": "Elfe épique",
+      "before": [
+        17,
+        22,
+        20,
+        20,
+        19,
+        23
+      ],
+      "after": [
+        15,
+        18,
+        16,
+        16,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "30-03",
+      "name": "Vallus Leafbower",
+      "race": "Elfe",
+      "before": [
+        15,
+        18,
+        15,
+        16,
+        15,
+        16
+      ],
+      "after": [
+        13,
+        16,
+        13,
+        14,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "30-04",
+      "name": "Stardawn",
+      "race": "Elfe",
+      "before": [
+        11,
+        16,
+        11,
+        13,
+        11,
+        12
+      ],
+      "after": [
+        10,
+        14,
+        10,
+        12,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "30-05",
+      "name": "Sindiath",
+      "race": "Elfe",
+      "before": [
+        14,
+        17,
+        15,
+        16,
+        15,
+        17
+      ],
+      "after": [
+        12,
+        15,
+        13,
+        14,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "30-06",
+      "name": "Drova Highstar",
+      "race": "Elfe",
+      "before": [
+        17,
+        20,
+        17,
+        17,
+        16,
+        19
+      ],
+      "after": [
+        15,
+        18,
+        15,
+        15,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "30-07",
+      "name": "Serin Ghar",
+      "race": "Elfe",
+      "before": [
+        16,
+        20,
+        18,
+        19,
+        18,
+        20
+      ],
+      "after": [
+        14,
+        18,
+        16,
+        17,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "30-08",
+      "name": "Icarus",
+      "race": "Elfe",
+      "before": [
+        16,
+        19,
+        15,
+        14,
+        14,
+        16
+      ],
+      "after": [
+        14,
+        17,
+        13,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "30-09",
+      "name": "Marianon Silmara",
+      "race": "Elfe",
+      "before": [
+        10,
+        14,
+        12,
+        14,
+        13,
+        15
+      ],
+      "after": [
+        9,
+        13,
+        10,
+        13,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "30-10",
+      "name": "Krissos",
+      "race": "Elfe",
+      "before": [
+        13,
+        16,
+        13,
+        13,
+        13,
+        14
+      ],
+      "after": [
+        12,
+        14,
+        11,
+        12,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "31-01",
+      "name": "Coh",
+      "race": "Néogi",
+      "before": [
+        10,
+        22,
+        22,
+        25,
+        22,
+        25
+      ],
+      "after": [
+        8,
+        18,
+        17,
+        21,
+        18,
+        21
+      ]
+    },
+    {
+      "id": "31-02",
+      "name": "Griktha",
+      "race": "Néogi",
+      "before": [
+        9,
+        20,
+        20,
+        24,
+        20,
+        24
+      ],
+      "after": [
+        7,
+        17,
+        16,
+        20,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "31-03",
+      "name": "La Couvée",
+      "race": "Néogis anciens (collectif)",
+      "before": [
+        6,
+        15,
+        19,
+        24,
+        22,
+        21
+      ],
+      "after": [
+        5,
+        12,
+        17,
+        21,
+        18,
+        18
+      ]
+    },
+    {
+      "id": "31-04",
+      "name": "Oolph Clawstem",
+      "race": "Néogi",
+      "before": [
+        8,
+        17,
+        15,
+        22,
+        15,
+        15
+      ],
+      "after": [
+        7,
+        15,
+        13,
+        18,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "31-05",
+      "name": "Prissith Nerro",
+      "race": "Néogi",
+      "before": [
+        13,
+        20,
+        18,
+        19,
+        16,
+        19
+      ],
+      "after": [
+        11,
+        18,
+        15,
+        17,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "31-06",
+      "name": "Tarassis",
+      "race": "Néogi",
+      "before": [
+        9,
+        16,
+        15,
+        18,
+        16,
+        17
+      ],
+      "after": [
+        8,
+        14,
+        13,
+        16,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "31-07",
+      "name": "Pule",
+      "race": "Néogi",
+      "before": [
+        14,
+        19,
+        15,
+        15,
+        12,
+        15
+      ],
+      "after": [
+        12,
+        17,
+        13,
+        13,
+        11,
+        13
+      ]
+    },
+    {
+      "id": "31-08",
+      "name": "Serta Ulm",
+      "race": "Néogi",
+      "before": [
+        8,
+        15,
+        13,
+        16,
+        12,
+        16
+      ],
+      "after": [
+        7,
+        13,
+        11,
+        14,
+        11,
+        14
+      ]
+    },
+    {
+      "id": "31-09",
+      "name": "Craz Lurd",
+      "race": "Néogi",
+      "before": [
+        12,
+        15,
+        13,
+        11,
+        10,
+        11
+      ],
+      "after": [
+        10,
+        13,
+        11,
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "31-10",
+      "name": "Brassons",
+      "race": "Néogi",
+      "before": [
+        8,
+        13,
+        12,
+        13,
+        16,
+        12
+      ],
+      "after": [
+        7,
+        12,
+        10,
+        12,
+        15,
+        11
+      ]
+    }
+  ]
+}
