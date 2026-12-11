@@ -364,3 +364,7 @@ Dagnabbit 22-02 et Banak 22-03 (sans bannière) validés, identifiants originaux
 
 ## 11 décembre 2026 — Point de reprise portraits Battlehammer : Pwent validé
 4/10 : Bruenor intégré ; Dagnabbit 22-02, Banak 22-03 et Thibbledorf Pwent 22-04 validés en attente d’intégration. Original Pwent archivé en bibliothèque, références exactes dans le registre portraits et le journal. Prochain portrait : Catti-brie 22-05 (4/9 du lot), puis 22-06 à 22-10. Aucun portrait à régénérer, aucune modification du jeu ; le point de reprise de la campagne narrative reste indépendant.
+
+
+## 11 décembre 2026 — Point de reprise portraits Battlehammer : Catti-brie validée
+5/10 : Bruenor intégré ; Dagnabbit, Banak, Pwent et Catti-brie validés en attente d’intégration. Original définitif Catti-brie fourni par le joueur, archivé en bibliothèque et identifié dans le registre portraits. Dimensions 1536 × 2048 (3:4) ; adaptation au standard 504 × 768 à faire sans déformation ni recadrage destructif. Prochain : Wulfgar 22-06 (5/9 du lot). Le point de reprise de la campagne narrative reste indépendant.
