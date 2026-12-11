@@ -1210,7 +1210,7 @@ const REAL_ACTIONS=['back','close','check','search','filter','sort','add','remov
 function loadRealActions(){return Promise.all(REAL_ACTIONS.map(n=>new Promise(resolve=>{const im=new Image();im.onload=()=>{loadedActions.add(n);resolve(true)};im.onerror=()=>resolve(false);im.src='./ui-action-'+n+'.webp'}))).then(()=>{if(!game&&!document.getElementById('query')?.matches(':focus')&&!document.getElementById('modal')?.innerHTML)render()})}
 const GAUGE_ASSETS=['ui-combat-heart.webp','ui-combat-energy.webp','ui-gauge-frame.webp','ui-gauge-empty.webp','ui-gauge-health.webp','ui-gauge-energy.webp'];let GAUGE_ART=false;
 function loadGaugeArt(){return Promise.all(GAUGE_ASSETS.map(path=>new Promise(resolve=>{const im=new Image();im.onload=()=>resolve(true);im.onerror=()=>resolve(false);im.src='./'+path}))).then(results=>{if(!results.every(Boolean))return;GAUGE_ART=true;document.documentElement.classList.add('toril-gauges');if(!game&&!document.getElementById('query')?.matches(':focus')&&!document.getElementById('modal')?.innerHTML)render()})}
-ico=function(n){if(GAUGE_ART&&(n==='heart'||n==='energy'))return '<img class="glyph combat-icon combat-icon-'+n+'" src="./ui-combat-'+n+'.webp" alt="" aria-hidden="true">';if(n==='next'&&loadedActions.has('back'))return '<img class="glyph action-art action-real action-mirror" src="./ui-action-back.webp" alt="" aria-hidden="true">';if(loadedActions.has(n))return '<img class="glyph action-art action-real" src="./ui-action-'+n+'.webp" alt="" aria-hidden="true">';if(ART_ACTION.has(n))return '<img class="glyph action-art" src="./ui-action-'+n+'.svg" alt="" aria-hidden="true">';if(!TORIL_ART||!ART_NAV[n])return priorIco(n==='history'?'collection':n);return '<img class="glyph nav-art" src="./ui-'+(n==='coin'?'coin':'nav-'+ART_NAV[n])+'.webp" alt="" aria-hidden="true">';};
+ico=function(n){if(n==='close')return priorIco('close');if(GAUGE_ART&&(n==='heart'||n==='energy'))return '<img class="glyph combat-icon combat-icon-'+n+'" src="./ui-combat-'+n+'.webp" alt="" aria-hidden="true">';if(n==='next'&&loadedActions.has('back'))return '<img class="glyph action-art action-real action-mirror" src="./ui-action-back.webp" alt="" aria-hidden="true">';if(loadedActions.has(n))return '<img class="glyph action-art action-real" src="./ui-action-'+n+'.webp" alt="" aria-hidden="true">';if(ART_ACTION.has(n))return '<img class="glyph action-art" src="./ui-action-'+n+'.svg" alt="" aria-hidden="true">';if(!TORIL_ART||!ART_NAV[n])return priorIco(n==='history'?'collection':n);return '<img class="glyph nav-art" src="./ui-'+(n==='coin'?'coin':'nav-'+ART_NAV[n])+'.webp" alt="" aria-hidden="true">';};
 /* Approved faction emblems: original WebP artwork, independently activated. */
 const FACTION_ART_IDS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],loadedFactionArt=new Set();
 function factionArtPath(id){return './ui-faction-'+String(id).padStart(2,'0')+'.webp'}
@@ -1362,7 +1362,7 @@ const priorListArt=listPage;
 listPage=function(){
  if(screen==='encyclopedia')return '<h1>'+ico('encyclopedia')+' Encyclopédie</h1><p>'+CARDS.length+' personnages · '+DATA.length+' factions</p>'+(TORIL_ART?'<img class="card-back-preview" src="./ui-card-back.webp" alt="Dos des cartes TORIL">':'')+DATA.map(torilEncyclopediaFaction).join('')+'<details class="panel encyclopedia-faction"><summary>Personnages indépendants</summary><p>Sans faction · recrutement spécial</p><button class="primary toril-roster-open" onclick="torilFactionRoster(0)">Voir les '+INDEPENDENTS.length+' membres</button></details>';
  if(screen==='multiplayer')return '<h1>'+ico('multiplayer')+' Multijoueur</h1><div class="panel">Le mode local entre deux téléphones est prévu mais pas encore disponible.</div><button onclick="go(\'battle\')">Combat contre l’ordinateur</button>';
- if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div>'+torilMusicSettings()+torilNameSettings()+'<div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.10.33 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
+ if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div>'+torilMusicSettings()+torilNameSettings()+'<div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.10.34 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
  if(screen==='history')return torilHistoryPageHTML();if(screen==='deck'||screen==='collection')return torilDeckPage();if(screen==='shop')return malaaqShop();return priorListArt();
 };
 async function torilLoadArt(){try{const r=await fetch('./ui-ready.json',{cache:'no-cache'});if(!r.ok)return;const pack=await r.json();if(pack.version!=='0.6.0'||!Array.isArray(pack.assets)||pack.assets.length!==39)return;const checks=await Promise.all(pack.assets.map(path=>new Promise(resolve=>{if(!/^ui-[a-z-]+\.webp$/.test(path)){resolve(false);return}const img=new Image();img.onload=()=>resolve(true);img.onerror=()=>resolve(false);img.src='./'+path})));if(checks.some(x=>!x))return;TORIL_ART=true;document.documentElement.classList.add('toril-ui');if(!game)render()}catch(e){console.warn('Pack graphique TORIL non installé',e)}}
@@ -1864,7 +1864,36 @@ function torilMPPublic(s,viewer=0) {
 
 </script><script>if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('PWA',e)))}</script>
 <style>
-.toril-adventure-select{max-width:620px;width:100%;max-height:88dvh;overflow:auto}.toril-adventure-select h2{margin-bottom:5px}.toril-adventure-select .adventure-crest{width:64px;height:76px;object-fit:contain;display:block;margin:4px auto}.adventure-pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.adventure-pick{padding:5px!important;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;font-size:12px}.adventure-pick img{width:100%;max-width:98px;aspect-ratio:21/32;object-fit:contain;border-radius:4px}.adventure-pick[aria-pressed=true]{border:2px solid #e7c780;background:#564325;box-shadow:0 0 9px #b58b4650}.toril-adventure-select select{width:100%;margin:7px 0 12px}.adventure-error{color:#e4b98c;min-height:1em}.toril-adventure-select .adventure-preview{margin-top:8px;font-size:13px;width:100%}
+/* Adventure selection and universal close controls — 0.10.34 */
+#modal .toril-adventure-select{width:min(100%,620px);max-height:calc(100dvh - 24px);overflow:auto;padding:12px;overscroll-behavior:contain}
+#modal .toril-adventure-select .modal-head{top:-12px;z-index:15;gap:8px;margin-bottom:8px}
+.adventure-heading{display:flex;align-items:center;gap:9px;min-width:0;flex:1}
+.adventure-heading h2{font-size:clamp(17px,4.2vw,24px);line-height:1.15}
+#modal .adventure-crest{width:42px;height:48px;object-fit:contain;flex:none;margin:0}
+.adventure-summary{margin:8px 0;color:#e0c58f;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:14px}
+.adventure-slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:6px 0 12px}
+.adventure-slot{min-width:0;min-height:43px;border:1px dashed #6f6654;background:#0e151b;border-radius:4px;padding:5px 3px;text-align:center;display:grid;place-content:center;font:12px/1.2 Georgia,serif;overflow-wrap:anywhere;color:#b8ad99}
+.adventure-slot.filled{border:1px solid #dbb86e;background:#34291a;color:#fff0cd;font-weight:bold}
+.adventure-pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:8px 0 13px}
+#modal .toril-adventure-select button.adventure-pick{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:4px;min-width:0;width:100%;min-height:0;border:2px solid #6c6250;border-radius:6px;background:#141b21;box-shadow:none;overflow:hidden;touch-action:manipulation;font:600 12px/1.2 Georgia,serif;color:#f3e6cf}
+#modal .toril-adventure-select button.adventure-pick[aria-pressed=true]{border:2px solid #f8d47d;background:#4c3519;box-shadow:0 0 0 1px #e6bd63,0 0 10px #e6bd6344}
+#modal .toril-adventure-select button.adventure-pick:disabled{opacity:.55;filter:none;cursor:default}
+.adventure-pick .adventure-art{width:100%;aspect-ratio:21/29;object-fit:cover;object-position:center 25%;display:block;border-radius:3px;max-height:190px}
+.adventure-pick .adventure-name{display:block;text-align:center;min-height:2.4em;overflow-wrap:anywhere}
+.adventure-pick .adventure-check{position:absolute;top:7px;right:7px;width:27px;height:27px;display:grid;place-items:center;background:#141b21df;border:2px solid #b5a27e;border-radius:50%;font:bold 17px/1 system-ui;color:#fff}
+.adventure-pick[aria-pressed=true] .adventure-check{background:#e8c473;color:#2b1d0c;border-color:#fff1b7}
+#modal .toril-adventure-select select{width:100%;margin:5px 0 10px;min-height:42px}
+#modal .toril-adventure-select button.primary,#modal .toril-adventure-select button.adventure-preview{width:100%;min-height:44px;margin:5px 0}
+#modal .toril-adventure-select .adventure-preview{font-size:13px}
+.adventure-error{color:#e4b98c;font-size:13px;margin:6px 0 0}.adventure-error:empty{display:none}
+@media(min-width:540px){.adventure-pick-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Do not stretch the wide decorative button texture onto small close controls. */
+.toril-ui button.modal-x,.toril-ui button[aria-label="Quitter le combat"],.toril-ui button.malaaq-cancel,#modal button.modal-x{box-sizing:border-box!important;width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;max-width:40px!important;max-height:40px!important;padding:0!important;flex:0 0 40px!important;align-self:center;line-height:1!important;letter-spacing:0!important;border:1px solid #a88a57!important;border-radius:5px!important;background:linear-gradient(145deg,#34291b,#15120f)!important;box-shadow:none!important;clip-path:none!important;overflow:visible!important;color:#efd7a7!important}
+.toril-ui button.modal-x:not([hidden]),.toril-ui button[aria-label="Quitter le combat"]:not([hidden]),.toril-ui button.malaaq-cancel:not([hidden]),#modal button.modal-x:not([hidden]){display:grid!important;place-items:center!important}
+.toril-ui button.modal-x .glyph,.toril-ui button[aria-label="Quitter le combat"] .glyph,.toril-ui button.malaaq-cancel .glyph,#modal button.modal-x .glyph{width:23px!important;height:23px!important;max-width:23px!important;max-height:23px!important;display:block!important;object-fit:contain;vertical-align:0!important;margin:0!important;transform:none!important}
+.toril-ui button.modal-x[hidden],.toril-ui button[aria-label="Quitter le combat"][hidden],.toril-ui button.malaaq-cancel[hidden],#modal button.modal-x[hidden]{display:none!important}
+.toril-roster-head{grid-template-columns:44px minmax(0,1fr) 40px}
+@media(max-height:480px){.toril-ui .board-top button[aria-label="Quitter le combat"],.toril-ui .mp-heading button[aria-label="Quitter le combat"]{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;max-width:32px!important;max-height:32px!important;flex-basis:32px!important}}
 </style><script>
 (function(){
 const picked=new Set();let difficulty='normal',faction=22,opening=false;
@@ -1875,35 +1904,39 @@ async function launch(preview){
  if(opening)return;
  const error=document.getElementById('adventure-error');if(!error)return;
  if(!preview&&(faction!==22||picked.size!==4||[...picked].some(id=>!ownedCards().some(c=>c.id===id)))){error.textContent='Choisis quatre personnages possédés du clan Battlehammer.';return}
- opening=true;error.textContent='Vérification de la cinématique…';
+ opening=true;error.textContent='';
  try{
  const response=await fetch('./adventure-battlehammer.html',{method:'HEAD',cache:'no-store'});if(!response.ok)throw Error('Fichier indisponible');
  if(!preview){sessionStorage.setItem('toril-adventure-preview-v1',JSON.stringify({faction:22,difficulty,party:[...picked].map(id=>({id,name:BY[id].name}))}));}
  location.href='./adventure-battlehammer.html?'+(preview?'preview=1':'campaign=22');
- }catch(e){error.textContent='La cinématique n’est pas encore disponible. Vérifie que le fichier adventure-battlehammer.html a bien été ajouté à la racine du dépôt puis recharge le jeu.';opening=false}
+ }catch(e){error.textContent='Cinématique indisponible. Recharge le jeu.';opening=false}
 }
 function display(){
  const modal=document.getElementById('modal');if(!modal)return;
  const overlay=document.createElement('div');overlay.className='overlay';overlay.onclick=e=>{if(e.target===overlay)closeDetail()};
- const dialog=document.createElement('div');dialog.className='dialog toril-adventure-select';
- const head=document.createElement('div');head.className='modal-head';head.append(title('h2','Aventure'));const close=button('×',()=>closeDetail(),'modal-x');close.setAttribute('aria-label','Fermer');head.append(close);dialog.append(head);
- const crest=document.createElement('img');crest.className='adventure-crest';crest.src='./ui-faction-22.webp';crest.alt='Clan Battlehammer';dialog.append(crest);
- dialog.append(title('h3','L’Héritage des profondeurs'),title('p','Castelmithral · Automne 1369 CV'));
- const count=ownedCards().length;
+ const dialog=document.createElement('section');dialog.className='dialog toril-adventure-select';dialog.setAttribute('role','dialog');dialog.setAttribute('aria-modal','true');dialog.setAttribute('aria-label','Aventure');
+ const head=document.createElement('div');head.className='modal-head';const heading=document.createElement('div');heading.className='adventure-heading';const crest=document.createElement('img');crest.className='adventure-crest';crest.src='./ui-faction-22.webp';crest.alt='';heading.append(crest,title('h2','L’Héritage des profondeurs'));head.append(heading);const close=button('',()=>closeDetail(),'modal-x');close.innerHTML=ico('close');close.setAttribute('aria-label','Fermer');head.append(close);dialog.append(head);
+ const cards=ownedCards(), count=cards.length;
  const sel=document.createElement('select');sel.setAttribute('aria-label','Faction de campagne');
- const place=document.createElement('option');place.value='';place.textContent='Choisis une faction';sel.append(place);
- for(const f of DATA){const n=CARDS.filter(c=>c.f===f.id&&state.owned.includes(c.id)).length;const opt=document.createElement('option');opt.value=String(f.id);opt.textContent=f.name+' · '+n+' possédées'+(f.id!==22?' · À venir':n<4?' · 4 requises':'');opt.disabled=f.id!==22||n<4;sel.append(opt)}
+ const place=document.createElement('option');place.value='';place.textContent='Choisir une faction';place.disabled=true;sel.append(place);
+ for(const f of DATA){const n=CARDS.filter(c=>c.f===f.id&&state.owned.includes(c.id)).length;const opt=document.createElement('option');opt.value=String(f.id);opt.textContent=f.name+(f.id!==22?' · À venir':n<4?' · '+n+'/4':'');opt.disabled=f.id!==22||n<4;sel.append(opt)}
  sel.value=count>=4&&faction===22?'22':'';sel.onchange=()=>{faction=Number(sel.value);picked.clear();display()};dialog.append(sel);
- if(count<4)dialog.append(title('p','Tu possèdes '+count+' carte'+(count===1?'':'s')+' Battlehammer. Il en faut au moins quatre pour lancer la campagne.'));
+ if(count<4)dialog.append(title('p','Clan Battlehammer : '+count+'/4 cartes requises.'));
  if(count>=4&&faction===22){
- dialog.append(title('p','Choisis tes quatre compagnons. '+picked.size+' / 4'));
- const grid=document.createElement('div');grid.className='adventure-pick-grid';
- for(const c of ownedCards()){const b=button('',()=>{if(picked.has(c.id))picked.delete(c.id);else if(picked.size<4)picked.add(c.id);display()},'adventure-pick');b.setAttribute('aria-pressed',String(picked.has(c.id)));b.setAttribute('aria-label',c.name);const img=document.createElement('img');img.src='./'+(PORTRAITS[c.id]||MANUAL_PORTRAITS[c.id]);img.alt='';b.append(img,title('span',c.name));grid.append(b)}dialog.append(grid);
+ const summary=document.createElement('div');summary.className='adventure-summary';const counter=title('span','');counter.setAttribute('aria-live','polite');summary.append(title('span','Compagnons'),counter);dialog.append(summary);
+ const slots=document.createElement('div');slots.className='adventure-slots';slots.setAttribute('aria-label','Équipe sélectionnée');dialog.append(slots);
+ const grid=document.createElement('div');grid.className='adventure-pick-grid';const buttons=new Map();
+ const refresh=()=>{
+  const ids=[...picked];counter.textContent=ids.length+' / 4';
+  slots.replaceChildren(...Array.from({length:4},(_,i)=>{const slot=title('div',ids[i]?BY[ids[i]].name:String(i+1));slot.className='adventure-slot'+(ids[i]?' filled':'');return slot}));
+  for(const [id,b] of buttons){const n=ids.indexOf(id);b.setAttribute('aria-pressed',String(n>=0));b.disabled=n<0&&ids.length===4;b.querySelector('.adventure-check').textContent=n>=0?'✓':'';}
+  start.disabled=ids.length!==4;
+ };
+ for(const c of cards){const b=button('',()=>{if(picked.has(c.id))picked.delete(c.id);else if(picked.size<4)picked.add(c.id);refresh()},'adventure-pick');b.setAttribute('aria-label',c.name);const img=document.createElement('img');img.className='adventure-art';const portrait=PORTRAITS[c.id]||MANUAL_PORTRAITS[c.id];img.src=portrait?'./'+portrait:'./ui-faction-22.webp';img.onerror=()=>{img.onerror=null;img.src='./ui-faction-22.webp'};img.alt='';const name=title('span',c.name);name.className='adventure-name';const check=title('span','');check.className='adventure-check';check.setAttribute('aria-hidden','true');b.append(img,name,check);grid.append(b);buttons.set(c.id,b)}dialog.append(grid);
  const label=title('label','Difficulté');label.htmlFor='adventure-level';dialog.append(label);const diff=document.createElement('select');diff.id='adventure-level';for(const level of AI_LEVELS){const opt=document.createElement('option');opt.value=level[0];opt.textContent=level[1];diff.append(opt)}diff.value=difficulty;diff.onchange=()=>{difficulty=diff.value};dialog.append(diff);
- const start=button('Commencer l’aventure',()=>launch(false),'primary');start.disabled=picked.size!==4;dialog.append(start);
+ const start=button('Commencer l’aventure',()=>launch(false),'primary');dialog.append(start);refresh();
  }
- dialog.append(title('p','La première version s’arrête à l’arrivée à Mirabar. Aucun combat ni récompense ne sont encore activés.'));
- dialog.append(button('Tester uniquement l’introduction',()=>launch(true),'adventure-preview'));const err=title('p','');err.className='adventure-error';err.id='adventure-error';err.setAttribute('role','status');dialog.append(err);overlay.append(dialog);modal.replaceChildren(overlay);
+ dialog.append(button('Tester l’introduction',()=>launch(true),'adventure-preview'));const err=title('p','');err.className='adventure-error';err.id='adventure-error';err.setAttribute('role','status');dialog.append(err);overlay.append(dialog);modal.replaceChildren(overlay);
 }
 window.torilAdventureOpen=()=>{picked.clear();difficulty='normal';faction=ownedCards().length>=4?22:0;opening=false;display()};
 })();
