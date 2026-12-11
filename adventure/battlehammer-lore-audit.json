@@ -1,0 +1,173 @@
+{
+  "status": "Audit individuel de dix cartes. Aucun changement de statistiques dans cet audit : les talents, plafonds raciaux et blocs officiels doivent être résolus avant nouvelle calibration.",
+  "statOrder": [
+    "FOR",
+    "DEX",
+    "CON",
+    "INT",
+    "SAG",
+    "CHA"
+  ],
+  "campaignSources": [
+    "https://forgottenrealms.fandom.com/wiki/Mithral_Hall",
+    "https://forgottenrealms.fandom.com/wiki/Battle_of_Keeper%27s_Dale",
+    "https://forgottenrealms.fandom.com/wiki/Bregan_D%27aerthe",
+    "https://forgottenrealms.fandom.com/wiki/House_Baenre",
+    "https://forgottenrealms.fandom.com/wiki/Yartar",
+    "https://forgottenrealms.fandom.com/wiki/Shields_of_Yartar",
+    "https://forgottenrealms.fandom.com/wiki/Arcane_Brotherhood",
+    "https://forgottenrealms.fandom.com/wiki/Luskan"
+  ],
+  "entries": [
+    {
+      "id": "22-01",
+      "name": "Bruenor Battlehammer",
+      "statsCurrent": [
+        23,
+        17,
+        25,
+        15,
+        20,
+        21
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Bruenor_Battlehammer",
+      "notes": "Nain d'écu, guerrier et roi. La constitution et la capacité à mener les hommes sont prioritaires. La dextérité actuelle 17 et les valeurs au-delà des limites de création doivent être revues avec le bloc 3e de Silver Marches ; ne pas assimiler équipement, niveau et race.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-02",
+      "name": "Dagnabbit",
+      "statsCurrent": [
+        17,
+        13,
+        17,
+        11,
+        12,
+        12
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Dagnabbit",
+      "notes": "Commandant nain et fils de Dagna Waybeard, et non de Banak Brawnanvil comme l'affirme la biographie actuelle du catalogue. Profil martial discipliné, force et constitution fortes, intelligence tactique moyenne.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-03",
+      "name": "Banak Brawnanvil",
+      "statsCurrent": [
+        19,
+        15,
+        20,
+        13,
+        17,
+        16
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Banak_Brawnanvil",
+      "notes": "Vétéran et commandant nain, puis roi. Privilégier endurance, expérience et jugement tactique plutôt qu'une force brute supérieure à Wulfgar.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-04",
+      "name": "Thibbledorf Pwent",
+      "statsCurrent": [
+        20,
+        14,
+        22,
+        9,
+        11,
+        12
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Thibbledorf_Pwent",
+      "notes": "Berserker nain et fondateur des Gutbusters. Force et constitution fortes, sagesse basse. Retenir son armure de berserker comme talent distinct ultérieur plutôt que transformer l'armure en dextérité.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-05",
+      "name": "Catti-brie",
+      "statsCurrent": [
+        17,
+        23,
+        19,
+        17,
+        17,
+        18
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Catti-brie",
+      "notes": "Humaine, archère de Taulmaril à l'époque retenue. La dextérité est l'attribut majeur ; les versions plus tardives et magiciennes ne doivent pas être confondues. Le moteur actuel associe tous les dégâts physiques à la force : l'archère a besoin d'un talent d'adresse distinct pour éviter de gonfler artificiellement sa force.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-06",
+      "name": "Wulfgar",
+      "statsCurrent": [
+        25,
+        17,
+        23,
+        10,
+        15,
+        17
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Wulfgar",
+      "notes": "Humain barbare, porteur d'Aegis-fang. Force, constitution élevées et intelligence non dominante ; distinguer la force normale de la rage et du marteau enchanté. Les 25 points de force du prototype ne représentent pas une valeur raciale de création.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-07",
+      "name": "Régis",
+      "statsCurrent": [
+        10,
+        18,
+        14,
+        13,
+        13,
+        18
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Regis",
+      "notes": "Halfelin roublard, rubis hypnotique. Faible force et forte influence sociale. La magie actuelle est une abstraction du rubis ; une capacité de neutralisation propre serait plus fidèle qu'une attaque magique ordinaire.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-08",
+      "name": "Dagna",
+      "statsCurrent": [
+        16,
+        12,
+        16,
+        12,
+        14,
+        12
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Dagna_Waybeard",
+      "notes": "Général nain et père de Dagnabbit. La sagesse et la coordination militaire doivent refléter son expérience ; la faible rareté actuelle ne doit pas réduire son rôle narratif.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-09",
+      "name": "Gandalug Battlehammer",
+      "statsCurrent": [
+        21,
+        15,
+        24,
+        16,
+        19,
+        20
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Gandalug_Battlehammer",
+      "notes": "Premier et neuvième roi de Castelmithral, ancien captif des Baenre. Privilégier résilience et autorité, sans attribuer automatiquement des aptitudes magiques à son âge.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    },
+    {
+      "id": "22-10",
+      "name": "Stumpet Rakingclaw",
+      "statsCurrent": [
+        10,
+        11,
+        16,
+        14,
+        18,
+        12
+      ],
+      "source": "https://forgottenrealms.fandom.com/wiki/Stumpet_Rakingclaw",
+      "notes": "Prêtresse naine de Clangeddin Barbedargent. Sagesse élevée, constitution robuste et faible dextérité. Le moteur actuel utilise l'intelligence pour les dégâts divins : une capacité de soin propre est préférable à une intelligence artificiellement élevée.",
+      "status": "lore contrôlé sur notice secondaire; chiffres non définitifs"
+    }
+  ]
+}
