@@ -399,3 +399,9 @@ Validation utilisateur à 08 h 45 (heure de Paris), suivie de « Installons la �
 ## 11 décembre 2026 — Catti-brie validée
 - 22-05 : version définitive fournie par le joueur, file_000000007b5c8210a91fe586ef293c50, original WebP 1536 × 2048, ratio 3:4, archivé sans modification en bibliothèque /TORIL_portrait_22-05_Catti-brie_VALIDE.webp (file_00000000a51c82108f7d516291fe96ba, libfile_46fcc828d7bc81919753d370fa0dea3a). Ne pas régénérer. Trait argenté aligné au-dessus de la poignée de Taulmaril ; remplace la première génération.
 - Format cible inchangé 504 × 768, 21:32, WebP qualité 90. Adapter sans étirement ni recadrage destructif ; aucune conversion ni intégration effectuée. 5/10 portraits du clan validés ou intégrés. Prochain : Wulfgar 22-06. Aucun changement de code ou de campagne narrative.
+
+
+## 11 décembre 2026 — Wulfgar validé
+- 22-06 : « Validé », génération 7513d997-d9b9-4588-bbce-e9f5cfe81bb8, file_000000002ebc820a888afbf5b0cc03d4. Original PNG 1087 × 1447, archivé sans modification en bibliothèque /TORIL_portrait_22-06_Wulfgar_VALIDE.png (file_000000009eb8820aafbde1421e2e5b20, libfile_6e8c9338d6e88191840a0728641ec682). Ne pas régénérer.
+- Scène originale TORIL : bagarre dynamique au Coutelas de Luskan, Aegis-fang et fourrures, version sans emblème de cervidé sur le baudrier. Le sauvetage sous les glaces est rejeté ; la première bagarre avec broche est remplacée. Format cible 504 × 768 WebP qualité 90, adaptation sans déformation ni recadrage destructif à faire en fin de lot.
+- 6/10 portraits du clan validés ou intégrés : Bruenor intégré, Dagnabbit, Banak, Pwent, Catti-brie et Wulfgar en attente. Prochain : Régis 22-07 (6/9 du lot). Aucun changement de code ou de campagne narrative.
