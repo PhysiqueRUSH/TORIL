@@ -1,5 +1,5 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 12 décembre 2026. **V0.10.36 — narration synchronisée du voyage vers Mirabar.**
+Dernière vérification : 12 décembre 2026. **V0.10.37 — correction de lecture de la voix du voyage.**
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
@@ -460,3 +460,7 @@ Dagnabbit 22-02 et Banak 22-03 (sans bannière) validés, identifiants originaux
 
 ## V0.10.36 — Narration du voyage vers Mirabar
 Le joueur confirme que les quatre MP3 d’introduction fonctionnent sur son téléphone. Il a téléversé `adventure-22-travel-01.mp3` (143160 octets, blob ac24cff061efb42ed466c6800b6a9135d6e8c07e). La piste est raccordée au trajet Castelmithral → Mirabar : préchargement carte et audio, progression du tracé et de la caméra pilotée par currentTime/duration, arrivée uniquement à la fin effective de la voix, pause/reprise au toucher, relecture intégrale et réessai en cas d’erreur. Le texte, les quatre illustrations, les quatre pistes d’introduction, la croix validée, les coordonnées du parcours et le rendu de la carte restent intacts. Cache toril-pwa-v01036-narration-voyage. Durée réelle déterminée par le navigateur ; test physique Android à effectuer. Aucun combat d’aventure ajouté.
+
+
+## V0.10.37 — Correction de la voix du trajet
+Signalement joueur : aucun son au trajet après V0.10.36. Déploiement précédent réussi. MP3 vérifié à partir du blob original : 143160 octets, en-tête ID3, 302 trames MPEG audio, durée calculée ~7,89 s, SHA ac24cff061efb42ed466c6800b6a9135d6e8c07e. Cause exacte sur Android non confirmée ; risque identifié : play() différé si iframe non prête, pouvant perdre le geste utilisateur, et anciennes versions HTTP/PWA. Correction : même mécanisme new Audio que les intros fonctionnelles, piste originale embarquée en data URI (aucun réencodage, aucune requête réseau pour ce son), play() synchrone dans le clic de départ/rejeu, indépendante de la disponibilité de la carte. Carte tardive rattrape le temps audio courant ; pause/reprise et arrivée pilotées par la piste. URL cinématique versionnée et fetch navigation no-store, cache toril-pwa-v01037-voix-voyage. Les 4 narrations d'intro et assets validés restent inchangés. Pour remplacer cette piste, actualiser la donnée embarquée depuis le MP3 source. Tests simulés, lecture réelle Android à confirmer.
