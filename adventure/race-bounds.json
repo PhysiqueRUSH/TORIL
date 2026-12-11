@@ -1,10 +1,9 @@
 {
-  "status": "Contrôle provisoire. Les plafonds de progression TORIL ne sont pas les maxima de création BG2 ni des maxima universels de D&D. Les races incertaines doivent être vérifiées individuellement. Les familles exotiques partagent temporairement des plafonds de test.",
+  "status": "Plafonds de design TORIL inspirés de BG2 et des ajustements de D&D 3.5, pas des blocs officiels. Les humains, y compris les Élus et personnages épiques, ne dépassent jamais 18. Pour les morts-vivants CON représente la cohésion surnaturelle. Les races non confirmées sont limitées comme des humains par prudence.",
   "references": [
     "https://gibberlings3.github.io/iesdp/files/2da/2da_tob/abracerq.htm",
     "https://www.gamebanshee.com/baldursgateii/races.php",
-    "https://www.d20srd.org/srd/monsters/intro.htm",
-    "https://www.d20srd.org/srd/monsters/kraken.htm"
+    "https://www.d20srd.org/srd/improvingMonsters.htm"
   ],
   "statOrder": [
     "FOR",
@@ -143,8 +142,7 @@
     }
   },
   "profileBounds": {
-    "Humain": {
-      "family": "human",
+    "Élu humain": {
       "min": [
         3,
         3,
@@ -154,35 +152,87 @@
         3
       ],
       "max": [
-        22,
-        22,
-        22,
-        22,
-        22,
-        22
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    "Élue humaine": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
       ],
-      "baseCreation": {
-        "min": [
-          3,
-          3,
-          3,
-          3,
-          3,
-          3
-        ],
-        "max": [
-          18,
-          18,
-          18,
-          18,
-          18,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+      "max": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    "Humain épique": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    "Humaine épique": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    "Humain": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
     },
     "Humaine": {
-      "family": "human",
       "min": [
         3,
         3,
@@ -192,111 +242,33 @@
         3
       ],
       "max": [
-        22,
-        22,
-        22,
-        22,
-        22,
-        22
-      ],
-      "baseCreation": {
-        "min": [
-          3,
-          3,
-          3,
-          3,
-          3,
-          3
-        ],
-        "max": [
-          18,
-          18,
-          18,
-          18,
-          18,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
     },
-    "Elfe": {
-      "family": "elf",
+    "Race non confirmée": {
       "min": [
         3,
-        7,
-        6,
-        8,
         3,
-        8
+        3,
+        3,
+        3,
+        3
       ],
       "max": [
-        22,
-        23,
-        21,
-        22,
-        22,
-        22
-      ],
-      "baseCreation": {
-        "min": [
-          3,
-          7,
-          6,
-          8,
-          3,
-          8
-        ],
-        "max": [
-          18,
-          19,
-          17,
-          18,
-          18,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Elfe solaire": {
-      "family": "elf",
-      "min": [
-        3,
-        7,
-        6,
-        8,
-        3,
-        8
-      ],
-      "max": [
-        22,
-        23,
-        21,
-        22,
-        22,
-        22
-      ],
-      "baseCreation": {
-        "min": [
-          3,
-          7,
-          6,
-          8,
-          3,
-          8
-        ],
-        "max": [
-          18,
-          19,
-          17,
-          18,
-          18,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
     },
     "Demi-elfe": {
-      "family": "halfElf",
       "min": [
         3,
         6,
@@ -306,35 +278,15 @@
         3
       ],
       "max": [
-        22,
-        22,
-        22,
-        22,
-        22,
-        22
-      ],
-      "baseCreation": {
-        "min": [
-          3,
-          6,
-          6,
-          4,
-          3,
-          3
-        ],
-        "max": [
-          18,
-          18,
-          18,
-          18,
-          18,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
     },
     "Demi-drow": {
-      "family": "halfElf",
       "min": [
         3,
         6,
@@ -344,35 +296,141 @@
         3
       ],
       "max": [
-        22,
-        22,
-        22,
-        22,
-        22,
-        22
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    "Elfe": {
+      "min": [
+        3,
+        7,
+        6,
+        8,
+        3,
+        8
       ],
-      "baseCreation": {
-        "min": [
-          3,
-          6,
-          6,
-          4,
-          3,
-          3
-        ],
-        "max": [
-          18,
-          18,
-          18,
-          18,
-          18,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+      "max": [
+        18,
+        19,
+        17,
+        18,
+        18,
+        18
+      ]
+    },
+    "Elfe solaire": {
+      "min": [
+        3,
+        7,
+        6,
+        8,
+        3,
+        8
+      ],
+      "max": [
+        18,
+        19,
+        17,
+        18,
+        18,
+        18
+      ]
+    },
+    "Elfe épique": {
+      "min": [
+        3,
+        7,
+        6,
+        8,
+        3,
+        8
+      ],
+      "max": [
+        18,
+        19,
+        17,
+        18,
+        18,
+        18
+      ]
+    },
+    "Drow": {
+      "min": [
+        3,
+        7,
+        4,
+        8,
+        3,
+        8
+      ],
+      "max": [
+        18,
+        20,
+        16,
+        20,
+        18,
+        20
+      ]
+    },
+    "Drow épique": {
+      "min": [
+        3,
+        7,
+        4,
+        8,
+        3,
+        8
+      ],
+      "max": [
+        18,
+        20,
+        16,
+        20,
+        18,
+        20
+      ]
+    },
+    "Drow albinos": {
+      "min": [
+        3,
+        7,
+        4,
+        8,
+        3,
+        8
+      ],
+      "max": [
+        18,
+        20,
+        16,
+        20,
+        18,
+        20
+      ]
+    },
+    "Drow albinos épique": {
+      "min": [
+        3,
+        7,
+        4,
+        8,
+        3,
+        8
+      ],
+      "max": [
+        18,
+        20,
+        16,
+        20,
+        18,
+        20
+      ]
     },
     "Nain": {
-      "family": "dwarf",
       "min": [
         8,
         3,
@@ -382,35 +440,15 @@
         3
       ],
       "max": [
-        22,
-        21,
-        23,
-        22,
-        22,
-        20
-      ],
-      "baseCreation": {
-        "min": [
-          8,
-          3,
-          12,
-          3,
-          3,
-          3
-        ],
-        "max": [
-          18,
-          17,
-          19,
-          18,
-          18,
-          16
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        17,
+        19,
+        18,
+        18,
+        16
+      ]
     },
     "Naine": {
-      "family": "dwarf",
       "min": [
         8,
         3,
@@ -420,73 +458,33 @@
         3
       ],
       "max": [
-        22,
-        21,
-        23,
-        22,
-        22,
-        20
-      ],
-      "baseCreation": {
-        "min": [
-          8,
-          3,
-          12,
-          3,
-          3,
-          3
-        ],
-        "max": [
-          18,
-          17,
-          19,
-          18,
-          18,
-          16
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        17,
+        19,
+        18,
+        18,
+        16
+      ]
     },
-    "Gnome": {
-      "family": "gnome",
+    "Nain épique": {
       "min": [
-        6,
-        3,
         8,
-        7,
-        2,
+        3,
+        12,
+        3,
+        3,
         3
       ],
       "max": [
-        22,
-        22,
-        22,
-        23,
-        21,
-        22
-      ],
-      "baseCreation": {
-        "min": [
-          6,
-          3,
-          8,
-          7,
-          2,
-          3
-        ],
-        "max": [
-          18,
-          18,
-          18,
-          19,
-          17,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        17,
+        19,
+        18,
+        18,
+        16
+      ]
     },
     "Halfling": {
-      "family": "halfling",
       "min": [
         6,
         8,
@@ -496,35 +494,33 @@
         3
       ],
       "max": [
-        21,
-        23,
-        22,
-        22,
-        21,
-        22
+        17,
+        19,
+        18,
+        18,
+        17,
+        18
+      ]
+    },
+    "Gnome": {
+      "min": [
+        6,
+        3,
+        8,
+        7,
+        2,
+        3
       ],
-      "baseCreation": {
-        "min": [
-          6,
-          8,
-          10,
-          6,
-          3,
-          3
-        ],
-        "max": [
-          17,
-          19,
-          18,
-          18,
-          17,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+      "max": [
+        18,
+        18,
+        18,
+        19,
+        17,
+        18
+      ]
     },
     "Demi-orque": {
-      "family": "halfOrc",
       "min": [
         4,
         3,
@@ -534,476 +530,15 @@
         3
       ],
       "max": [
-        23,
-        22,
-        23,
-        20,
-        22,
-        22
-      ],
-      "baseCreation": {
-        "min": [
-          4,
-          3,
-          4,
-          3,
-          3,
-          3
-        ],
-        "max": [
-          19,
-          18,
-          19,
-          16,
-          18,
-          18
-        ]
-      },
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Drow": {
-      "family": "drow",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        22,
-        24,
-        21,
-        24,
-        22,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Drow albinos": {
-      "family": "drow",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        22,
-        24,
-        21,
-        24,
-        22,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Humain épique": {
-      "family": "humanEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        26,
-        26,
-        28,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Humaine épique": {
-      "family": "humanEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        26,
-        26,
-        28,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Élu humain": {
-      "family": "humanEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        26,
-        26,
-        28,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Élue humaine": {
-      "family": "humanEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        26,
-        26,
-        28,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Elfe épique": {
-      "family": "elfEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        27,
-        25,
-        28,
-        27,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Drow épique": {
-      "family": "elfEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        27,
-        25,
-        28,
-        27,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Drow albinos épique": {
-      "family": "elfEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        27,
-        25,
-        28,
-        27,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Nain épique": {
-      "family": "dwarfEpic",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        22,
-        27,
-        24,
-        25,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Liche": {
-      "family": "undeadMage",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        20,
-        24,
-        30,
-        30,
-        28,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Liche elfique": {
-      "family": "undeadMage",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        20,
-        24,
-        30,
-        30,
-        28,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Baelnorn": {
-      "family": "undeadMage",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        20,
-        24,
-        30,
-        30,
-        28,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Alhoon": {
-      "family": "undeadMage",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        20,
-        24,
-        30,
-        30,
-        28,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Dracoliche": {
-      "family": "undeadDragon",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        36,
-        20,
-        33,
-        30,
-        26,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Demi-dragon mort-vivant": {
-      "family": "undeadDragon",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        36,
-        20,
-        33,
-        30,
-        26,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Vampire": {
-      "family": "vampire",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        26,
-        28,
-        26,
-        25,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Tyrannœil": {
-      "family": "beholder",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        16,
-        24,
-        30,
-        28,
-        27,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Tyrannœil mort-vivant": {
-      "family": "beholder",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        16,
-        24,
-        30,
-        28,
-        27,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Illithid": {
-      "family": "illithid",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
+        19,
         18,
-        24,
-        24,
-        28,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Yuan-tillithid": {
-      "family": "illithid",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
+        19,
+        16,
         18,
-        24,
-        24,
-        28,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18
+      ]
     },
     "Yuan-ti sang-pur": {
-      "family": "yuanPure",
       "min": [
         3,
         3,
@@ -1013,39 +548,15 @@
         3
       ],
       "max": [
-        22,
-        24,
-        22,
-        24,
-        23,
-        25
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Yuan-ti souillé": {
-      "family": "yuanPure",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        22,
-        24,
-        22,
-        24,
-        23,
-        25
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        19,
+        18,
+        20,
+        18,
+        20
+      ]
     },
     "Yuan-ti sang-mêlé": {
-      "family": "yuanHalf",
       "min": [
         3,
         3,
@@ -1055,39 +566,15 @@
         3
       ],
       "max": [
-        25,
-        22,
-        24,
-        25,
-        24,
-        25
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Yuan-ti": {
-      "family": "yuanHalf",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        25,
-        22,
-        24,
-        25,
-        24,
-        25
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        20,
+        18,
+        20,
+        20,
+        19,
+        20
+      ]
     },
     "Yuan-ti abomination": {
-      "family": "yuanAbom",
       "min": [
         3,
         3,
@@ -1097,18 +584,15 @@
         3
       ],
       "max": [
-        30,
+        24,
+        19,
         22,
-        28,
-        24,
-        25,
-        25
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        20,
+        19,
+        20
+      ]
     },
-    "Naga ténébreux": {
-      "family": "naga",
+    "Yuan-ti": {
       "min": [
         3,
         3,
@@ -1118,18 +602,15 @@
         3
       ],
       "max": [
-        23,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        20,
+        19,
+        20,
+        20,
+        19,
+        20
+      ]
     },
-    "Naga spirituel": {
-      "family": "naga",
+    "Yuan-ti souillé": {
       "min": [
         3,
         3,
@@ -1139,81 +620,15 @@
         3
       ],
       "max": [
-        23,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Naga gardienne": {
-      "family": "naga",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        23,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Ha-naga osseux": {
-      "family": "hanaga",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        32,
-        25,
-        33,
-        29,
-        29,
-        29
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Homme-lézard": {
-      "family": "reptilian",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        24,
-        22,
-        24,
-        21,
-        23,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
     },
     "Ophidien": {
-      "family": "reptilian",
       "min": [
         3,
         3,
@@ -1223,39 +638,15 @@
         3
       ],
       "max": [
-        24,
-        22,
-        24,
-        21,
-        23,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Extaminaar": {
-      "family": "reptilian",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        24,
-        22,
-        24,
-        21,
-        23,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
     },
     "Histachii": {
-      "family": "reptilian",
       "min": [
         3,
         3,
@@ -1265,123 +656,87 @@
         3
       ],
       "max": [
-        24,
+        19,
+        18,
+        18,
+        10,
+        15,
+        12
+      ]
+    },
+    "Extaminaar": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        18,
+        18,
+        19,
+        18,
+        19
+      ]
+    },
+    "Yuan-tillithid": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        19,
+        18,
         22,
-        24,
+        20,
+        20
+      ]
+    },
+    "Baelnorn": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        19,
+        19,
+        22,
         21,
-        23,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Humain lycanthrope": {
-      "family": "lycan",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        24,
-        25,
-        22,
-        23,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Humaine lycanthrope": {
-      "family": "lycan",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        24,
-        25,
-        22,
-        23,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        20
+      ]
     },
     "Elfe lycanthrope": {
-      "family": "lycan",
       "min": [
         3,
+        7,
+        6,
+        8,
         3,
-        3,
-        3,
-        3,
-        3
+        8
       ],
       "max": [
-        27,
-        24,
-        25,
         22,
-        23,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Garou-lion": {
-      "family": "lycan",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        24,
-        25,
-        22,
-        23,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Garou-lionne": {
-      "family": "lycan",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        27,
-        24,
-        25,
-        22,
-        23,
-        24
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        21,
+        20,
+        18,
+        18,
+        18
+      ]
     },
     "Ombre néthérisse": {
-      "family": "shade",
       "min": [
         3,
         3,
@@ -1391,228 +746,15 @@
         3
       ],
       "max": [
-        25,
-        25,
-        26,
-        29,
-        28,
-        28
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Kraken": {
-      "family": "kraken",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        40,
-        18,
-        38,
-        30,
-        28,
-        30
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Ogre": {
-      "family": "giant",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        32,
-        22,
-        29,
-        24,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Draegloth": {
-      "family": "giant",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        32,
-        22,
-        29,
-        24,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Minotaure": {
-      "family": "giant",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        32,
-        22,
-        29,
-        24,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Wemic": {
-      "family": "giant",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        32,
-        22,
-        29,
-        24,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Centaure": {
-      "family": "giant",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        32,
-        22,
-        29,
-        24,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Otyugh": {
-      "family": "giant",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        32,
-        22,
-        29,
-        24,
-        26,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Pixie": {
-      "family": "fey",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        12,
-        25,
-        17,
-        22,
-        21,
-        23
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Tressym": {
-      "family": "fey",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        12,
-        25,
-        17,
-        22,
-        21,
-        23
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Licorne": {
-      "family": "animal",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        24,
-        23,
-        24,
         20,
-        25,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
     },
-    "Aigle géant": {
-      "family": "animal",
+    "Tyrannœil": {
       "min": [
         3,
         3,
@@ -1622,18 +764,33 @@
         3
       ],
       "max": [
-        24,
-        23,
-        24,
+        14,
+        16,
+        22,
+        22,
         20,
-        25,
-        22
+        20
+      ]
+    },
+    "Tyrannœil mort-vivant": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
       ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+      "max": [
+        14,
+        16,
+        22,
+        22,
+        20,
+        20
+      ]
     },
     "Tieffelin": {
-      "family": "outsider",
       "min": [
         3,
         3,
@@ -1643,18 +800,15 @@
         3
       ],
       "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        20,
+        18,
+        20,
+        18,
+        16
+      ]
     },
     "Tieffeline": {
-      "family": "outsider",
       "min": [
         3,
         3,
@@ -1664,18 +818,15 @@
         3
       ],
       "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        20,
+        18,
+        20,
+        18,
+        16
+      ]
     },
-    "Genasi d’eau": {
-      "family": "outsider",
+    "Liche": {
       "min": [
         3,
         3,
@@ -1685,18 +836,15 @@
         3
       ],
       "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        18,
+        20,
+        22,
+        22,
+        20
+      ]
     },
-    "Genasi d’air": {
-      "family": "outsider",
+    "Liche elfique": {
       "min": [
         3,
         3,
@@ -1706,165 +854,15 @@
         3
       ],
       "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        19,
+        20,
+        22,
+        22,
+        20
+      ]
     },
-    "Genasi de feu": {
-      "family": "outsider",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Githyanki": {
-      "family": "outsider",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Fey’ri": {
-      "family": "outsider",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Efreeti": {
-      "family": "outsider",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        26,
-        24,
-        25,
-        26,
-        25,
-        26
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Sahuagin": {
-      "family": "water",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        24,
-        23,
-        23,
-        21,
-        23,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Malenti": {
-      "family": "water",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        24,
-        23,
-        23,
-        21,
-        23,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Triton": {
-      "family": "water",
-      "min": [
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ],
-      "max": [
-        24,
-        23,
-        23,
-        21,
-        23,
-        22
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
-    },
-    "Doppelganger": {
-      "family": "other",
+    "Dracoliche": {
       "min": [
         3,
         3,
@@ -1875,17 +873,140 @@
       ],
       "max": [
         28,
-        25,
-        28,
-        26,
-        26,
-        27
+        14,
+        24,
+        22,
+        20,
+        20
+      ]
+    },
+    "Demi-dragon mort-vivant": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
       ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+      "max": [
+        22,
+        18,
+        20,
+        18,
+        18,
+        18
+      ]
+    },
+    "Ogre": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        23,
+        12,
+        21,
+        12,
+        14,
+        12
+      ]
+    },
+    "Ha-naga osseux": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        25,
+        20,
+        23,
+        22,
+        22,
+        22
+      ]
+    },
+    "Naga ténébreux": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        20,
+        19,
+        21,
+        20,
+        21
+      ]
+    },
+    "Naga spirituel": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        19,
+        19,
+        20,
+        20,
+        20
+      ]
+    },
+    "Naga gardienne": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        19,
+        19,
+        20,
+        20,
+        20
+      ]
+    },
+    "Homme-lézard": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        21,
+        18,
+        20,
+        16,
+        18,
+        16
+      ]
     },
     "Tabaxi": {
-      "family": "other",
       "min": [
         3,
         3,
@@ -1895,18 +1016,15 @@
         3
       ],
       "max": [
-        28,
-        25,
-        28,
-        26,
-        26,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        18,
+        20,
+        18,
+        18,
+        18,
+        18
+      ]
     },
-    "Drider": {
-      "family": "other",
+    "Kraken": {
       "min": [
         3,
         3,
@@ -1916,18 +1034,483 @@
         3
       ],
       "max": [
-        28,
+        30,
+        14,
         25,
-        28,
-        26,
-        26,
-        27
+        22,
+        20,
+        21
+      ]
+    },
+    "Sahuagin": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
       ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+      "max": [
+        20,
+        19,
+        20,
+        17,
+        18,
+        16
+      ]
+    },
+    "Malenti": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        19,
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    "Illithid": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        16,
+        18,
+        18,
+        22,
+        21,
+        21
+      ]
+    },
+    "Alhoon": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        16,
+        18,
+        20,
+        23,
+        21,
+        21
+      ]
+    },
+    "Vampire": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        22,
+        22,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "Genasi d’eau": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        18,
+        20,
+        18,
+        20,
+        18
+      ]
+    },
+    "Genasi d’air": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        20,
+        18,
+        20,
+        18,
+        18
+      ]
+    },
+    "Genasi de feu": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        18,
+        18,
+        20,
+        18,
+        18
+      ]
+    },
+    "Githyanki": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        20,
+        20,
+        18,
+        16,
+        18
+      ]
+    },
+    "Doppelganger": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        19,
+        18,
+        20,
+        19,
+        20
+      ]
+    },
+    "Triton": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        20,
+        18,
+        20,
+        18,
+        18,
+        18
+      ]
+    },
+    "Fey’ri": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        18,
+        20,
+        16,
+        20,
+        18,
+        20
+      ]
+    },
+    "Draegloth": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        26,
+        18,
+        23,
+        16,
+        16,
+        16
+      ]
+    },
+    "Humain lycanthrope": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        22,
+        20,
+        20,
+        18,
+        18,
+        18
+      ]
+    },
+    "Humaine lycanthrope": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        22,
+        20,
+        20,
+        18,
+        18,
+        18
+      ]
+    },
+    "Wemic": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        23,
+        18,
+        21,
+        18,
+        18,
+        18
+      ]
+    },
+    "Licorne": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        21,
+        19,
+        20,
+        16,
+        20,
+        20
+      ]
+    },
+    "Aigle géant": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        20,
+        20,
+        18,
+        12,
+        18,
+        14
+      ]
+    },
+    "Otyugh": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        23,
+        13,
+        22,
+        10,
+        15,
+        12
+      ]
+    },
+    "Centaure": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        22,
+        18,
+        20,
+        18,
+        18,
+        18
+      ]
+    },
+    "Tressym": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        8,
+        21,
+        13,
+        14,
+        17,
+        14
+      ]
+    },
+    "Minotaure": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        24,
+        16,
+        22,
+        15,
+        19,
+        16
+      ]
+    },
+    "Pixie": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        10,
+        22,
+        14,
+        20,
+        19,
+        21
+      ]
+    },
+    "Garou-lion": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        23,
+        20,
+        22,
+        18,
+        18,
+        18
+      ]
+    },
+    "Garou-lionne": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        23,
+        20,
+        22,
+        18,
+        18,
+        18
+      ]
+    },
+    "Efreeti": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max": [
+        24,
+        20,
+        22,
+        20,
+        18,
+        20
+      ]
     },
     "Humain métamorphosé": {
-      "family": "other",
       "min": [
         3,
         3,
@@ -1937,18 +1520,33 @@
         3
       ],
       "max": [
-        28,
-        25,
-        28,
-        26,
-        26,
-        27
+        22,
+        18,
+        21,
+        20,
+        20,
+        20
+      ]
+    },
+    "Drider": {
+      "min": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
       ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+      "max": [
+        21,
+        20,
+        20,
+        19,
+        18,
+        18
+      ]
     },
     "Néogi": {
-      "family": "neogi",
       "min": [
         3,
         3,
@@ -1958,18 +1556,15 @@
         3
       ],
       "max": [
+        14,
+        20,
         17,
-        24,
-        25,
-        27,
-        26,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        22,
+        19,
+        21
+      ]
     },
     "Néogis anciens (collectif)": {
-      "family": "neogi",
       "min": [
         3,
         3,
@@ -1979,15 +1574,13 @@
         3
       ],
       "max": [
-        17,
-        24,
-        25,
-        27,
-        26,
-        27
-      ],
-      "baseCreation": null,
-      "review": "plafond de jeu TORIL provisoire, pas maximum officiel D&D"
+        10,
+        15,
+        21,
+        23,
+        21,
+        21
+      ]
     }
   }
 }
