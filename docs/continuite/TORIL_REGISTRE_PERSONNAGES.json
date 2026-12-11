@@ -19206,6 +19206,19 @@
               "rules": "m<=1:op3"
             },
             "divinite": "Brandobaris"
+          },
+          "jeu_v01031": {
+            "nom": "Régis",
+            "rarete": "Légendaire",
+            "pouvoir": 4,
+            "letalite": 2,
+            "prixPO": 18000,
+            "talent": {
+              "nom": "Rubis de Régis",
+              "effet": "Si vous investissez au maximum 1 point d’énergie, vous réduisez le pouvoir adverse de 3 (sans le faire descendre sous 1).",
+              "rules": "m<=1:op3"
+            },
+            "divinite": "Brandobaris"
           }
         },
         {
