@@ -23859,7 +23859,15 @@
         "nom": "Qu’ellarz’orl",
         "source": "https://forgottenrealms.fandom.com/wiki/House_Baenre",
         "lienCanonique": "Qu’ellarz’orl, plateau de Menzoberranzan accueillant le domaine Baenre.",
-        "illustration": null
+        "illustration": "arena-21-quellarzorl.webp",
+        "statutIllustration": "validée par le joueur le 2026-12-11 ; WebP fourni par le joueur conservé à l’identique ; non intégré",
+        "genId": "1ccbb9b8-78a1-4bb2-a1d6-b4183430c1fb",
+        "dimensions": [
+          857,
+          1835
+        ],
+        "sha256": "798a284d1fe9ec30a34ee946006fec9ff35f8f77db509feaeb97dcf44a983be8",
+        "noteArt": "Première version validée, seconde écartée. Terrasse dégagée, cité drow souterraine, passerelles, filigranes de toile argentée et lumière bleue. Architecture interprétée artistiquement. Ne pas régénérer ni retoucher."
       },
       {
         "factionId": 22,
