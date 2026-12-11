@@ -1,5 +1,5 @@
 {
-  "status": "Audit v2 de cohérence des plafonds TORIL; 57 races non confirmées, aucune validation exhaustive de blocs officiels. Les créatures spéciales ont des plafonds de design.",
+  "status": "Audit des plafonds de design, avec priorité aux blocs officiels documentés. Les exceptions documentées ne constituent pas des violations.",
   "total": 314,
   "unknown": [
     {
@@ -293,7 +293,7 @@
   "meanByRarity": {
     "Mythique": {
       "cards": 32,
-      "mean": 16.85
+      "mean": 16.98
     },
     "Légendaire": {
       "cards": 42,
@@ -315,5 +315,26 @@
       "cards": 49,
       "mean": 10.81
     }
-  }
+  },
+  "officialOverrides": [
+    {
+      "id": "01-01",
+      "name": "Elminster",
+      "stats": [
+        13,
+        18,
+        24,
+        24,
+        18,
+        17
+      ],
+      "source": {
+        "title": "Forgotten Realms Campaign Setting",
+        "edition": "D&D 3e",
+        "year": 2001,
+        "url": "https://www.realmshelps.net/npc/elminster.shtml",
+        "note": "Bloc officiel : Élu de Mystra, Constitution et Intelligence renforcées."
+      }
+    }
+  ]
 }
