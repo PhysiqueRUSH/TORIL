@@ -394,3 +394,8 @@ Dagnabbit 22-02 et Banak 22-03 (sans bannière) validés, identifiants originaux
 ## 11 décembre 2026 — V0.10.29 : rubis de Régis renforcé
 - Demande du joueur : réduction du Pouvoir adverse de 3 au lieu de 2 pour Régis 22-07. Condition inchangée : au maximum 1 énergie investie ; minimum 1. Règle m<=1:op3. Pouvoir 4, Létalité 5, rareté actuelle Rare, prix 2050 PO et portrait validé inchangés ; efficacité indicative non recalculée et équilibrage global non testé.
 - Code 33914576973b4a781e96203efa0f22c8a04a51dc ; cache 75bbe11d9728fe4cb21806a76677488a93375d31, toril-pwa-v01029-regis. Compilation des cinq scripts et du service worker réussie ; 56 cas ciblés du parseur, condition, réduction, minimum et protection validés. Déploiement Pages et affichage réel non vérifiés. Prochain portrait : Dagna 22-08.
+
+
+## 11 décembre 2026 — V0.10.30 : létalité de Régis à 2
+- Demande du joueur : Régis 22-07, Létalité 5 → 2. Pouvoir 4, rubis (m<=1:op3), rareté actuelle Rare, prix 2050 PO et portrait validé inchangés. Efficacité indicative non recalculée ; équilibrage global non testé.
+- Code 95b533e435ca58ccff22a989906dbc354c56b666 ; cache 49cbf394613b88d61cb78a70a988d897787e15c1, toril-pwa-v01030-regis-letalite. Compilation des cinq scripts et du service worker réussie ; contrôle de la carte et comparaison du code hors changements ciblés réussis. Déploiement Pages et affichage réel non vérifiés. Prochain portrait : Dagna 22-08.
