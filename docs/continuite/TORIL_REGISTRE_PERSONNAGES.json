@@ -18665,10 +18665,13 @@
           "factionId": 22,
           "faction": "Clan Battlehammer",
           "statusCatalogue": "C",
-          "socle": "Fils de Banak Brawnanvil, guerrier historique de Castelmithral.",
+          "socle": "Fils de Dagna Waybeard, guerrier historique de Castelmithral.",
           "enrichissementTORIL": "Il aspire à gagner la confiance de ses aînés par sa discipline, sans bénéficier du nom de son père.",
           "portraitTORIL": "Nain jeune et massif, barbe brune courte tressée, casque ouvert, cotte de mailles, hache et bouclier ; expression volontaire.",
-          "referencesIndividuelles": [],
+          "referencesIndividuelles": [
+            "https://penguinrandomhousebacklistvault.com/book/?isbn=9798217298761",
+            "https://forgottenrealms.fandom.com/wiki/Dagnabbit"
+          ],
           "jeu_v0643": {
             "rarete": "Rare",
             "pouvoir": 5,
@@ -18740,6 +18743,13 @@
               "rules": "pl;L:ns2"
             },
             "divinite": "Clangeddin Barbedargent"
+          },
+          "correctionLore_v01027": {
+            "date": "2026-12-11",
+            "biographie": "Fils de Dagna Waybeard, guerrier historique de Castelmithral. Il aspire à gagner la confiance de ses aînés par sa discipline, sans bénéficier du nom de son père.",
+            "talent": "Fils de Dagna",
+            "rules": "pl;L:ns2",
+            "note": "Correction du libellé et de la biographie sans changement mécanique. Instantanés historiques conservés."
           }
         },
         {
