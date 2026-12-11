@@ -1,5 +1,5 @@
 {
-  "status": "Provisional audit only; unresolved races and extrapolated NPC ceilings are not canonical validation.",
+  "status": "Audit v2 de cohérence des plafonds TORIL; 57 races non confirmées, aucune validation exhaustive de blocs officiels. Les créatures spéciales ont des plafonds de design.",
   "total": 314,
   "unknown": [
     {
@@ -289,108 +289,31 @@
     }
   ],
   "violations": [],
-  "beyondCreation": [
-    {
-      "id": "03-02",
-      "stat": 3,
-      "value": 19,
-      "creationMax": 18
+  "humanAbove": [],
+  "meanByRarity": {
+    "Mythique": {
+      "cards": 32,
+      "mean": 16.85
     },
-    {
-      "id": "09-09",
-      "stat": 1,
-      "value": 19,
-      "creationMax": 18
+    "Légendaire": {
+      "cards": 42,
+      "mean": 15.84
     },
-    {
-      "id": "22-03",
-      "stat": 0,
-      "value": 19,
-      "creationMax": 18
+    "Rare": {
+      "cards": 102,
+      "mean": 13.14
     },
-    {
-      "id": "22-03",
-      "stat": 2,
-      "value": 20,
-      "creationMax": 19
+    "Épique": {
+      "cards": 51,
+      "mean": 14.67
     },
-    {
-      "id": "22-04",
-      "stat": 0,
-      "value": 20,
-      "creationMax": 18
+    "Peu commun": {
+      "cards": 38,
+      "mean": 11.81
     },
-    {
-      "id": "22-04",
-      "stat": 2,
-      "value": 22,
-      "creationMax": 19
-    },
-    {
-      "id": "23-04",
-      "stat": 4,
-      "value": 19,
-      "creationMax": 18
-    },
-    {
-      "id": "27-06",
-      "stat": 3,
-      "value": 20,
-      "creationMax": 18
-    },
-    {
-      "id": "27-06",
-      "stat": 5,
-      "value": 21,
-      "creationMax": 18
-    },
-    {
-      "id": "28-06",
-      "stat": 2,
-      "value": 20,
-      "creationMax": 19
-    },
-    {
-      "id": "28-08",
-      "stat": 4,
-      "value": 19,
-      "creationMax": 18
-    },
-    {
-      "id": "30-06",
-      "stat": 1,
-      "value": 20,
-      "creationMax": 19
-    },
-    {
-      "id": "30-06",
-      "stat": 5,
-      "value": 19,
-      "creationMax": 18
-    },
-    {
-      "id": "30-07",
-      "stat": 1,
-      "value": 20,
-      "creationMax": 19
-    },
-    {
-      "id": "30-07",
-      "stat": 2,
-      "value": 18,
-      "creationMax": 17
-    },
-    {
-      "id": "30-07",
-      "stat": 3,
-      "value": 19,
-      "creationMax": 18
-    },
-    {
-      "id": "30-07",
-      "stat": 5,
-      "value": 20,
-      "creationMax": 18
+    "Commun": {
+      "cards": 49,
+      "mean": 10.81
     }
-  ]
+  }
 }
