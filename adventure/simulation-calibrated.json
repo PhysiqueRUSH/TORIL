@@ -1,0 +1,39 @@
+{
+  "seed": 20261211,
+  "method": "220 random parties and 30 repetitions of the highest score party per difficulty; player automated tactical policy level 3; provisional",
+  "runs": 3692,
+  "stats": {
+    "novice": {
+      "randomWins": 165,
+      "randomN": 220,
+      "eliteWins": 30,
+      "eliteN": 30,
+      "acts": 1191,
+      "averageRounds": 4.3
+    },
+    "normal": {
+      "randomWins": 56,
+      "randomN": 220,
+      "eliteWins": 30,
+      "eliteN": 30,
+      "acts": 1046,
+      "averageRounds": 4.5
+    },
+    "hard": {
+      "randomWins": 2,
+      "randomN": 220,
+      "eliteWins": 18,
+      "eliteN": 30,
+      "acts": 787,
+      "averageRounds": 5
+    },
+    "legend": {
+      "randomWins": 3,
+      "randomN": 220,
+      "eliteWins": 30,
+      "eliteN": 30,
+      "acts": 668,
+      "averageRounds": 5.3
+    }
+  }
+}
