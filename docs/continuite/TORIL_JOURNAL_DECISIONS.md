@@ -394,3 +394,8 @@ Validation utilisateur à 08 h 45 (heure de Paris), suivie de « Installons la �
 - 22-04 Thibbledorf Pwent explicitement validé (« Validé »), génération e2ab30c6-97c5-497d-ae6f-66c090767504, file_000000005e28821085c473f1cada4a1f. Original PNG conservé en bibliothèque /TORIL_portrait_22-04_Pwent_VALIDE.png, file_000000009448821096ef75e18169afa5, libfile_1c98f787e9788191b5a77354a44b46ff. Ne pas régénérer.
 - Pwent vivant, armure à arêtes horizontales, casque à longue pointe, barbe noire et rire sauvage, démonstration contre un mannequin dans Castelmithral devant deux recrues. Scène originale TORIL. Aucun emblème, bannière ou arme tenue en main.
 - 4/10 portraits du clan validés ou intégrés : Bruenor intégré, Dagnabbit, Banak et Pwent à intégrer en fin de lot. Prochain : 22-05 Catti-brie ; reprendre son apparence narrative validée comme référence, après vérification documentaire. Aucun changement de code ni du point de reprise de la campagne narrative.
+
+
+## 11 décembre 2026 — Catti-brie validée
+- 22-05 : version définitive fournie par le joueur, file_000000007b5c8210a91fe586ef293c50, original WebP 1536 × 2048, ratio 3:4, archivé sans modification en bibliothèque /TORIL_portrait_22-05_Catti-brie_VALIDE.webp (file_00000000a51c82108f7d516291fe96ba, libfile_46fcc828d7bc81919753d370fa0dea3a). Ne pas régénérer. Trait argenté aligné au-dessus de la poignée de Taulmaril ; remplace la première génération.
+- Format cible inchangé 504 × 768, 21:32, WebP qualité 90. Adapter sans étirement ni recadrage destructif ; aucune conversion ni intégration effectuée. 5/10 portraits du clan validés ou intégrés. Prochain : Wulfgar 22-06. Aucun changement de code ou de campagne narrative.
