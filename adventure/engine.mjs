@@ -1,4 +1,4 @@
-import {profiles,campaign} from './data.mjs';
+import {profiles,campaigns} from './data.mjs';
 export const difficulty={
   "novice": {
     "label": "Conteur",
@@ -29,11 +29,11 @@ export function derive(p){const [str,dex,con,int,wis,cha]=p.stats;return {physic
 
 export function unit(id,side){const p=profiles[id];if(!p)throw Error("Profil absent : "+id);const s=derive(p);return {id,side,hp:s.hp,energy:s.energy}}
 
-export function chooseParty(ids,owned,faction=1){if(faction!==campaign.faction||ids.length!==4||new Set(ids).size!==4||ids.some(id=>!owned.includes(id)||profiles[id]?.faction!==faction))throw Error("Quatre cartes distinctes possédées de la faction sont requises.");return [...ids]}
+export function chooseParty(ids,owned,faction=1){if(!campaigns[faction]||ids.length!==4||new Set(ids).size!==4||ids.some(id=>!owned.includes(id)||profiles[id]?.faction!==faction))throw Error("Quatre cartes distinctes possédées de la faction sont requises.");return [...ids]}
 
 export function score(p){const x=derive(p),damage=p.affinity==="arcane"?x.magic:p.affinity==="physique"?x.physical:Math.max(x.physical,x.magic)+.35;return damage*x.hp/(1-(x.physicalRes+x.magicRes)/2)*(1+x.energy*.025+x.silence*.4)}
 
-export function selectEnemies(act,mode){const list=Object.values(profiles).filter(p=>p.faction===campaign.acts[act].enemy).sort((a,b)=>score(a)-score(b));const rank=difficulty[mode].level;const start=rank===0?0:rank===1?Math.min(0+Math.floor(act/3),list.length-4):rank===2?Math.min(1+Math.floor(act/3),list.length-4):Math.min(2+Math.floor(act/3),list.length-4);return list.slice(start,start+4).map(p=>p.id)}
+export function selectEnemies(act,mode,faction=1){const list=Object.values(profiles).filter(p=>p.faction===campaigns[faction].acts[act].enemy).sort((a,b)=>score(a)-score(b));const rank=difficulty[mode].level;const start=rank===0?0:rank===1?Math.min(0+Math.floor(act/3),list.length-4):rank===2?Math.min(1+Math.floor(act/3),list.length-4):Math.min(2+Math.floor(act/3),list.length-4);return list.slice(start,start+4).map(p=>p.id)}
 
 export function alive(a){return a.filter(x=>x.hp>0)}
 
@@ -41,7 +41,7 @@ export function nextOrder(b){return [...alive(b.allies),...alive(b.enemies)].sor
 
 export function actor(b){const k=b.order[0];return k&&[...b.allies,...b.enemies].find(x=>x.side+":"+x.id===k)}
 
-export function createBattle(ids,act,mode,previous=null){const b={act,mode,allies:previous?previous.map(x=>({...x})):ids.map(id=>unit(id,"ally")),enemies:selectEnemies(act,mode).map(id=>unit(id,"enemy")),first:"ally",round:1,order:[],result:null,log:[]};b.order=nextOrder(b);return b}
+export function createBattle(ids,act,mode,previous=null){const b={act,mode,allies:previous?previous.map(x=>({...x})):ids.map(id=>unit(id,"ally")),enemies:selectEnemies(act,mode,profiles[ids[0]].faction).map(id=>unit(id,"enemy")),first:"ally",round:1,order:[],result:null,log:[]};b.order=nextOrder(b);return b}
 
 export function kinds(u){const a=profiles[u.id].affinity;return a==="mixte"?["physical","magic"]:a==="arcane"?["magic"]:["physical"]}
 
