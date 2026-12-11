@@ -21,7 +21,7 @@ export const difficulty={
   "legend": {
     "label": "Légende",
     "level": 3,
-    "recovery": 0.55,
+    "recovery": 0.7,
     "healKO": true
   }
 };
