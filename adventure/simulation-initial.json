@@ -1,0 +1,31 @@
+{
+  "seed": 20261211,
+  "method": "150 random player parties per difficulty; player automated tactical policy level 3; 5 acts with persistent injuries; initial tuning, not human playtest",
+  "runs": 1491,
+  "report": {
+    "novice": {
+      "campaigns": 150,
+      "wins": 109,
+      "acts": 705,
+      "averageRounds": 4.5
+    },
+    "normal": {
+      "campaigns": 150,
+      "wins": 3,
+      "acts": 399,
+      "averageRounds": 5.3
+    },
+    "hard": {
+      "campaigns": 150,
+      "wins": 0,
+      "acts": 232,
+      "averageRounds": 5.4
+    },
+    "legend": {
+      "campaigns": 150,
+      "wins": 0,
+      "acts": 155,
+      "averageRounds": 4.9
+    }
+  }
+}
