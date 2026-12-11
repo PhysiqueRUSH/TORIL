@@ -1,0 +1,16 @@
+{
+  "method": "Mock DOM and localStorage with module source executed directly; no browser rendering or real device test",
+  "passed": [
+    "automatically selects eligible faction",
+    "RPG detail derived fields",
+    "unavailable options disabled",
+    "four locked members",
+    "prologue shown",
+    "route SVG animation and first mission",
+    "battle created with four enemies",
+    "saved on battle start",
+    "less than four blocks selection",
+    "invalid duplicate inventory cannot start",
+    "main home link retained"
+  ]
+}
