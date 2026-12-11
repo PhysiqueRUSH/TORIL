@@ -23772,14 +23772,16 @@
         "source": "https://www.dndbeyond.com/posts/2225-welcome-to-thay-a-travelers-guide-to-the-red",
         "lienCanonique": "Eltabbar, capitale historique de Thay et centre politique des Magiciens Rouges.",
         "illustration": "arena-11-eltabbar.webp",
-        "statutIllustration": "validée par le joueur le 2026-12-11 ; WebP préparé ; non intégré",
+        "statutIllustration": "validée ; fichier présent dans le dépôt et référencé dans le code ; rendu Android à confirmer",
         "genId": "b288a418-2417-4542-a759-be0b3ccbf8ae",
         "dimensions": [
           862,
           1825
         ],
         "sha256": "14bfd2bab201d0e7bfb807afe5fd7064eadbe383d46427ee8f7cfdc4af19c69d",
-        "noteArt": "Eltabbar vers 1372 CV : esplanade dégagée, palais baroques, tours arcaniques, canaux et ponts, étoffes rouges unies, crépuscule. Composition et emplacement exact interprétés artistiquement. Aucun personnage ni emblème inventé. Ne pas régénérer."
+        "noteArt": "Eltabbar vers 1372 CV : esplanade dégagée, palais baroques, tours arcaniques, canaux et ponts, étoffes rouges unies, crépuscule. Composition et emplacement exact interprétés artistiquement. Aucun personnage ni emblème inventé. Ne pas régénérer.",
+        "integrationCodeVersion": "0.10.12",
+        "gitBlobSHA": "449ebd35b06181d2db949364368f0c3e7e53bc05"
       },
       {
         "factionId": 12,
@@ -23860,14 +23862,15 @@
         "source": "https://forgottenrealms.fandom.com/wiki/House_Baenre",
         "lienCanonique": "Qu’ellarz’orl, plateau de Menzoberranzan accueillant le domaine Baenre.",
         "illustration": "arena-21-quellarzorl.webp",
-        "statutIllustration": "validée par le joueur le 2026-12-11 ; WebP fourni par le joueur conservé à l’identique ; non intégré",
+        "statutIllustration": "validée ; code et cache intégrés V0.10.12 ; fichier absent du dépôt lors du contrôle, upload manuel restant",
         "genId": "1ccbb9b8-78a1-4bb2-a1d6-b4183430c1fb",
         "dimensions": [
           857,
           1835
         ],
         "sha256": "798a284d1fe9ec30a34ee946006fec9ff35f8f77db509feaeb97dcf44a983be8",
-        "noteArt": "Première version validée, seconde écartée. Terrasse dégagée, cité drow souterraine, passerelles, filigranes de toile argentée et lumière bleue. Architecture interprétée artistiquement. Ne pas régénérer ni retoucher."
+        "noteArt": "Première version validée, seconde écartée. Terrasse dégagée, cité drow souterraine, passerelles, filigranes de toile argentée et lumière bleue. Architecture interprétée artistiquement. Ne pas régénérer ni retoucher.",
+        "integrationCodeVersion": "0.10.12"
       },
       {
         "factionId": 22,
@@ -23892,14 +23895,16 @@
         "source": "https://anyflip.com/ogyal/dzxa/basic/51-100",
         "lienCanonique": "Plaines Étincelantes (Shining Plains), région d’une des trois bases semi-permanentes attestées par Champions of Valor p. 78 ; point précis non nommé.",
         "illustration": "arena-24-plaines-etincelantes.webp",
-        "statutIllustration": "validée ; code intégré ; upload manuel du WebP restant",
+        "statutIllustration": "validée ; fichier présent dans le dépôt et référencé dans le code ; rendu Android à confirmer",
         "genId": "70fa1f8b-28d9-459e-bb2c-d6ca83f97acd",
         "dimensions": [
           937,
           1678
         ],
         "sha256": "eb01c77caeeecae0b522e9ffcca0e7ca3a98acc81c6f78d2135eb3b775e2ece9",
-        "noteArt": "Arche naturelle interprétée, herbes étincelantes, aucun centaure ni bâtiment. Ne pas régénérer."
+        "noteArt": "Arche naturelle interprétée, herbes étincelantes, aucun centaure ni bâtiment. Ne pas régénérer.",
+        "integrationCodeVersion": "0.10.12",
+        "gitBlobSHA": "447a0d608c254029a130237788328d75b9b36680"
       },
       {
         "factionId": 25,
@@ -23955,7 +23960,10 @@
         "nom": "Journey’s Legg",
         "source": "https://spelljammer.fandom.com/wiki/Journey%27s_Legg",
         "lienCanonique": "Champ de bataille déjà validé, illustré, inchangé.",
-        "illustration": "arena-31-journeys-legg.webp"
+        "illustration": "arena-31-journeys-legg.webp",
+        "statutIllustration": "validée ; fichier présent dans le dépôt et référencé dans le code ; rendu Android à confirmer",
+        "integrationCodeVersion": "0.10.12",
+        "gitBlobSHA": "ea5ba10b3d9cce4b76680cc399808a8e13545cfe"
       }
     ]
   }
