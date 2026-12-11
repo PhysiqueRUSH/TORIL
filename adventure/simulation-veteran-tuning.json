@@ -1,0 +1,98 @@
+{
+  "seed": 20261211,
+  "method": "160 random parties and 20 repeats of strongest party per campaign and difficulty; automated tactical policy; not human validation",
+  "veteranVariation": 0.3,
+  "runs": 9234,
+  "stats": {
+    "1": {
+      "novice": {
+        "randomWins": 113,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 851
+      },
+      "normal": {
+        "randomWins": 67,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 791
+      },
+      "hard": {
+        "randomWins": 10,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 623
+      },
+      "legend": {
+        "randomWins": 1,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 591
+      }
+    },
+    "15": {
+      "novice": {
+        "randomWins": 160,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 900
+      },
+      "normal": {
+        "randomWins": 158,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 896
+      },
+      "hard": {
+        "randomWins": 83,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 750
+      },
+      "legend": {
+        "randomWins": 12,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 557
+      }
+    },
+    "22": {
+      "novice": {
+        "randomWins": 160,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 900
+      },
+      "normal": {
+        "randomWins": 147,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 899
+      },
+      "hard": {
+        "randomWins": 28,
+        "randomN": 160,
+        "eliteWins": 19,
+        "eliteN": 20,
+        "acts": 825
+      },
+      "legend": {
+        "randomWins": 2,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 651
+      }
+    }
+  }
+}
