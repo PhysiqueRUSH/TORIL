@@ -4,7 +4,7 @@
   "commitVerifie": "df329344ed2f60ef031b3936b5f821de47b6187e",
   "total": 314,
   "integresDepot": 41,
-  "aCreerOuVerifier": 265,
+  "aCreerOuVerifier": 264,
   "lot1": [
     "24-08",
     "24-10",
@@ -2756,11 +2756,21 @@
       "nom": "Dagna",
       "faction": "Clan Battlehammer",
       "rarete": "Peu commun",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "validation": "Utilisateur, 11 décembre 2026 : « Validé »",
+      "integration": "Original archivé ; conversion WebP et intégration à réaliser.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Dagna Waybeard, vétéran nain massif, crâne dégarni, longue barbe brun blond rentrée dans la ceinture, armure et manteau détrempés, torche levée face à un troll des landes, cri de commandement et bras indiquant la fuite à des réfugiés de Nesmé dont une mère et son enfant. Scène « Tant que je tiendrai debout », inspirée de The Two Swords, composition originale TORIL.",
+      "dimensionsOriginal": "1024 × 1536",
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "fichierCible": "portrait-22-08.webp",
+      "generationId": "45e2a186-917f-4dca-829d-2e6144414813",
+      "originalFileId": "file_00000000b4b8820a9eecb734f11284cc",
+      "archiveFileId": "file_000000009038820a902d7c00f18d61f9",
+      "libraryFileId": "libfile_e2188e79a514819181d5e5c0bc3d7af5",
+      "archivePath": "/TORIL-Dagna-22-08-original-valide.png",
+      "originalSHA256": "6fbf5c9fec9cdb103a8a0fb5cafe5e823e280b3b27181763de71ca4ab5816f6f"
     },
     {
       "id": "22-09",
@@ -4071,6 +4081,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 8,
+  "validesAIntegrer": 9,
   "correctionsValideesAIntegrer": 0
 }
