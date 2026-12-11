@@ -7232,6 +7232,57 @@ export const campaigns={
       }
     ],
     "epilogue": "À Ss’khanaja, aucun dieu ne fut déclaré vaincu. Le roi reçut les familles, entendit les rapports et refusa que l'allégeance de son royaume fût imposée par la peur ou des tributs extorqués. Les prêtres favorables à la Sibylle gardèrent leurs croyances ; les passages, eux, demeurèrent sous l'autorité de Najara. Dans les salles du Grand Serpent Pétrifié, les artisans replacèrent sur leurs étagères les sceaux des sanctuaires. Sur les portes du Donjon des Épées, de nouvelles marques furent gravées, non pour annoncer une conquête, mais pour rappeler qu'un royaume peut être menacé autant par les promesses des alliés que par les armes des ennemis. La compagnie avait sauvé l'indépendance du royaume, sans prétendre avoir résolu la nature divine de la Sibylle."
+  },
+  "22": {
+    "faction": 22,
+    "title": "Le prix du foyer",
+    "start": "Castelmithral — Fourthpeak",
+    "mapType": "schéma de progression, non cartographique",
+    "era": "Vers 1370–1372 CV, fiction TORIL. Le catalogue rassemble des personnages de plusieurs époques : distribution anthologique, non reconstitution historique.",
+    "prologue": "La première neige était tombée sur Fourthpeak lorsque les cloches de Castelmithral annoncèrent une caravane. Personne ne vint. On retrouva seulement une mule, les flancs blanchis de givre, et une bourse de solde frappée aux armes du Hall. Depuis la bataille de Keeper’s Dale, plusieurs familles de mineurs vivaient à l'écart des grandes galeries, dans des communautés alliées. Certaines avaient enfin décidé de rentrer. Elles devaient arriver avec les réserves nécessaires à l'hiver. À présent, leurs noms s'effaçaient des registres, et les marchands réclamaient le paiement d'une dette que le clan n'avait jamais contractée. Dans la salle où les rois gravaient les noms de leurs morts, quatre compagnons reçurent une mission : ramener les vivants. Le Hall ne pouvait pas se permettre une seconde guerre. Mais il ne laisserait personne acheter ses enfants.",
+    "acts": [
+      {
+        "enemy": 6,
+        "place": "Route du Surbrin — Nesmé",
+        "region": "Marches d'Argent",
+        "title": "Le prix du pain",
+        "story": "Le vent charrie l'odeur de la lande humide. Au sud des collines, des marchands zhents ont saisi les vivres d'une caravane sous prétexte d'un contrat impayé. Le chef de l'escorte montre des reconnaissances de dette authentiques : des familles affamées ont accepté des avances pendant le voyage. Il exige désormais des années de travail en garantie. Les compagnons peuvent racheter les provisions, mais pas les personnes. Lorsque les gardes veulent emmener les débiteurs, le conflit éclate. Il ne s'agit pas de conquérir Nesmé, mais de faire tomber le barrage clandestin.",
+        "after": "Parmi les documents confisqués, un nom revient : un acheteur de main-d'œuvre à Yartar. Les familles les plus vulnérables ont été emmenées en aval du Surbrin."
+      },
+      {
+        "enemy": 4,
+        "place": "Yartar — entrepôt du port fluvial",
+        "region": "Vallée du Dessarin",
+        "title": "Les cages sous le quai",
+        "story": "À Yartar, les courtiers parlent bas et les barges passent de main en main. La Société du Kraken s'est emparée des débiteurs pour les revendre. Dans un entrepôt dont les portes sont toujours ouvertes côté rue, les compagnons découvrent des cages dissimulées sous des planches de chargement. Les premiers captifs reconnaissent la marque du Hall. D'autres appartiennent à des peuples que les nains connaissent à peine. Le gardien promet de libérer les seuls Battlehammer si la compagnie ferme les yeux sur le reste. La réponse ne tarde pas.",
+        "after": "Tous les prisonniers présents sont libérés. Une mère raconte que des tailleurs de pierre ont été achetés par un mage de Luskan ; elle a vu partir son frère, vivant."
+      },
+      {
+        "enemy": 12,
+        "place": "Luskan — atelier des arcanistes",
+        "region": "Côte des Épées septentrionale",
+        "title": "La pierre qui se souvient",
+        "story": "La route vers l'ouest est longue. À Luskan, un atelier dépendant d'un cercle de la Confrérie des Arcanes réunit les meilleurs tailleurs de pierre dont il a pu acheter les services forcés. Les mages espèrent sonder les souvenirs des artisans pour retrouver des passages vers les richesses souterraines. Ils affirment qu'aucun captif n'a été blessé, et proposent au clan le partage des découvertes. Dans un couloir, un homme ne reconnaît déjà plus le visage de son fils. Les compagnons exigent la libération des ouvriers. Le cercle refuse de perdre le fruit de ses recherches.",
+        "after": "Les artisans sont libérés, mais une partie des plans a déjà été achetée par des mercenaires drows. Les dessins révèlent d'anciens chemins de service vers les approches du Hall."
+      },
+      {
+        "enemy": 20,
+        "place": "Luskan — comptoir des mercenaires drows",
+        "region": "Côte des Épées septentrionale",
+        "title": "Un contrat de trop",
+        "story": "La compagnie retrouve un intermédiaire de Bregan D’aerthe dans les soubassements d'un entrepôt. Il n'a pas commandé les enlèvements : il a acheté des cartes et promis leur livraison à un client dont il ne prononce pas le nom. Une fraction de ses mercenaires refuse d'annuler le marché, quitte à rompre la trêve avec les nains. Les compagnons tentent de faire valoir que les plans valent moins que la guerre qu'ils provoqueront. Le contrat est déjà en cours d'exécution. Ils devront arrêter son escorte avant le départ vers l'Outreterre.",
+        "after": "Le commanditaire est identifié : une cellule de la Maison Baenre veut réutiliser les anciens accès de l'invasion de 1358. Une copie est déjà en route vers Fourthpeak."
+      },
+      {
+        "enemy": 21,
+        "place": "Keeper’s Dale — anciennes galeries de guerre",
+        "region": "Marches d'Argent",
+        "title": "Les portes du Hall",
+        "story": "À leur retour, la neige couvre les pierres où les alliés du Hall avaient jadis repoussé l'invasion drow. Les anciennes galeries sont pourtant de nouveau parcourues. Une cellule des Baenre cherche à ouvrir un passage avant que les défenseurs ne découvrent la faille. Les artisans sauvés reconnaissent les voûtes qu'ils ont été contraints de décrire. Ils montrent une porte de secours dont la pierre peut être condamnée de l'intérieur. Les quatre compagnons doivent tenir le passage jusqu'à la fin des travaux. Derrière eux, des familles prennent le chemin de Castelmithral ; devant eux, les soldats de la Maison avancent. Aucun trésor ne vaut ce qui se trouve de l'autre côté de cette porte.",
+        "after": "Le passage est condamné. Les assaillants de la cellule sont repoussés et les derniers captifs rentrent avec les défenseurs. Le clan ne lance aucune expédition de représailles contre Menzoberranzan."
+      }
+    ],
+    "epilogue": "Dans le Hall, les forges reprennent leur rythme. On apporte des bancs supplémentaires à la grande table, pour les familles revenues et pour ceux que les nains ont libérés en chemin. Les créances sont brûlées dans un brasero ; on garde les noms, pas les contrats. Sur le mur de la porte réparée, les artisans gravent quatre marques à la place d'un récit de bataille. Elles ne racontent ni le nombre d'ennemis vaincus ni l'or rapporté. Elles rappellent qu'un royaume commence là où quelqu'un décide que ses voisins ne seront jamais une marchandise."
   }
 };
 export const campaignSources={
@@ -7242,5 +7293,13 @@ export const campaignSources={
     "https://www.realmshelps.net/faerun/portals/serpent/skullport.shtml",
     "https://www.realmshelps.net/faerun/portals/serpent/black_jungle.shtml",
     "https://www.realmshelps.net/faerun/portals/serpent/hlondeth.shtml"
+  ],
+  "22": [
+    "https://forgottenrealms.fandom.com/wiki/Mithral_Hall",
+    "https://forgottenrealms.fandom.com/wiki/Battle_of_Keeper%27s_Dale",
+    "https://forgottenrealms.fandom.com/wiki/Bregan_D%27aerthe",
+    "https://forgottenrealms.fandom.com/wiki/House_Baenre",
+    "https://forgottenrealms.fandom.com/wiki/River_Surbrin",
+    "https://forgottenrealms.fandom.com/wiki/Clan_Battlehammer"
   ]
 };
