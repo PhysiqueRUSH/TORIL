@@ -1,0 +1,67 @@
+{
+  "seed": 20261211,
+  "method": "160 parties randomly sampled and 20 repetitions of strongest score party per difficulty per faction; automated player level 3; provisional",
+  "battles": 5779,
+  "stats": {
+    "1": {
+      "novice": {
+        "randomWins": 119,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 855
+      },
+      "normal": {
+        "randomWins": 40,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 757
+      },
+      "hard": {
+        "randomWins": 2,
+        "randomN": 160,
+        "eliteWins": 13,
+        "eliteN": 20,
+        "acts": 563
+      },
+      "legend": {
+        "randomWins": 0,
+        "randomN": 160,
+        "eliteWins": 0,
+        "eliteN": 20,
+        "acts": 448
+      }
+    },
+    "15": {
+      "novice": {
+        "randomWins": 160,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 900
+      },
+      "normal": {
+        "randomWins": 159,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 900
+      },
+      "hard": {
+        "randomWins": 100,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 778
+      },
+      "legend": {
+        "randomWins": 15,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 578
+      }
+    }
+  }
+}
