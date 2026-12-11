@@ -1,0 +1,109 @@
+{
+  "seed": 20261211,
+  "method": "Same 160 randomly chosen parties per mode and 20 elite repetitions per faction; independent seeded battle streams; automated player level 4; no resurrection",
+  "runs": 10032,
+  "results": {
+    "1": {
+      "novice": {
+        "randomWins": 119,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 877,
+        "deadTotal": 304
+      },
+      "normal": {
+        "randomWins": 53,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 826,
+        "deadTotal": 531
+      },
+      "hard": {
+        "randomWins": 26,
+        "randomN": 160,
+        "eliteWins": 17,
+        "eliteN": 20,
+        "battles": 783,
+        "deadTotal": 618
+      },
+      "legend": {
+        "randomWins": 18,
+        "randomN": 160,
+        "eliteWins": 18,
+        "eliteN": 20,
+        "battles": 755,
+        "deadTotal": 643
+      }
+    },
+    "15": {
+      "novice": {
+        "randomWins": 155,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 897,
+        "deadTotal": 94
+      },
+      "normal": {
+        "randomWins": 126,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 881,
+        "deadTotal": 320
+      },
+      "hard": {
+        "randomWins": 115,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 875,
+        "deadTotal": 372
+      },
+      "legend": {
+        "randomWins": 59,
+        "randomN": 160,
+        "eliteWins": 18,
+        "eliteN": 20,
+        "battles": 770,
+        "deadTotal": 504
+      }
+    },
+    "22": {
+      "novice": {
+        "randomWins": 158,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 900,
+        "deadTotal": 39
+      },
+      "normal": {
+        "randomWins": 137,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 897,
+        "deadTotal": 241
+      },
+      "hard": {
+        "randomWins": 130,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "battles": 892,
+        "deadTotal": 303
+      },
+      "legend": {
+        "randomWins": 14,
+        "randomN": 160,
+        "eliteWins": 8,
+        "eliteN": 20,
+        "battles": 679,
+        "deadTotal": 680
+      }
+    }
+  }
+}
