@@ -2657,11 +2657,20 @@
       "nom": "Catti-brie",
       "faction": "Clan Battlehammer",
       "rarete": "Légendaire",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "validation": "Utilisateur, 2026-12-11 : « Voici l’image définitive »",
+      "integration": "En attente du lot ; original WebP archivé en bibliothèque ; adaptation de ratio non effectuée.",
+      "affichageTelephoneConfirme": null,
+      "originalFileId": "file_000000007b5c8210a91fe586ef293c50",
+      "archiveFileId": "file_00000000a51c82108f7d516291fe96ba",
+      "libraryFileId": "libfile_46fcc828d7bc81919753d370fa0dea3a",
+      "archivePath": "/TORIL_portrait_22-05_Catti-brie_VALIDE.webp",
+      "originalSHA256": "bbeab83655e3022e969a417d255f97b37acd2cc0b306d952ff2d8a069985ef44",
+      "dimensionsOriginal": "1536 × 2048 (3:4)",
+      "descriptionValidee": "Catti-brie archère de sa première vie, cheveux auburn ondulés, yeux bleus, taches de rousseur, cuir brun et manteau vert ; Taulmaril en bois et carquois d’Anariel, trait argenté aligné au-dessus de la poignée de l’arc, galerie naine, expression émerveillée. Version finale fournie par le joueur, remplace la génération précédente.",
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "fichierCible": "portrait-22-05.webp"
     },
     {
       "id": "22-06",
@@ -3988,6 +3997,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 3,
+  "validesAIntegrer": 4,
   "correctionsValideesAIntegrer": 0
 }
