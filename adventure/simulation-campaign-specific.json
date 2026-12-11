@@ -1,0 +1,78 @@
+{
+  "seed": 20261211,
+  "method": "160 random parties and 20 repeats of strongest rated party per faction and difficulty; automated policy; not human validation",
+  "parameters": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    2,
+    3,
+    0.87
+  ],
+  "battles": 5830,
+  "stats": {
+    "1": {
+      "novice": {
+        "randomWins": 113,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 851
+      },
+      "normal": {
+        "randomWins": 67,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 791
+      },
+      "hard": {
+        "randomWins": 0,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 597
+      },
+      "legend": {
+        "randomWins": 1,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 591
+      }
+    },
+    "15": {
+      "novice": {
+        "randomWins": 160,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 900
+      },
+      "normal": {
+        "randomWins": 158,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 896
+      },
+      "hard": {
+        "randomWins": 46,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 647
+      },
+      "legend": {
+        "randomWins": 12,
+        "randomN": 160,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 557
+      }
+    }
+  }
+}
