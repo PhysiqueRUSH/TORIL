@@ -1,0 +1,117 @@
+{
+  "seed": 20261211,
+  "method": "100 random groups and 10 elite repetitions per faction and difficulty; automated player level 4; results tuple random wins, random attempts, elite wins, elite attempts, battles",
+  "parameters": [
+    [
+      1,
+      0.85,
+      0.75,
+      0.6
+    ],
+    [
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "runs": 6083,
+  "results": {
+    "1": {
+      "novice": [
+        72,
+        100,
+        10,
+        10,
+        533
+      ],
+      "normal": [
+        24,
+        100,
+        7,
+        10,
+        492
+      ],
+      "hard": [
+        4,
+        100,
+        5,
+        10,
+        462
+      ],
+      "legend": [
+        1,
+        100,
+        0,
+        10,
+        393
+      ]
+    },
+    "15": {
+      "novice": [
+        97,
+        100,
+        10,
+        10,
+        548
+      ],
+      "normal": [
+        87,
+        100,
+        10,
+        10,
+        538
+      ],
+      "hard": [
+        63,
+        100,
+        10,
+        10,
+        534
+      ],
+      "legend": [
+        28,
+        100,
+        10,
+        10,
+        468
+      ]
+    },
+    "22": {
+      "novice": [
+        100,
+        100,
+        10,
+        10,
+        550
+      ],
+      "normal": [
+        93,
+        100,
+        10,
+        10,
+        550
+      ],
+      "hard": [
+        69,
+        100,
+        10,
+        10,
+        536
+      ],
+      "legend": [
+        14,
+        100,
+        7,
+        10,
+        479
+      ]
+    }
+  }
+}
