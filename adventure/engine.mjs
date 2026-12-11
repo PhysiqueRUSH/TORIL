@@ -21,7 +21,7 @@ export const difficulty={
   "legend": {
     "label": "Légende",
     "level": 3,
-    "recovery": 0.7,
+    "recovery": 0.87,
     "healKO": true
   }
 };
@@ -33,7 +33,7 @@ export function chooseParty(ids,owned,faction=1){if(!campaigns[faction]||ids.len
 
 export function score(p){const x=derive(p),damage=p.affinity==="arcane"?x.magic:p.affinity==="physique"?x.physical:Math.max(x.physical,x.magic)+.35;return damage*x.hp/(1-(x.physicalRes+x.magicRes)/2)*(1+x.energy*.025+x.silence*.4)}
 
-export function selectEnemies(act,mode,faction=1){const list=Object.values(profiles).filter(p=>p.faction===campaigns[faction].acts[act].enemy).sort((a,b)=>score(a)-score(b));const rank=difficulty[mode].level;const start=rank===0?0:rank===1?Math.min(0+Math.floor(act/3),list.length-4):rank===2?Math.min(1+Math.floor(act/3),list.length-4):Math.min(2+Math.floor(act/3),list.length-4);return list.slice(start,start+4).map(p=>p.id)}
+export function selectEnemies(act,mode,faction=1){const list=Object.values(profiles).filter(p=>p.faction===campaigns[faction].acts[act].enemy).sort((a,b)=>score(a)-score(b));const rank=difficulty[mode].level;const offsets=faction===15?[0,1,2,3]:[0,0,1,1];const start=Math.min(offsets[rank]+(rank===0?0:Math.floor(act/4)),list.length-4);return list.slice(start,start+4).map(p=>p.id)}
 
 export function alive(a){return a.filter(x=>x.hp>0)}
 
@@ -53,6 +53,6 @@ export function damage(a,t,type,boost,silenced=false){const x=derive(profiles[a.
 
 export function resolve(b,command,rng=Math.random){if(b.result)throw Error("Combat terminé");const a=actor(b);if(!a||a.hp<=0)throw Error("Tour invalide");const t=(a.side==="ally"?b.enemies:b.allies).find(u=>u.id===command.target&&u.hp>0);const {type,boost}=command;if(!t||!kinds(a).includes(type)||!Number.isInteger(boost)||boost<0||boost>Math.min(3,a.energy))throw Error("Action invalide");a.energy-=boost;const silenced=rng()<derive(profiles[a.id]).silence;const dealt=damage(a,t,type,boost,silenced);t.hp=Math.max(0,Math.round((t.hp-dealt)*100)/100);b.log.push(`${profiles[a.id].name} → ${profiles[t.id].name} : ${dealt.toFixed(2)} dégâts ${type==="magic"?"magiques":"physiques"}${silenced?" · talent et bonus défensifs neutralisés":""}${t.hp===0?" · hors combat":""}.`);b.order.shift();b.order=b.order.filter(k=>[...b.allies,...b.enemies].some(x=>x.hp>0&&x.side+":"+x.id===k));if(!alive(b.enemies).length)b.result="victory";else if(!alive(b.allies).length)b.result="defeat";else if(!b.order.length){b.round++;b.first=b.first==="ally"?"enemy":"ally";for(const u of [...alive(b.allies),...alive(b.enemies)])u.energy=Math.min(derive(profiles[u.id]).energy,u.energy+1);b.order=nextOrder(b)}return b}
 
-export function aiCommand(b,rng=Math.random,level=difficulty[b.mode].level){const a=actor(b);const targets=alive(a.side==="ally"?b.enemies:b.allies);const options=[];for(const t of targets)for(const type of kinds(a))for(let boost=0;boost<=Math.min(a.energy,level===0?1:level===1?2:3);boost++){const d=damage(a,t,type,boost),kill=d>=t.hp;let value=Math.min(t.hp,d)+(kill?(level>=2?6:2):0)-boost*(level>=2?.35:.15);if(level>=2){value+=d/t.hp*.4;if(!kill&&a.energy<3)value-=boost*.15}options.push({target:t.id,type,boost,value})}if(level===0||level===1&&rng()<0.6)return options[Math.floor(rng()*options.length)];return options.sort((a,b)=>b.value-a.value)[0]}
+export function aiCommand(b,rng=Math.random,level=difficulty[b.mode].level){const a=actor(b);const targets=alive(a.side==="ally"?b.enemies:b.allies);const options=[];for(const t of targets)for(const type of kinds(a))for(let boost=0;boost<=Math.min(a.energy,level===0?1:level===1?2:3);boost++){const d=damage(a,t,type,boost),kill=d>=t.hp;let value=Math.min(t.hp,d)+(kill?(level>=2?6:2):0)-boost*(level>=2?.35:.15);if(level>=2){value+=d/t.hp*.4;if(!kill&&a.energy<3)value-=boost*.15}if(level===3){value+=derive(profiles[t.id]).dex*.015;if(kill)value+=2;}options.push({target:t.id,type,boost,value})}if(level===0||level===1&&rng()<0.6)return options[Math.floor(rng()*options.length)];return options.sort((a,b)=>b.value-a.value)[0]}
 
 export function recover(b){if(b.result!=="victory")throw Error("Acte non gagné");const rule=difficulty[b.mode];return b.allies.map(x=>{const s=derive(profiles[x.id]);return {...x,hp:x.hp===0?(rule.healKO?Math.ceil(s.hp*rule.recovery/2):0):Math.min(s.hp,Math.round((x.hp+(s.hp-x.hp)*rule.recovery)*100)/100),energy:x.hp===0&&!rule.healKO?0:Math.min(s.energy,x.energy+Math.ceil((s.energy-x.energy)*rule.recovery))}})}
