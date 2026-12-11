@@ -1234,7 +1234,7 @@ function torilDeckGrid(ids,editable=false){return '<div class="toril-mini-grid '
 function torilHomeButton(id,label,cls=''){return '<button class="'+cls+'" onclick="go(\''+id+'\')">'+ico(id)+' '+label+'</button>'}
 function torilHomeMenu(){if(state.needsFactionChoice||state.starterPacks)return starterChoiceHTML();
  const ids=state.deck.filter(id=>BY[id]);
- return '<div class="hero home-hero home-v080"><figure class="home-poster"><img src="./ui-home-poster.webp" width="1448" height="1086" alt="Les figures emblématiques de Toril réunies autour de la carte du monde" decoding="async" fetchpriority="high" onerror="this.parentElement.hidden=true"></figure><button class="home-adventure" disabled aria-label="Aventure">'+ico('lock')+' Aventure</button><div class="home-menu-group">'+torilHomeButton('battle','Combattre','primary')+torilHomeButton('multiplayer','Multijoueur','home-submenu')+'</div><div class="home-menu-group">'+torilHomeButton('deck','Mon Deck')+torilHomeButton('encyclopedia','Encyclopédie','home-submenu')+'</div><div class="toril-extras home-bottom-actions">'+torilHomeButton('history','Combats Passés')+torilHomeButton('shop','Bazaar')+'</div>'+((state.needsFactionChoice&&state.played===0&&!game)||state.starterPacks?starterChoiceHTML():'')+'<section class="home-current-deck"><h2>Mon Deck <small>'+ids.length+' cartes</small></h2>'+torilDeckGrid(ids.slice(0,10))+(ids.length>10?'<button onclick="go(\'deck\')">Voir les '+ids.length+' cartes</button>':'')+(!ids.length?'<p>Deck vide</p>':'')+'</section></div>';
+ return '<div class="hero home-hero home-v080"><figure class="home-poster"><img src="./ui-home-poster.webp" width="1448" height="1086" alt="Les figures emblématiques de Toril réunies autour de la carte du monde" decoding="async" fetchpriority="high" onerror="this.parentElement.hidden=true"></figure><button class="home-adventure" onclick="torilAdventureOpen()" aria-label="Aventure">'+ico('battle')+' Aventure</button><div class="home-menu-group">'+torilHomeButton('battle','Combattre','primary')+torilHomeButton('multiplayer','Multijoueur','home-submenu')+'</div><div class="home-menu-group">'+torilHomeButton('deck','Mon Deck')+torilHomeButton('encyclopedia','Encyclopédie','home-submenu')+'</div><div class="toril-extras home-bottom-actions">'+torilHomeButton('history','Combats Passés')+torilHomeButton('shop','Bazaar')+'</div>'+((state.needsFactionChoice&&state.played===0&&!game)||state.starterPacks?starterChoiceHTML():'')+'<section class="home-current-deck"><h2>Mon Deck <small>'+ids.length+' cartes</small></h2>'+torilDeckGrid(ids.slice(0,10))+(ids.length>10?'<button onclick="go(\'deck\')">Voir les '+ids.length+' cartes</button>':'')+(!ids.length?'<p>Deck vide</p>':'')+'</section></div>';
 }
 function torilDeckPage(){
  const ids=state.deck.filter(id=>BY[id]),selectedIds=new Set(ids);
@@ -1362,7 +1362,7 @@ const priorListArt=listPage;
 listPage=function(){
  if(screen==='encyclopedia')return '<h1>'+ico('encyclopedia')+' Encyclopédie</h1><p>'+CARDS.length+' personnages · '+DATA.length+' factions</p>'+(TORIL_ART?'<img class="card-back-preview" src="./ui-card-back.webp" alt="Dos des cartes TORIL">':'')+DATA.map(torilEncyclopediaFaction).join('')+'<details class="panel encyclopedia-faction"><summary>Personnages indépendants</summary><p>Sans faction · recrutement spécial</p><button class="primary toril-roster-open" onclick="torilFactionRoster(0)">Voir les '+INDEPENDENTS.length+' membres</button></details>';
  if(screen==='multiplayer')return '<h1>'+ico('multiplayer')+' Multijoueur</h1><div class="panel">Le mode local entre deux téléphones est prévu mais pas encore disponible.</div><button onclick="go(\'battle\')">Combat contre l’ordinateur</button>';
- if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div>'+torilMusicSettings()+torilNameSettings()+'<div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.10.32 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
+ if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div>'+torilMusicSettings()+torilNameSettings()+'<div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.10.33 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
  if(screen==='history')return torilHistoryPageHTML();if(screen==='deck'||screen==='collection')return torilDeckPage();if(screen==='shop')return malaaqShop();return priorListArt();
 };
 async function torilLoadArt(){try{const r=await fetch('./ui-ready.json',{cache:'no-cache'});if(!r.ok)return;const pack=await r.json();if(pack.version!=='0.6.0'||!Array.isArray(pack.assets)||pack.assets.length!==39)return;const checks=await Promise.all(pack.assets.map(path=>new Promise(resolve=>{if(!/^ui-[a-z-]+\.webp$/.test(path)){resolve(false);return}const img=new Image();img.onload=()=>resolve(true);img.onerror=()=>resolve(false);img.src='./'+path})));if(checks.some(x=>!x))return;TORIL_ART=true;document.documentElement.classList.add('toril-ui');if(!game)render()}catch(e){console.warn('Pack graphique TORIL non installé',e)}}
@@ -1862,4 +1862,49 @@ function torilMPPublic(s,viewer=0) {
  repaint();
 })(torilMPReducer,torilMPPublic);
 
-</script><script>if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('PWA',e)))}</script></body></html>
+</script><script>if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('PWA',e)))}</script>
+<style>
+.toril-adventure-select{max-width:620px;width:100%;max-height:88dvh;overflow:auto}.toril-adventure-select h2{margin-bottom:5px}.toril-adventure-select .adventure-crest{width:64px;height:76px;object-fit:contain;display:block;margin:4px auto}.adventure-pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.adventure-pick{padding:5px!important;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;font-size:12px}.adventure-pick img{width:100%;max-width:98px;aspect-ratio:21/32;object-fit:contain;border-radius:4px}.adventure-pick[aria-pressed=true]{border:2px solid #e7c780;background:#564325;box-shadow:0 0 9px #b58b4650}.toril-adventure-select select{width:100%;margin:7px 0 12px}.adventure-error{color:#e4b98c;min-height:1em}.toril-adventure-select .adventure-preview{margin-top:8px;font-size:13px;width:100%}
+</style><script>
+(function(){
+const picked=new Set();let difficulty='normal',faction=22,opening=false;
+const ownedCards=()=>CARDS.filter(c=>c.f===22&&state.owned.includes(c.id));
+function button(label,fn,cls){const b=document.createElement('button');b.type='button';b.textContent=label;if(cls)b.className=cls;b.onclick=fn;return b}
+function title(tag,value){const e=document.createElement(tag);e.textContent=value;return e}
+async function launch(preview){
+ if(opening)return;
+ const error=document.getElementById('adventure-error');if(!error)return;
+ if(!preview&&(faction!==22||picked.size!==4||[...picked].some(id=>!ownedCards().some(c=>c.id===id)))){error.textContent='Choisis quatre personnages possédés du clan Battlehammer.';return}
+ opening=true;error.textContent='Vérification de la cinématique…';
+ try{
+ const response=await fetch('./adventure-battlehammer.html',{method:'HEAD',cache:'no-store'});if(!response.ok)throw Error('Fichier indisponible');
+ if(!preview){sessionStorage.setItem('toril-adventure-preview-v1',JSON.stringify({faction:22,difficulty,party:[...picked].map(id=>({id,name:BY[id].name}))}));}
+ location.href='./adventure-battlehammer.html?'+(preview?'preview=1':'campaign=22');
+ }catch(e){error.textContent='La cinématique n’est pas encore disponible. Vérifie que le fichier adventure-battlehammer.html a bien été ajouté à la racine du dépôt puis recharge le jeu.';opening=false}
+}
+function display(){
+ const modal=document.getElementById('modal');if(!modal)return;
+ const overlay=document.createElement('div');overlay.className='overlay';overlay.onclick=e=>{if(e.target===overlay)closeDetail()};
+ const dialog=document.createElement('div');dialog.className='dialog toril-adventure-select';
+ const head=document.createElement('div');head.className='modal-head';head.append(title('h2','Aventure'));const close=button('×',()=>closeDetail(),'modal-x');close.setAttribute('aria-label','Fermer');head.append(close);dialog.append(head);
+ const crest=document.createElement('img');crest.className='adventure-crest';crest.src='./ui-faction-22.webp';crest.alt='Clan Battlehammer';dialog.append(crest);
+ dialog.append(title('h3','L’Héritage des profondeurs'),title('p','Castelmithral · Automne 1369 CV'));
+ const count=ownedCards().length;
+ const sel=document.createElement('select');sel.setAttribute('aria-label','Faction de campagne');
+ const place=document.createElement('option');place.value='';place.textContent='Choisis une faction';sel.append(place);
+ for(const f of DATA){const n=CARDS.filter(c=>c.f===f.id&&state.owned.includes(c.id)).length;const opt=document.createElement('option');opt.value=String(f.id);opt.textContent=f.name+' · '+n+' possédées'+(f.id!==22?' · À venir':n<4?' · 4 requises':'');opt.disabled=f.id!==22||n<4;sel.append(opt)}
+ sel.value=count>=4&&faction===22?'22':'';sel.onchange=()=>{faction=Number(sel.value);picked.clear();display()};dialog.append(sel);
+ if(count<4)dialog.append(title('p','Tu possèdes '+count+' carte'+(count===1?'':'s')+' Battlehammer. Il en faut au moins quatre pour lancer la campagne.'));
+ if(count>=4&&faction===22){
+ dialog.append(title('p','Choisis tes quatre compagnons. '+picked.size+' / 4'));
+ const grid=document.createElement('div');grid.className='adventure-pick-grid';
+ for(const c of ownedCards()){const b=button('',()=>{if(picked.has(c.id))picked.delete(c.id);else if(picked.size<4)picked.add(c.id);display()},'adventure-pick');b.setAttribute('aria-pressed',String(picked.has(c.id)));b.setAttribute('aria-label',c.name);const img=document.createElement('img');img.src='./'+(PORTRAITS[c.id]||MANUAL_PORTRAITS[c.id]);img.alt='';b.append(img,title('span',c.name));grid.append(b)}dialog.append(grid);
+ const label=title('label','Difficulté');label.htmlFor='adventure-level';dialog.append(label);const diff=document.createElement('select');diff.id='adventure-level';for(const level of AI_LEVELS){const opt=document.createElement('option');opt.value=level[0];opt.textContent=level[1];diff.append(opt)}diff.value=difficulty;diff.onchange=()=>{difficulty=diff.value};dialog.append(diff);
+ const start=button('Commencer l’aventure',()=>launch(false),'primary');start.disabled=picked.size!==4;dialog.append(start);
+ }
+ dialog.append(title('p','La première version s’arrête à l’arrivée à Mirabar. Aucun combat ni récompense ne sont encore activés.'));
+ dialog.append(button('Tester uniquement l’introduction',()=>launch(true),'adventure-preview'));const err=title('p','');err.className='adventure-error';err.id='adventure-error';err.setAttribute('role','status');dialog.append(err);overlay.append(dialog);modal.replaceChildren(overlay);
+}
+window.torilAdventureOpen=()=>{picked.clear();difficulty='normal';faction=ownedCards().length>=4?22:0;opening=false;display()};
+})();
+</script></body></html>
