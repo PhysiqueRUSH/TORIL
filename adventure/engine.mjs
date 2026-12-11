@@ -33,7 +33,7 @@ export function chooseParty(ids,owned,faction=1){if(!campaigns[faction]||ids.len
 
 export function score(p){const x=derive(p),damage=p.affinity==="arcane"?x.magic:p.affinity==="physique"?x.physical:Math.max(x.physical,x.magic)+.35;return damage*x.hp/(1-(x.physicalRes+x.magicRes)/2)*(1+x.energy*.025+x.silence*.4)}
 
-export function selectEnemies(act,mode,faction=1){const list=Object.values(profiles).filter(p=>p.faction===campaigns[faction].acts[act].enemy).sort((a,b)=>score(a)-score(b));const rank=difficulty[mode].level;const offsets=faction===15?[0,1,2,3]:[0,0,1,1];const start=Math.min(offsets[rank]+(rank===0?0:Math.floor(act/4)),list.length-4);return list.slice(start,start+4).map(p=>p.id)}
+export function selectEnemies(act,mode,faction=1){const list=Object.values(profiles).filter(p=>p.faction===campaigns[faction].acts[act].enemy).sort((a,b)=>score(a)-score(b));const rank=difficulty[mode].level;const offsets=faction===22?[0,0,1,2]:faction===15?[0,1,2,3]:[0,0,1,1];const start=Math.min(offsets[rank]+(rank===0?0:Math.floor(act/4)),list.length-4);return list.slice(start,start+4).map(p=>p.id)}
 
 export function alive(a){return a.filter(x=>x.hp>0)}
 
