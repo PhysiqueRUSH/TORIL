@@ -1,4 +1,4 @@
-/* Fiches RPG TORIL v2 : valeurs de design, non blocs D&D officiels. */
+/* Fiches RPG TORIL : valeurs de design sauf blocs officiels documentés. */
 export const profiles={
   "01-01": {
     "id": "01-01",
@@ -7,18 +7,25 @@ export const profiles={
     "race": "Élu humain",
     "affinity": "arcane",
     "stats": [
-      9,
-      15,
       13,
       18,
+      24,
+      24,
       18,
-      16
+      17
     ],
     "rarity": "Mythique",
     "price": 80000,
     "talent": "Maîtrise de la Trame",
     "portrait": "elminster.webp",
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "caractéristiques officielles vérifiées — D&D 3e",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://www.realmshelps.net/npc/elminster.shtml",
+      "note": "Bloc officiel : Élu de Mystra, Constitution et Intelligence renforcées."
+    }
   },
   "01-02": {
     "id": "01-02",
