@@ -1,0 +1,1205 @@
+{
+  "status": "30 pistes de travail non intégrées ; lieux, chronologie et enjeux à vérifier avant écriture complète. Les conflits et intrigues sont des créations TORIL, pas des événements canoniques.",
+  "entries": [
+    {
+      "faction": 2,
+      "title": "Les racines de la mer intérieure",
+      "start": "Oakenhall",
+      "prologue": "Des arbres s'effondrent en silence : leurs racines sont privées de l'eau d'un bassin souterrain par un dispositif dont chaque propriétaire croit pouvoir tirer profit.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 17,
+          "place": "Hlondeth",
+          "mission": "Enquêter sur un trafic de graines altérées depuis les jardins de la cour."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Retrouver les manifestes des navires transportant les composants du dispositif."
+        },
+        {
+          "number": 3,
+          "enemy": 16,
+          "place": "Samarach",
+          "mission": "Délivrer les gardiens d'un sanctuaire dont les serpents ont détourné les sources."
+        },
+        {
+          "number": 4,
+          "enemy": 11,
+          "place": "Enclave marchande thayenne sur la côte du Vilhon",
+          "mission": "Empêcher des mages de vendre une technique d'extraction de force vitale."
+        },
+        {
+          "number": 5,
+          "enemy": 14,
+          "place": "Forêt de Chondal",
+          "mission": "Détruire le réservoir que des cultistes comptent employer pour relever un dragon."
+        }
+      ],
+      "epilogue": "L'Enclave renonce à contrôler le réseau des eaux et restitue aux villages et aux sanctuaires la garde commune de leurs sources.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 3,
+      "title": "Le testament des feuilles mortes",
+      "start": "Haute Forêt",
+      "prologue": "Une généalogie ancienne semble prouver qu'un domaine elfique a été usurpé. Les membres découvrent que leur propre conseil s'est laissé tromper par un faux testament.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 1,
+          "place": "Routes de la Haute Forêt",
+          "mission": "S'emparer de copies du document conservées par les Ménestrels."
+        },
+        {
+          "number": 2,
+          "enemy": 22,
+          "place": "Castelmithral",
+          "mission": "Retrouver une stèle emportée par une ancienne expédition minière."
+        },
+        {
+          "number": 3,
+          "enemy": 6,
+          "place": "Everlund, dépôt de caravanes",
+          "mission": "Identifier le marchand qui a fait circuler le faux."
+        },
+        {
+          "number": 4,
+          "enemy": 5,
+          "place": "Vestiges néthérisses d'Anauroch",
+          "mission": "Reconstituer la technique d'illusion qui modifiait les inscriptions."
+        },
+        {
+          "number": 5,
+          "enemy": 20,
+          "place": "Luskan, comptoir clandestin",
+          "mission": "Affronter les courtiers qui comptent vendre les derniers originaux."
+        }
+      ],
+      "epilogue": "Le conseil doit choisir entre publier une vérité qui fragilise sa doctrine et cacher les preuves. La compagnie conserve les originaux, sans transformer le fanatisme de la faction en vérité historique.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 4,
+      "title": "Le tribut des noyés",
+      "start": "Ascarle",
+      "prologue": "Un ancien pacte maritime revient à la surface, sous la forme de capitaines qui paient deux fois le même tribut. Une puissance rivale imite la voix du Kraken.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 12,
+          "place": "Luskan",
+          "mission": "Intercepter les fausses instructions magiques adressées aux capitaines."
+        },
+        {
+          "number": 2,
+          "enemy": 20,
+          "place": "Luskan, quais privés",
+          "mission": "Récupérer le registre d'un intermédiaire mercenaire."
+        },
+        {
+          "number": 3,
+          "enemy": 9,
+          "place": "Port-Crâne",
+          "mission": "Démasquer le réseau de récepteurs des messages."
+        },
+        {
+          "number": 4,
+          "enemy": 6,
+          "place": "Eauprofonde, entrepôts du Réseau Noir",
+          "mission": "Reprendre les cargaisons promises à Ascarle."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Caverne littorale du Calimshan",
+          "mission": "Briser le relais de nécromancie qui déforme la voix des profondeurs."
+        }
+      ],
+      "epilogue": "Le pacte est rétabli, mais les capitaines savent désormais que même les ordres du maître peuvent être falsifiés.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 5,
+      "title": "Les ombres de l'empire",
+      "start": "Thultanthar",
+      "prologue": "Un fragment d'archive accuse l'un des princes d'avoir volontairement effacé un refuge de Néthéril de la mémoire impériale.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 6,
+          "place": "Route Noire d'Anauroch",
+          "mission": "Reprendre une tablette sortie du désert par les caravanes."
+        },
+        {
+          "number": 2,
+          "enemy": 3,
+          "place": "Abords d'Evereska",
+          "mission": "Affronter une cellule qui veut effacer les témoignages néthérisses."
+        },
+        {
+          "number": 3,
+          "enemy": 1,
+          "place": "Valombre",
+          "mission": "Récupérer la copie confiée à des agents des Ménestrels."
+        },
+        {
+          "number": 4,
+          "enemy": 11,
+          "place": "Comptoir thayen de Sembie",
+          "mission": "Détruire un appareil capable de lire l'archive à distance."
+        },
+        {
+          "number": 5,
+          "enemy": 14,
+          "place": "Puits des Dragons",
+          "mission": "Empêcher l'utilisation des noms effacés dans un rituel draconique."
+        }
+      ],
+      "epilogue": "La compagnie retrouve le refuge : une population avait été abandonnée pour sauver un secret d'État. L'archive retourne à Shade, dont l'image glorieuse est irrémédiablement fissurée.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 6,
+      "title": "La dette du Réseau noir",
+      "start": "Château-Zhentil",
+      "prologue": "Les contrats de caravanes deviennent des faux parfaits. Chaque paiement disparaît au profit d'une identité que personne ne connaît.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 19,
+          "place": "Frontière du Cormyr",
+          "mission": "Récupérer un convoi saisi avec des documents falsifiés."
+        },
+        {
+          "number": 2,
+          "enemy": 8,
+          "place": "Port-Ponant",
+          "mission": "Faire parler les courtiers détenteurs des signatures imitées."
+        },
+        {
+          "number": 3,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Intercepter l'agent chargé de convertir les créances en marchandises."
+        },
+        {
+          "number": 4,
+          "enemy": 7,
+          "place": "Athkatla",
+          "mission": "Détruire les copies clandestines des sceaux de caravane."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport Muzad",
+          "mission": "Reprendre le registre original à ses maîtres occultes."
+        }
+      ],
+      "epilogue": "Le Réseau recouvre ses routes, mais doit abandonner les contrats compromis pour éviter que sa propre économie ne devienne une arme ennemie.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 7,
+      "title": "Les clefs de la nuit",
+      "start": "Athkatla",
+      "prologue": "Une clef ouvre des portes qui n'existent pas dans les plans de la ville. Chaque utilisation permet à un réseau rival de cartographier les refuges de la guilde.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 18,
+          "place": "Porte de Baldur",
+          "mission": "Intercepter le transport d'une clef jumelle sous garde militaire."
+        },
+        {
+          "number": 2,
+          "enemy": 9,
+          "place": "Port-Crâne",
+          "mission": "Récupérer les plans des passages vendus sous le manteau."
+        },
+        {
+          "number": 3,
+          "enemy": 20,
+          "place": "Luskan",
+          "mission": "Confronter un courtier qui vend les accès aux refuges."
+        },
+        {
+          "number": 4,
+          "enemy": 6,
+          "place": "Route commerciale d'Amn",
+          "mission": "Saisir les contrats de revente des portes."
+        },
+        {
+          "number": 5,
+          "enemy": 8,
+          "place": "Port-Ponant",
+          "mission": "Éteindre le relais qui centralise les empreintes des clefs."
+        }
+      ],
+      "epilogue": "Les Voleurs de l'Ombre détruisent leurs propres passages compromis et privilégient une ancienne règle : aucun refuge ne doit être connu de tous.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 8,
+      "title": "Le visage que la nuit oublia",
+      "start": "Port-Ponant",
+      "prologue": "Des victimes portent toutes le souvenir d'un même visage, pourtant inconnu des registres des Masques. Quelqu'un loue des identités qu'il ne possède pas.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 6,
+          "place": "Quais de Port-Ponant",
+          "mission": "Intercepter les marchands de papiers et de sceaux."
+        },
+        {
+          "number": 2,
+          "enemy": 17,
+          "place": "Hlondeth",
+          "mission": "Retrouver une formule d'imitation détenue par un alchimiste."
+        },
+        {
+          "number": 3,
+          "enemy": 16,
+          "place": "Sous-sols de Hlondeth",
+          "mission": "Briser le marché concurrent des identités empruntées."
+        },
+        {
+          "number": 4,
+          "enemy": 7,
+          "place": "Athkatla",
+          "mission": "Récupérer le registre des doubles infiltrés."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport",
+          "mission": "Affronter le cercle qui a transformé les identités en dettes occultes."
+        }
+      ],
+      "epilogue": "Le visage appartient à une personne depuis longtemps disparue ; le réseau choisit de rendre ce nom inutilisable plutôt que de le revendiquer.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 9,
+      "title": "L'œil qui ne cligne jamais",
+      "start": "Port-Crâne",
+      "prologue": "Des images des chambres les plus secrètes de la guilde apparaissent dans des miroirs vendus à Eauprofonde. Xanathar voit des ennemis partout, y compris parmi ses propres lieutenants.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 6,
+          "place": "Eauprofonde, entrepôts",
+          "mission": "Saisir les miroirs vendus par le Réseau Noir."
+        },
+        {
+          "number": 2,
+          "enemy": 7,
+          "place": "Comptoir clandestin d'Amn",
+          "mission": "Retrouver l'intermédiaire ayant acheté les vues des repaires."
+        },
+        {
+          "number": 3,
+          "enemy": 20,
+          "place": "Luskan",
+          "mission": "Confisquer le cristal d'observation proposé aux mercenaires."
+        },
+        {
+          "number": 4,
+          "enemy": 4,
+          "place": "Mer des Épées, relais côtier",
+          "mission": "Neutraliser un observateur de la Société du Kraken."
+        },
+        {
+          "number": 5,
+          "enemy": 12,
+          "place": "Luskan, Tour des Arcanes",
+          "mission": "Détruire le dispositif de divination qui alimentait les miroirs."
+        }
+      ],
+      "epilogue": "Le dispositif est détruit, mais la guilde ne peut jamais savoir combien de copies de ses secrets subsistent.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 10,
+      "title": "La route des épices muettes",
+      "start": "Tashluta",
+      "prologue": "Des cargaisons parfaitement ordinaires valent soudain des fortunes, parce que leurs étiquettes codent des informations permettant de détourner un courant maritime.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 16,
+          "place": "Samarach",
+          "mission": "Affronter des acheteurs qui connaissent la signification des codes."
+        },
+        {
+          "number": 2,
+          "enemy": 17,
+          "place": "Hlondeth",
+          "mission": "Retrouver les registres de fournisseurs rivaux."
+        },
+        {
+          "number": 3,
+          "enemy": 11,
+          "place": "Comptoir thayen du Vilhon",
+          "mission": "Saisir l'instrument de mesure des courants enchantés."
+        },
+        {
+          "number": 4,
+          "enemy": 4,
+          "place": "Mer des Épées, relais de contrebande",
+          "mission": "Briser une extorsion sur le nouveau trajet."
+        },
+        {
+          "number": 5,
+          "enemy": 28,
+          "place": "Helmsport",
+          "mission": "Négocier puis combattre pour empêcher qu'un monopole militaire ne ferme la route."
+        }
+      ],
+      "epilogue": "Le Rundeen gagne un passage, mais le secret doit être partagé entre plusieurs capitaines pour ne plus être confisqué.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 11,
+      "title": "Les sept sceaux du zulkir absent",
+      "start": "Eltabbar",
+      "prologue": "Une série de sceaux authentiques autorise la sortie d'objets dangereux des arsenaux de Thay. Les ordres semblent porter la signature d'un maître mort.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 17,
+          "place": "Hlondeth",
+          "mission": "Récupérer une cargaison de composants achetés sous de faux mandats."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Tracer le commerce des sceaux de contrebande."
+        },
+        {
+          "number": 3,
+          "enemy": 8,
+          "place": "Port-Ponant",
+          "mission": "Affronter les courtiers qui louent des identités aux mages."
+        },
+        {
+          "number": 4,
+          "enemy": 5,
+          "place": "Sembie, relais de Shade",
+          "mission": "Détruire un appareil d'imitation des signatures arcaniques."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport Muzad",
+          "mission": "Récupérer l'original dont le pouvoir menace les autorités de Thay."
+        }
+      ],
+      "epilogue": "Le faux zulkir n'était qu'une signature conservée dans un objet ancien. Thay reprend son arsenal et fait disparaître les preuves embarrassantes.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 12,
+      "title": "La tour au huitième étage",
+      "start": "Luskan",
+      "prologue": "Un étage impossible apparaît dans les rêves des apprentis. Un rival tente de transformer la Tour des Arcanes en ancre d'un réseau de portails.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 4,
+          "place": "Îles de la mer des Épées",
+          "mission": "S'emparer des relevés des courants magiques."
+        },
+        {
+          "number": 2,
+          "enemy": 20,
+          "place": "Luskan, quartier des capitaines",
+          "mission": "Détruire les marchés clandestins de clefs."
+        },
+        {
+          "number": 3,
+          "enemy": 9,
+          "place": "Port-Crâne",
+          "mission": "Récupérer un fragment de miroir de transit."
+        },
+        {
+          "number": 4,
+          "enemy": 5,
+          "place": "Ruines d'Anauroch",
+          "mission": "Affronter des experts qui convoitent l'ancre néthérisse."
+        },
+        {
+          "number": 5,
+          "enemy": 11,
+          "place": "Enclave thayenne en Sembie",
+          "mission": "Neutraliser les acheteurs qui veulent établir un portail permanent dans la Tour."
+        }
+      ],
+      "epilogue": "Les archimages condamnent l'étage avant qu'il ne devienne le territoire d'une puissance étrangère.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 13,
+      "title": "Les héritiers de la mort",
+      "start": "Calimport Muzad",
+      "prologue": "Des tombes protégées deviennent vides sans qu'aucun sceau ait été rompu. La Rune soupçonne un moyen de déplacer des phylactères sans toucher à leurs protections.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 7,
+          "place": "Athkatla",
+          "mission": "Intercepter un inventaire de cryptes vendu aux voleurs."
+        },
+        {
+          "number": 2,
+          "enemy": 8,
+          "place": "Port-Ponant",
+          "mission": "Traquer des acheteurs vampires de reliques."
+        },
+        {
+          "number": 3,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Retrouver le navire qui transporte les coffres vides."
+        },
+        {
+          "number": 4,
+          "enemy": 11,
+          "place": "Thay, enclave nécromantique",
+          "mission": "Affronter les mages qui reproduisent le procédé."
+        },
+        {
+          "number": 5,
+          "enemy": 14,
+          "place": "Puits des Dragons",
+          "mission": "Empêcher les cultistes de l'utiliser sur une réserve de phylactères draconiques."
+        }
+      ],
+      "epilogue": "La Rune détruit le procédé qu'elle avait d'abord voulu acquérir : sa propre survie exige qu'il disparaisse.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 14,
+      "title": "Le livre des dragons silencieux",
+      "start": "Puits des Dragons",
+      "prologue": "Une page apocryphe de la prophétie promet l'obéissance d'un dragon à quiconque retrouve les fragments d'un ancien nom.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 6,
+          "place": "Fort-Ténèbres",
+          "mission": "Saisir la première copie chez un marchand de reliques."
+        },
+        {
+          "number": 2,
+          "enemy": 15,
+          "place": "Forêt des Wyrms",
+          "mission": "Récupérer un fragment gravé dans un sanctuaire."
+        },
+        {
+          "number": 3,
+          "enemy": 1,
+          "place": "Routes des Contrées du Mitan",
+          "mission": "Empêcher les Ménestrels de détruire un fragment qu'ils jugent dangereux."
+        },
+        {
+          "number": 4,
+          "enemy": 5,
+          "place": "Anauroch",
+          "mission": "Affronter les Shadovars qui détiennent la clef de lecture."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport Muzad",
+          "mission": "Détruire le cercle ayant composé la page apocryphe pour asservir les dragons."
+        }
+      ],
+      "epilogue": "Le Culte conserve sa propre prophétie, mais renonce à une formule destinée à le placer au service de la Rune.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 15,
+      "title": "Le miroir de Terpenzi",
+      "start": "Ss’khanaja",
+      "prologue": "Une tablette raconte la chute du premier royaume de Najara avec des noms inconnus. La cour craint que des étrangers ne s'en servent pour légitimer une ancienne revendication territoriale.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 6,
+          "place": "Fort-Ténèbres",
+          "mission": "Intercepter le registre d'un antiquaire zhent."
+        },
+        {
+          "number": 2,
+          "enemy": 1,
+          "place": "Berdusk, relais des Ménestrels",
+          "mission": "Récupérer les copies recueillies par les agents."
+        },
+        {
+          "number": 3,
+          "enemy": 3,
+          "place": "Abords d'Evereska",
+          "mission": "Reprendre un fragment détenu par des elfes fanatiques."
+        },
+        {
+          "number": 4,
+          "enemy": 5,
+          "place": "Anauroch",
+          "mission": "Déchiffrer les traces néthérisses et repousser les gardiens du savoir."
+        },
+        {
+          "number": 5,
+          "enemy": 14,
+          "place": "Forêt des Wyrms",
+          "mission": "Empêcher un cercle draconique d'ouvrir la tombe où repose le témoignage original."
+        }
+      ],
+      "epilogue": "La tablette révèle une dette oubliée envers les peuples du royaume. La cour doit défendre Najara en reconnaissant son histoire, non en réinventant ses origines.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 16,
+      "title": "Les crocs du testament",
+      "start": "Hlondeth",
+      "prologue": "Une liste de lignées revendique un héritage impossible : le nom de la maison figure dans des actes signés avant sa naissance.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 17,
+          "place": "Hlondeth",
+          "mission": "Saisir les registres adverses de la maison rivale."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Suivre le marchand qui vend les actes falsifiés."
+        },
+        {
+          "number": 3,
+          "enemy": 2,
+          "place": "Turmish, lisière d'un sanctuaire",
+          "mission": "Affronter les gardiens d'une source où des alchimistes ont dissimulé des preuves."
+        },
+        {
+          "number": 4,
+          "enemy": 11,
+          "place": "Enclave thayenne du Vilhon",
+          "mission": "S'emparer d'une formule d'imitation du sang."
+        },
+        {
+          "number": 5,
+          "enemy": 15,
+          "place": "Najara, sanctuaire naga",
+          "mission": "Reprendre l'archive que les faussaires convoitaient."
+        }
+      ],
+      "epilogue": "Le testament ne fonde aucune dynastie : la maison gagne en détruisant un instrument de chantage plutôt qu'en s'appropriant un passé fictif.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 17,
+      "title": "Le sang de la cité",
+      "start": "Hlondeth",
+      "prologue": "Des serments rituels deviennent soudain contradictoires. Un groupe exploite l'incertitude pour menacer les alliances qui maintiennent la ville.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 16,
+          "place": "Fosse des Vipères",
+          "mission": "Identifier les contrats détournés par la maison rivale."
+        },
+        {
+          "number": 2,
+          "enemy": 2,
+          "place": "Turmish",
+          "mission": "Récupérer les plantes dont l'alchimie imite les marques rituelles."
+        },
+        {
+          "number": 3,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Saisir le manifeste des composants vendus à Hlondeth."
+        },
+        {
+          "number": 4,
+          "enemy": 8,
+          "place": "Port-Ponant",
+          "mission": "Démasquer le courtier qui vend de faux serments."
+        },
+        {
+          "number": 5,
+          "enemy": 11,
+          "place": "Enclave thayenne de la mer Intérieure",
+          "mission": "Détruire l'atelier ayant produit les falsifications."
+        }
+      ],
+      "epilogue": "Les Extaminos conservent leur autorité en rétablissant des serments vérifiables, non en acceptant de nouveaux maîtres occultes.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 18,
+      "title": "Le convoi sans bannière",
+      "start": "Porte de Baldur",
+      "prologue": "Une compagnie de mercenaires utilise les anciens ordres du Poing pour lever des taxes et faire disparaître les témoins.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 7,
+          "place": "Athkatla",
+          "mission": "Récupérer les commandes des faussaires de sceaux."
+        },
+        {
+          "number": 2,
+          "enemy": 6,
+          "place": "Routes du Chionthar",
+          "mission": "Arrêter un convoi de faux soldats protégé par des agents zhents."
+        },
+        {
+          "number": 3,
+          "enemy": 9,
+          "place": "Port-Crâne",
+          "mission": "Saisir les armes vendues avec de faux ordres."
+        },
+        {
+          "number": 4,
+          "enemy": 20,
+          "place": "Luskan",
+          "mission": "Affronter le recruteur des mercenaires anonymes."
+        },
+        {
+          "number": 5,
+          "enemy": 4,
+          "place": "Relais maritime au large de la Côte des Épées",
+          "mission": "Libérer les captifs destinés à disparaître en mer."
+        }
+      ],
+      "epilogue": "Le Poing rend les noms des captifs à leurs familles et retire les mandats compromis.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 19,
+      "title": "La couronne des cols",
+      "start": "Suzail",
+      "prologue": "Une fausse succession de commandements transforme les garnisons du Cormyr en adversaires potentiels les unes des autres.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 6,
+          "place": "Fort-Ténèbres",
+          "mission": "Identifier les copies des ordres royaux."
+        },
+        {
+          "number": 2,
+          "enemy": 8,
+          "place": "Port-Ponant",
+          "mission": "Récupérer le sceau imité chez des courtiers."
+        },
+        {
+          "number": 3,
+          "enemy": 5,
+          "place": "Anauroch, lisière méridionale",
+          "mission": "Détruire un dispositif d'altération des messages."
+        },
+        {
+          "number": 4,
+          "enemy": 14,
+          "place": "Puits des Dragons",
+          "mission": "Repousser le cercle qui utilise la confusion pour ouvrir une route."
+        },
+        {
+          "number": 5,
+          "enemy": 15,
+          "place": "Lisière de la Forêt des Wyrms",
+          "mission": "Briser le dernier relais sans étendre le conflit à tout Najara."
+        }
+      ],
+      "epilogue": "Les ordres authentiques sont rétablis. La compagnie ne gagne pas un trône : elle empêche qu'une guerre interne ne soit déclenchée.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 20,
+      "title": "Le contrat sans signature",
+      "start": "Menzoberranzan",
+      "prologue": "Un contrat anonyme promet des fortunes pour un objet qui semble changer de propriétaire à chaque copie.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 21,
+          "place": "Menzoberranzan",
+          "mission": "Échapper à une tentative de confiscation par les Baenre."
+        },
+        {
+          "number": 2,
+          "enemy": 22,
+          "place": "Castelmithral, tunnels frontaliers",
+          "mission": "Récupérer une copie saisie par des patrouilles naines."
+        },
+        {
+          "number": 3,
+          "enemy": 12,
+          "place": "Luskan",
+          "mission": "S'emparer du dispositif qui fabrique les copies du contrat."
+        },
+        {
+          "number": 4,
+          "enemy": 9,
+          "place": "Port-Crâne",
+          "mission": "Déjouer un acheteur cherchant à vendre le nom du commanditaire."
+        },
+        {
+          "number": 5,
+          "enemy": 4,
+          "place": "Mer des Épées",
+          "mission": "Affronter le relais qui revend les contrats aux capitaines."
+        }
+      ],
+      "epilogue": "Le contrat ne portait pas sur un objet, mais sur la fidélité des mercenaires. La compagnie l'annule et vend aux autres parties les preuves de la fraude.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 21,
+      "title": "La toile des héritières",
+      "start": "Qu’ellarz’orl",
+      "prologue": "Des oracles de Lolth se contredisent. Chaque nouvelle prophétie désigne une autre branche de la maison comme traîtresse.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 20,
+          "place": "Clawrift",
+          "mission": "Récupérer des fragments de messages volés par des mercenaires."
+        },
+        {
+          "number": 2,
+          "enemy": 22,
+          "place": "Outreterre, galeries proches de Castelmithral",
+          "mission": "Intercepter un fragment saisi lors d'une patrouille."
+        },
+        {
+          "number": 3,
+          "enemy": 9,
+          "place": "Port-Crâne",
+          "mission": "S'emparer du matériel de divination vendu en surface."
+        },
+        {
+          "number": 4,
+          "enemy": 5,
+          "place": "Anauroch, relais d'ombre",
+          "mission": "Détruire l'appareil qui déforme les messages."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Crypte du Calimshan",
+          "mission": "Affronter les nécromanciens qui ont fabriqué les oracles."
+        }
+      ],
+      "epilogue": "La maison préserve ses intrigues internes, mais doit reconnaître que les faux oracles constituaient une intervention étrangère.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 22,
+      "title": "Le fer sous la neige",
+      "start": "Castelmithral",
+      "prologue": "Des plans de galerie portent des marques de mineurs disparus depuis longtemps. Ils conduisent les équipes vers un ancien filon dont quelqu'un a modifié les cartes.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 23,
+          "place": "Raven Rock, routes du Nord",
+          "mission": "Retrouver les guides qui interceptent les convois."
+        },
+        {
+          "number": 2,
+          "enemy": 3,
+          "place": "Haute Forêt",
+          "mission": "Récupérer une borne de pierre disputée par des elfes fanatiques."
+        },
+        {
+          "number": 3,
+          "enemy": 6,
+          "place": "Routes de Lunargent",
+          "mission": "Saisir les contrats des acheteurs du minerai."
+        },
+        {
+          "number": 4,
+          "enemy": 20,
+          "place": "Outreterre, galeries de transit",
+          "mission": "Écarter les mercenaires convoitant le filon."
+        },
+        {
+          "number": 5,
+          "enemy": 21,
+          "place": "Abords souterrains de Menzoberranzan",
+          "mission": "Fermer le passage que des drows cherchent à exploiter."
+        }
+      ],
+      "epilogue": "Les nains restaurent les anciens plans et condamnent le filon plutôt que de laisser l'ennemi s'en servir comme porte vers leur foyer.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 23,
+      "title": "La lune qui ment",
+      "start": "Raven Rock",
+      "prologue": "Les loups de la tribu entendent un appel au changement de forme les nuits où la lune n'a pas encore paru. Des chasseurs étrangers exploitent cette confusion.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 22,
+          "place": "Routes de Castelmithral",
+          "mission": "Repousser les gardes qui prennent les meutes pour des prédateurs incontrôlés."
+        },
+        {
+          "number": 2,
+          "enemy": 6,
+          "place": "Val de Bise",
+          "mission": "Saisir des pièges et des contrats de capture."
+        },
+        {
+          "number": 3,
+          "enemy": 12,
+          "place": "Luskan",
+          "mission": "Retrouver l'outil d'illusion vendu aux chasseurs."
+        },
+        {
+          "number": 4,
+          "enemy": 4,
+          "place": "Littoral du Nord",
+          "mission": "Libérer des captifs acheminés vers les trafiquants."
+        },
+        {
+          "number": 5,
+          "enemy": 3,
+          "place": "Haute Forêt",
+          "mission": "Détruire l'ancre de l'appel auprès d'une cellule qui l'utilise pour éloigner les humains."
+        }
+      ],
+      "epilogue": "Le clan retrouve son rapport à la lune et doit séparer les chasseurs responsables des communautés voisines innocentes.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 24,
+      "title": "Les sentiers des sans-visage",
+      "start": "Plaines Étincelantes",
+      "prologue": "Des créatures intelligentes et pacifiques sont enregistrées comme bêtes de chasse. Une compagnie des Crocs-Boucliers suit les faux permis.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 17,
+          "place": "Hlondeth",
+          "mission": "Récupérer des registres de captifs."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Intercepter un transport vers des marchés clandestins."
+        },
+        {
+          "number": 3,
+          "enemy": 16,
+          "place": "Samarach",
+          "mission": "Libérer les prisonniers détenus par des agents ophidiens."
+        },
+        {
+          "number": 4,
+          "enemy": 11,
+          "place": "Enclave thayenne du Vilhon",
+          "mission": "Détruire le procédé qui efface les preuves de parole et d'intelligence."
+        },
+        {
+          "number": 5,
+          "enemy": 14,
+          "place": "Forêt de Chondal",
+          "mission": "Empêcher un sacrifice de captifs dans un sanctuaire draconique."
+        }
+      ],
+      "epilogue": "La compagnie crée des routes d'accueil entre les communautés secourues, sans prétendre mettre fin à toutes les persécutions de Toril.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 25,
+      "title": "Les cinq lames du vent d'ouest",
+      "start": "Kozakura — Doi No Fugu",
+      "prologue": "Une cargaison destinée à l'archipel contient des lettres de menace écrites avec des sceaux du clan. L'affaire entraîne quatre agents hors de Kozakura par les routes marchandes maritimes.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 10,
+          "place": "Port marchand de Zakhara",
+          "mission": "Identifier le navire qui a transporté les faux sceaux."
+        },
+        {
+          "number": 2,
+          "enemy": 27,
+          "place": "Zakhara, caravansérail",
+          "mission": "Récupérer les lettres chez des agents clandestins."
+        },
+        {
+          "number": 3,
+          "enemy": 26,
+          "place": "Krak al-Mazhar",
+          "mission": "Détruire les matrices de sceaux produites par magie."
+        },
+        {
+          "number": 4,
+          "enemy": 11,
+          "place": "Comptoir thayen de la mer Intérieure",
+          "mission": "Affronter le courtier qui revend les identités étrangères."
+        },
+        {
+          "number": 5,
+          "enemy": 7,
+          "place": "Athkatla",
+          "mission": "Saisir le registre final des commanditaires."
+        }
+      ],
+      "epilogue": "Le clan revient à Kozakura en sachant que l'isolement apparent de l'archipel ne protège plus ses secrets.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 26,
+      "title": "La cendre de la lampe",
+      "start": "Krak al-Mazhar",
+      "prologue": "Des flammes enchantées laissent une cendre qui ne refroidit jamais. Les incendies semblent être des expériences de l'extérieur destinées à faire accuser la Confrérie.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 27,
+          "place": "Sarahin",
+          "mission": "Récupérer les témoignages d'agents qui surveillaient les incendies."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Intercepter les composants apportés par les marchands."
+        },
+        {
+          "number": 3,
+          "enemy": 11,
+          "place": "Comptoir thayen du Vilhon",
+          "mission": "Détruire les matrices d'amplification."
+        },
+        {
+          "number": 4,
+          "enemy": 13,
+          "place": "Calimport",
+          "mission": "Confisquer les reliques qui maintiennent la cendre active."
+        },
+        {
+          "number": 5,
+          "enemy": 14,
+          "place": "Sanctuaire draconique des Contrées du Mitan",
+          "mission": "Éteindre le dernier foyer employé dans un rituel."
+        }
+      ],
+      "epilogue": "La Confrérie retrouve le contrôle de ses propres arts en distinguant la maîtrise du feu de la destruction qu'on lui attribuait.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 27,
+      "title": "La caravane des serments brisés",
+      "start": "Sarahin",
+      "prologue": "Des serments d'allégeance sont reproduits par magie, condamnant des membres qui n'ont jamais trahi. Les Éternels suivent une route qui relie leurs ennemis intérieurs aux courtiers étrangers.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 26,
+          "place": "Krak al-Mazhar",
+          "mission": "Saisir les fragments d'un appareil d'empreinte magique."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Tashluta",
+          "mission": "Intercepter le trafic des lettres de serment."
+        },
+        {
+          "number": 3,
+          "enemy": 16,
+          "place": "Samarach",
+          "mission": "Retrouver les agents chargés d'imiter les marques d'identité."
+        },
+        {
+          "number": 4,
+          "enemy": 8,
+          "place": "Port-Ponant",
+          "mission": "Détruire les registres des faux témoins."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport Muzad",
+          "mission": "Affronter les véritables instigateurs du procédé."
+        }
+      ],
+      "epilogue": "Les Éternels rétablissent les serments authentiques, tout en sachant que la fidélité ne peut plus être prouvée par une simple marque.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 28,
+      "title": "Le port des promesses perdues",
+      "start": "Helmsport",
+      "prologue": "Une carte de Maztica promet une route qui n'existe pas. Des hommes de la Légion disparaissent en essayant d'en suivre les signes.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 29,
+          "place": "Nexal, territoire de Zaltec",
+          "mission": "Récupérer les captifs et les fragments locaux de la carte."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Comptoir maritime de transit",
+          "mission": "Identifier les fournisseurs de fausses cartes."
+        },
+        {
+          "number": 3,
+          "enemy": 18,
+          "place": "Porte de Baldur",
+          "mission": "Confronter un détachement qui saisit une cargaison revendiquée par la Légion."
+        },
+        {
+          "number": 4,
+          "enemy": 7,
+          "place": "Athkatla",
+          "mission": "Retrouver les contrats de fabrication des cartes."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport",
+          "mission": "Détruire le dispositif d'illusion vendu aux expéditions occidentales."
+        }
+      ],
+      "epilogue": "Les survivants retrouvent leur route vers Maztica. La Légion apprend que ses ambitions de conquête ont permis à d'autres de manipuler ses soldats.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 29,
+      "title": "Le jaguar de verre",
+      "start": "Nexal",
+      "prologue": "Une effigie de Zaltec reproduit les gestes de ses gardiens. Des agents étrangers l'utilisent pour déceler les refuges de la Main.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 28,
+          "place": "Helmsport",
+          "mission": "Récupérer une effigie emportée lors d'un raid."
+        },
+        {
+          "number": 2,
+          "enemy": 10,
+          "place": "Comptoir maritime de transit",
+          "mission": "Identifier les négociants des reliques."
+        },
+        {
+          "number": 3,
+          "enemy": 16,
+          "place": "Samarach",
+          "mission": "Saisir le procédé de copie des empreintes."
+        },
+        {
+          "number": 4,
+          "enemy": 11,
+          "place": "Enclave thayenne du Vilhon",
+          "mission": "Détruire la matrice qui reproduit les mouvements."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport Muzad",
+          "mission": "Affronter les occultistes qui ont transformé l'effigie en instrument de surveillance."
+        }
+      ],
+      "epilogue": "La Main rétablit le secret de ses sanctuaires et rejette un objet que ses ennemis avaient voulu transformer en oracle.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 30,
+      "title": "L'étoile sans constellation",
+      "start": "Lionheart",
+      "prologue": "Un faux relevé astral fait apparaître une route dangereuse aux timoniers de la Flotte. Les interceptions semblent provenir de Toril et de l'espace sauvage à la fois.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 31,
+          "place": "Realmspace",
+          "mission": "Intercepter un vaisseau néogi portant le relevé falsifié."
+        },
+        {
+          "number": 2,
+          "enemy": 4,
+          "place": "Mer des Épées, relais côtier",
+          "mission": "Récupérer les relevés apportés par des trafiquants de surface."
+        },
+        {
+          "number": 3,
+          "enemy": 20,
+          "place": "Luskan",
+          "mission": "Affronter les courtiers d'une cargaison d'instruments célestes."
+        },
+        {
+          "number": 4,
+          "enemy": 12,
+          "place": "Tour des Arcanes",
+          "mission": "Détruire le relais de calcul qui échange des coordonnées avec les vaisseaux."
+        },
+        {
+          "number": 5,
+          "enemy": 5,
+          "place": "Anauroch, observatoire néthérisse",
+          "mission": "Neutraliser l'ultime ancre qui corrompt les relevés astraux."
+        }
+      ],
+      "epilogue": "La Flotte reprend la navigation après avoir rendu publiques les corrections aux capitaines alliés.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    },
+    {
+      "faction": 31,
+      "title": "La dette des étoiles",
+      "start": "Journey’s Legg",
+      "prologue": "Des contrats d'escale se modifient lorsqu'un vaisseau approche d'un port. Une colonie entière risque d'être isolée par une fausse dette.",
+      "acts": [
+        {
+          "number": 1,
+          "enemy": 30,
+          "place": "Realmspace",
+          "mission": "Intercepter des patrouilles impériales saisissant un navire sur la foi du contrat."
+        },
+        {
+          "number": 2,
+          "enemy": 4,
+          "place": "Côte des Épées, relais marchand",
+          "mission": "Récupérer les registres détenus par des intermédiaires maritimes."
+        },
+        {
+          "number": 3,
+          "enemy": 9,
+          "place": "Port-Crâne",
+          "mission": "Confisquer une pierre de communication qui imite les sceaux."
+        },
+        {
+          "number": 4,
+          "enemy": 12,
+          "place": "Luskan",
+          "mission": "Détruire le relais de divination qui prédit les escales."
+        },
+        {
+          "number": 5,
+          "enemy": 13,
+          "place": "Calimport, comptoir occulte",
+          "mission": "Mettre fin à la fraude de créances qui relie les marchés de surface aux navires."
+        }
+      ],
+      "epilogue": "Les néogis recouvrent leurs escales, mais les différents courants de la faction ne tirent pas la même leçon de la disparition des fausses dettes.",
+      "status": "synopsis créatif non validé historiquement ni géographiquement"
+    }
+  ]
+}
