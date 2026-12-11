@@ -1,0 +1,109 @@
+{
+  "seed": 20261211,
+  "method": "60 random parties and 20 strongest parties per faction/difficulty; automated one-strike alternating turns, no resurrection",
+  "runs": 3190,
+  "results": {
+    "1": {
+      "novice": {
+        "randomWins": 22,
+        "randomN": 60,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 368,
+        "casualties": 205
+      },
+      "normal": {
+        "randomWins": 0,
+        "randomN": 60,
+        "eliteWins": 2,
+        "eliteN": 20,
+        "acts": 279,
+        "casualties": 316
+      },
+      "hard": {
+        "randomWins": 0,
+        "randomN": 60,
+        "eliteWins": 0,
+        "eliteN": 20,
+        "acts": 173,
+        "casualties": 320
+      },
+      "legend": {
+        "randomWins": 0,
+        "randomN": 60,
+        "eliteWins": 0,
+        "eliteN": 20,
+        "acts": 158,
+        "casualties": 320
+      }
+    },
+    "15": {
+      "novice": {
+        "randomWins": 54,
+        "randomN": 60,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 397,
+        "casualties": 71
+      },
+      "normal": {
+        "randomWins": 12,
+        "randomN": 60,
+        "eliteWins": 16,
+        "eliteN": 20,
+        "acts": 327,
+        "casualties": 262
+      },
+      "hard": {
+        "randomWins": 0,
+        "randomN": 60,
+        "eliteWins": 0,
+        "eliteN": 20,
+        "acts": 206,
+        "casualties": 320
+      },
+      "legend": {
+        "randomWins": 0,
+        "randomN": 60,
+        "eliteWins": 0,
+        "eliteN": 20,
+        "acts": 176,
+        "casualties": 320
+      }
+    },
+    "22": {
+      "novice": {
+        "randomWins": 56,
+        "randomN": 60,
+        "eliteWins": 20,
+        "eliteN": 20,
+        "acts": 398,
+        "casualties": 44
+      },
+      "normal": {
+        "randomWins": 15,
+        "randomN": 60,
+        "eliteWins": 17,
+        "eliteN": 20,
+        "acts": 367,
+        "casualties": 246
+      },
+      "hard": {
+        "randomWins": 0,
+        "randomN": 60,
+        "eliteWins": 0,
+        "eliteN": 20,
+        "acts": 181,
+        "casualties": 320
+      },
+      "legend": {
+        "randomWins": 0,
+        "randomN": 60,
+        "eliteWins": 0,
+        "eliteN": 20,
+        "acts": 160,
+        "casualties": 320
+      }
+    }
+  }
+}
