@@ -4,7 +4,7 @@
   "commitVerifie": "df329344ed2f60ef031b3936b5f821de47b6187e",
   "total": 314,
   "integresDepot": 41,
-  "aCreerOuVerifier": 268,
+  "aCreerOuVerifier": 265,
   "lot1": [
     "24-08",
     "24-10",
@@ -2785,11 +2785,21 @@
       "nom": "Stumpet Rakingclaw",
       "faction": "Clan Battlehammer",
       "rarete": "Peu commun",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "validation": "Utilisateur, 11 décembre 2026 : « Validé », version sans barbe",
+      "integration": "Original archivé ; conversion WebP et intégration à réaliser.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "Stumpet Rakingclaw, naine adulte rousse sans barbe (choix explicite du joueur), tresses, taches de rousseur, expression émerveillée devant Crenshinibon, agenouillée dans la neige du mont de Kelvin, manteau de fourrure, mailles, pendentif marteau et enclume. Inspiré de Passage to Dawn ; composition artistique TORIL.",
+      "dimensionsOriginal": "1024 × 1536",
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "fichierCible": "portrait-22-10.webp",
+      "generationId": "733b5a68-865d-4853-b1b4-69b3d9231a10",
+      "originalFileId": "file_000000003dc8820abc86cbd083bb6f03",
+      "archiveFileId": "file_00000000c0c4820a84e9d20f05a85f93",
+      "libraryFileId": "libfile_0bd5695cfeb08191b11a330fe351aaee",
+      "archivePath": "/TORIL-Stumpet-22-10-original-valide.png",
+      "originalSHA256": "c16381301d6ed6698236577558483bd2450e9350fe2a2713e5324b73cf4dbbba"
     },
     {
       "id": "23-01",
@@ -4061,6 +4071,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 7,
+  "validesAIntegrer": 8,
   "correctionsValideesAIntegrer": 0
 }
