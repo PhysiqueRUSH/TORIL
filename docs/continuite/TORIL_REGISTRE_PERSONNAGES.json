@@ -23679,5 +23679,260 @@
       }
     ],
     "statut": "code_intégré_images_en_attente_upload_manuel"
+  },
+  "champsDeBataille_v01010": {
+    "version": "0.10.10",
+    "date": "2026-12-11",
+    "validation": "V0.10.9 interface aérienne validée par le joueur ; noms sélectionnés à sa demande. Traductions descriptives françaises lorsque la traduction éditée n’a pas été vérifiée. Le choix du lieu de combat est une adaptation ludique, non l’affirmation que tous les combats se sont déroulés historiquement à cet endroit.",
+    "champsDeBataille": [
+      {
+        "factionId": 1,
+        "faction": "Ménestrels",
+        "nom": "Twilight Hall",
+        "source": "https://forgottenrealms.fandom.com/wiki/Twilight_Hall",
+        "lienCanonique": "Quartier général de la branche occidentale à Berdusk.",
+        "illustration": null
+      },
+      {
+        "factionId": 2,
+        "faction": "Enclave d'Émeraude",
+        "nom": "Oakenhall",
+        "source": "https://forgottenrealms.fandom.com/wiki/Oakenhall",
+        "lienCanonique": "Sanctuaire de Silvanus, cœur de l’Enclave sur Ilighôn.",
+        "illustration": null
+      },
+      {
+        "factionId": 3,
+        "faction": "Eldreth Veluuthra",
+        "nom": "Cour elfique",
+        "source": "https://forgottenrealms.fandom.com/wiki/Eldreth_Veluuthra",
+        "lienCanonique": "Ancienne Cour elfique de Cormanthor, lieu visé par leur projet de reconquête ; pas présenté comme un siège permanent.",
+        "illustration": null
+      },
+      {
+        "factionId": 4,
+        "faction": "Société du Kraken",
+        "nom": "Ascarle",
+        "source": "https://forgottenrealms.fandom.com/wiki/Ascarle",
+        "lienCanonique": "Cité engloutie, forteresse principale de Slarkrethel.",
+        "illustration": null
+      },
+      {
+        "factionId": 5,
+        "faction": "Shadovars",
+        "nom": "Thultanthar",
+        "source": "https://forgottenrealms.fandom.com/wiki/Thultanthar",
+        "lienCanonique": "Cité volante des Shadovars.",
+        "illustration": null
+      },
+      {
+        "factionId": 6,
+        "faction": "Zhentarim",
+        "nom": "Château-Zhentil",
+        "source": "https://forgottenrealms.fandom.com/wiki/Black_Network_Headquarters",
+        "lienCanonique": "Château-Zhentil, siège historique du Réseau Noir.",
+        "illustration": null
+      },
+      {
+        "factionId": 7,
+        "faction": "Voleurs de l'Ombre",
+        "nom": "Shadow House",
+        "source": "https://forgottenrealms.fandom.com/wiki/Shadow_Thieves",
+        "lienCanonique": "Shadow House, quartier général historique à Athkatla.",
+        "illustration": null
+      },
+      {
+        "factionId": 8,
+        "faction": "Masques de la Nuit",
+        "nom": "Port-Ponant",
+        "source": "https://forgottenrealms.fandom.com/wiki/Night_Masks",
+        "lienCanonique": "Port-Ponant (Westgate), ville dominée par les Masques de la Nuit.",
+        "illustration": null
+      },
+      {
+        "factionId": 9,
+        "faction": "Guilde de Xanathar",
+        "nom": "Port-Crâne",
+        "source": "https://forgottenrealms.fandom.com/wiki/Skullport",
+        "lienCanonique": "Port-Crâne, base de la guilde.",
+        "illustration": null
+      },
+      {
+        "factionId": 10,
+        "faction": "Rundeen",
+        "nom": "Tashluta",
+        "source": "https://forgottenrealms.fandom.com/wiki/Tashalar",
+        "lienCanonique": "Tashluta, capitale et centre des opérations du Rundeen.",
+        "illustration": null
+      },
+      {
+        "factionId": 11,
+        "faction": "Magiciens Rouges de Thay",
+        "nom": "Eltabbar",
+        "source": "https://www.dndbeyond.com/posts/2225-welcome-to-thay-a-travelers-guide-to-the-red",
+        "lienCanonique": "Eltabbar, capitale historique de Thay et centre politique des Magiciens Rouges.",
+        "illustration": null
+      },
+      {
+        "factionId": 12,
+        "faction": "Confrérie des Arcanes",
+        "nom": "Tour des Arcanes",
+        "source": "https://forgottenrealms.fandom.com/wiki/Host_Tower_of_the_Arcane",
+        "lienCanonique": "Tour des Arcanes (Host Tower of the Arcane), siège de la Confrérie à Luskan.",
+        "illustration": null
+      },
+      {
+        "factionId": 13,
+        "faction": "Rune Tordue",
+        "nom": "Calimport Muzad",
+        "source": "https://forgottenrealms.fandom.com/wiki/Calimport",
+        "lienCanonique": "Calimport Muzad, ville souterraine où la Rune Tordue a été fondée.",
+        "illustration": null
+      },
+      {
+        "factionId": 14,
+        "faction": "Culte du Dragon",
+        "nom": "Puits des Dragons",
+        "source": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Dragon",
+        "lienCanonique": "Puits des Dragons (Well of Dragons), citadelle du Culte.",
+        "illustration": null
+      },
+      {
+        "factionId": 15,
+        "faction": "Najara",
+        "nom": "Ss’khanaja",
+        "source": "https://www.realmshelps.net/faerun/serpents/najara.shtml",
+        "lienCanonique": "Ss’khanaja, capitale de Najara à l’époque d’Ebarnaje.",
+        "illustration": null
+      },
+      {
+        "factionId": 16,
+        "faction": "Maison Se'Sehen",
+        "nom": "Fosse des Vipères",
+        "source": "https://www.realmshelps.net/faerun/portals/serpent/black_jungle.shtml",
+        "lienCanonique": "Fosse des Vipères (Pit of Vipers), forteresse contrôlée par les Se’Sehen.",
+        "illustration": null
+      },
+      {
+        "factionId": 17,
+        "faction": "Maison Extaminos",
+        "nom": "Hlondeth",
+        "source": "https://forgottenrealms.fandom.com/wiki/House_Extaminos",
+        "lienCanonique": "Hlondeth, centre de pouvoir de la maison en 1372 CV.",
+        "illustration": null
+      },
+      {
+        "factionId": 18,
+        "faction": "Poing Enflammé",
+        "nom": "Roc de Dracosire",
+        "source": "https://forgottenrealms.fandom.com/wiki/Wyrm%27s_Rock",
+        "lienCanonique": "Roc de Dracosire (Wyrm’s Rock), forteresse du Poing Enflammé, attestée notamment à l’époque tardive.",
+        "illustration": null
+      },
+      {
+        "factionId": 19,
+        "faction": "Dragons Pourpres",
+        "nom": "Citadelle des Dragons Pourpres",
+        "source": "https://forgottenrealms.fandom.com/wiki/Purple_Dragons",
+        "lienCanonique": "Citadelle des Dragons Pourpres (Citadel of the Purple Dragons), à Suzail.",
+        "illustration": null
+      },
+      {
+        "factionId": 20,
+        "faction": "Bregan D'aerthe",
+        "nom": "Clawrift",
+        "source": "https://forgottenrealms.fandom.com/wiki/Clawrift",
+        "lienCanonique": "Quartier général secret du Bregan D’aerthe dans la faille de Menzoberranzan.",
+        "illustration": null
+      },
+      {
+        "factionId": 21,
+        "faction": "Maison Baenre",
+        "nom": "Qu’ellarz’orl",
+        "source": "https://forgottenrealms.fandom.com/wiki/House_Baenre",
+        "lienCanonique": "Qu’ellarz’orl, plateau de Menzoberranzan accueillant le domaine Baenre.",
+        "illustration": null
+      },
+      {
+        "factionId": 22,
+        "faction": "Clan Battlehammer",
+        "nom": "Castelmithral",
+        "source": "https://forgottenrealms.fandom.com/wiki/Mithral_Hall",
+        "lienCanonique": "Castelmithral, demeure du clan Battlehammer.",
+        "illustration": null
+      },
+      {
+        "factionId": 23,
+        "faction": "Tribu du Loup Gris",
+        "nom": "Raven Rock",
+        "source": "https://forgottenrealms.fandom.com/wiki/Raven_Rock",
+        "lienCanonique": "Tertre ancestral partagé par les Loups Gris et les Corbeaux Noirs.",
+        "illustration": null
+      },
+      {
+        "factionId": 24,
+        "faction": "Crocs-Boucliers",
+        "nom": "Plaines Étincelantes",
+        "source": "https://anyflip.com/ogyal/dzxa/basic/51-100",
+        "lienCanonique": "Plaines Étincelantes (Shining Plains), région d’une des trois bases semi-permanentes attestées par Champions of Valor p. 78 ; point précis non nommé.",
+        "illustration": null
+      },
+      {
+        "factionId": 25,
+        "faction": "Ono Kumi",
+        "nom": "Doi No Fugu",
+        "source": "https://forgottenrealms.fandom.com/wiki/Doi_No_Fugu",
+        "lienCanonique": "Auberge de Maeshi où le clan Ono Kumi intervient dans Night of the Seven Swords, pas son quartier général.",
+        "illustration": null
+      },
+      {
+        "factionId": 26,
+        "faction": "Confrérie de la Flamme Véritable",
+        "nom": "Krak al-Mazhar",
+        "source": "https://www.gameedu.eu/explore/forgotten-realms/location/krak-al-mazhar/",
+        "lienCanonique": "Krak al-Mazhar, base secrète de la Confrérie, décrite pour 1367 CV.",
+        "illustration": null
+      },
+      {
+        "factionId": 27,
+        "faction": "Les Éternels",
+        "nom": "Sarahin",
+        "source": "https://forgottenrealms.fandom.com/wiki/Sarahin",
+        "lienCanonique": "Forteresse des Éternels (Everlasting), dans les Terres Hantées.",
+        "illustration": null
+      },
+      {
+        "factionId": 28,
+        "faction": "Légion Dorée",
+        "nom": "Helmsport",
+        "source": "https://forgottenrealms.fandom.com/wiki/Helmsport",
+        "lienCanonique": "Fort colonial de la Légion Dorée en Maztica.",
+        "illustration": null
+      },
+      {
+        "factionId": 29,
+        "faction": "Main de Vipère",
+        "nom": "Nexal",
+        "source": "https://forgottenrealms.fandom.com/wiki/Viperhands",
+        "lienCanonique": "Nexal, foyer du culte de Zaltec et des Viperhands.",
+        "illustration": null
+      },
+      {
+        "factionId": 30,
+        "faction": "Flotte Impériale Elfique",
+        "nom": "Lionheart",
+        "source": "https://forgottenrealms.fandom.com/wiki/Elven_Imperial_Fleet",
+        "lienCanonique": "Lionheart, station spatiale secrète du commandement elfique.",
+        "illustration": null
+      },
+      {
+        "factionId": 31,
+        "faction": "Néogis",
+        "nom": "Journey’s Legg",
+        "source": "https://spelljammer.fandom.com/wiki/Journey%27s_Legg",
+        "lienCanonique": "Champ de bataille déjà validé, illustré, inchangé.",
+        "illustration": "arena-31-journeys-legg.webp"
+      }
+    ]
   }
 }
