@@ -501,3 +501,12 @@ Signalement joueur : aucun son au trajet après V0.10.36. Déploiement précéde
 
 ## 12 décembre 2026 — Validation utilisateur de l'introduction et du trajet
 Le joueur confirme « C'est bon ça marche. La suite ? » après V0.10.37 : lecture du MP3 de trajet Castelmithral → Mirabar fonctionnelle sur son téléphone. Les quatre narrations d'introduction avaient déjà été confirmées. Déploiement Pages de bb1b7c8eb179e0b800a505536596b121701db144 réussi. Préserver la cinématique et ses assets. Point de reprise : Acte I — Le commerce des ombres, Mirabar / Zhentarim, scénario validé dans docs/aventures/22-battlehammer-heritage-des-profondeurs.md. Préparer séparément les illustrations et les MP3, puis l'arène et le moteur de campagne ; proposition non encore validée de quatre tableaux avant combat et un après, texte source inchangé. Aucun changement de code ni d'assets dans ce commit documentaire.
+
+
+## 12 décembre 2026 — Acte I, tableau 01 : arrivée à Mirabar
+Le joueur choisit explicitement la variante sombre : deux phrases ajoutées après le premier passage sur les richesses de Mirabar, sans modifier le reste du scénario. Texte exact ajouté au scénario de référence :
+
+Sous le ciel pâle, les murailles de Mirabar se dressaient avec une sévérité presque hostile, comme si la cité elle-même jaugeait ceux qui s’approchaient de ses portes.
+Entre les chariots chargés de minerai, les visages fermés des gardes et l’ombre des entrepôts, tout semblait annoncer qu’ici la richesse s’achetait souvent au prix du silence.
+
+Direction artistique : panorama 16:9, Mirabar en 1369 CV, cité sur un tertre au nord du Mirar, murailles défensives concentriques à bases épaisses et inclinées, constructions de pierre et toits d’ardoise, forteresse centrale massive à dôme, mines et carrières avoisinantes, convois de minerai, gardes, premières neiges, atmosphère froide et inquiétante sans assombrir excessivement la lisibilité. Sources : Volo’s Guide to the North (AD&D 2e, chapitre Mirabar), The North: Guide to the Savage Frontier, Forgotten Realms Campaign Setting (3e) ; https://anyflip.com/cmjgl/bybl/basic/151-200 ; https://forgottenrealms.fandom.com/wiki/Mirabar. Composition et conditions lumineuses originales TORIL. Aucun personnage jouable imposé. Illustration à générer individuellement et soumettre à validation avant intégration ; code et assets existants intacts. Fichier audio prévu adventure-22-act01-01.mp3.

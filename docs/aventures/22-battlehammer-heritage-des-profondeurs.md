@@ -38,6 +38,9 @@ Les premières neiges recouvraient les contreforts de l'Épine dorsale du Monde 
 
 La cité minière prospérait sur les richesses arrachées aux montagnes. Ses entrepôts regorgeaient de pierres précieuses, de minerais et de lingots destinés aux grandes cités de la Côte des Épées.
 
+Sous le ciel pâle, les murailles de Mirabar se dressaient avec une sévérité presque hostile, comme si la cité elle-même jaugeait ceux qui s’approchaient de ses portes.
+Entre les chariots chargés de minerai, les visages fermés des gardes et l’ombre des entrepôts, tout semblait annoncer qu’ici la richesse s’achetait souvent au prix du silence.
+
 Pourtant, depuis la renaissance de Castelmithral, une inquiétude grandissait parmi certains de ses négociants. Le retour du mithral sur les marchés menaçait des fortunes que l'on croyait éternelles.
 
 Le Zhentarim avait su reconnaître cette faiblesse.
