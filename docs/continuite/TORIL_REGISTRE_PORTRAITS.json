@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "version": "0.10.5",
   "commitVerifie": "df329344ed2f60ef031b3936b5f821de47b6187e",
   "total": 314,
@@ -2606,22 +2606,32 @@
       "nom": "Dagnabbit",
       "faction": "Clan Battlehammer",
       "rarete": "Rare",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "validation": "Utilisateur, 2026-12-11, série portraits Battlehammer",
+      "integration": "En attente du lot ; original dans la conversation, aucun fichier de jeu ajouté.",
+      "affichageTelephoneConfirme": null,
+      "originalFileId": "file_000000008ec88210bd7245f5eccaeaa1",
+      "generationId": "aad25a9c-97d6-41b4-99f4-16d586e80ba7",
+      "descriptionValidee": "Dagnabbit sur le parapet de Shallows, casque à une corne, hache, village en feu.",
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "fichierCible": "portrait-22-02.webp"
     },
     {
       "id": "22-03",
       "nom": "Banak Brawnanvil",
       "faction": "Clan Battlehammer",
       "rarete": "Épique",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "validation": "Utilisateur, 2026-12-11, série portraits Battlehammer",
+      "integration": "En attente du lot ; original dans la conversation, aucun fichier de jeu ajouté.",
+      "affichageTelephoneConfirme": null,
+      "originalFileId": "file_000000006c60821084d6c2630ae60122",
+      "generationId": "89cf21e1-d9a4-45c0-8db6-13e46fbe3a4c",
+      "descriptionValidee": "Banak avant sa paralysie, debout devant une carte tactique en métal, marteau, décor de Castelmithral, version sans bannière.",
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "fichierCible": "portrait-22-03.webp"
     },
     {
       "id": "22-04",
