@@ -4,7 +4,7 @@ Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://p
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
 ## État
-314 cartes, 31 factions et un indépendant ; 41 portraits intégrés, 0 validés en attente, 273 autres à créer ou vérifier.
+314 cartes, 31 factions et un indépendant ; 41 portraits intégrés, 3 validés en attente, 270 autres à créer ou vérifier.
 
 ## Références
 - `TORIL_REGISTRE_PERSONNAGES.json` : registre 312 ; `jeu_v070` est historique ; les entrées de version ultérieures et le catalogue vivant `index.html` font foi pour les changements récents.
@@ -361,3 +361,6 @@ Validation utilisateur à 08 h 45 (heure de Paris), suivie de « Installons la �
 
 ## 11 décembre 2026 — Point de reprise parallèle : portraits Battlehammer
 Dagnabbit 22-02 et Banak 22-03 (sans bannière) validés, identifiants originaux dans le registre portraits ; Bruenor historique conservé. 3/10 portraits validés, 1 intégré. Prochain : Thibbledorf Pwent 22-04, puis les six autres en ordre d’identifiant. Corriger la filiation de Dagnabbit (Dagna Waybeard) lors de l’intégration ; aucun changement de mécanique. La campagne narrative conserve son point de reprise indépendant.
+
+## 11 décembre 2026 — Point de reprise portraits Battlehammer : Pwent validé
+4/10 : Bruenor intégré ; Dagnabbit 22-02, Banak 22-03 et Thibbledorf Pwent 22-04 validés en attente d’intégration. Original Pwent archivé en bibliothèque, références exactes dans le registre portraits et le journal. Prochain portrait : Catti-brie 22-05 (4/9 du lot), puis 22-06 à 22-10. Aucun portrait à régénérer, aucune modification du jeu ; le point de reprise de la campagne narrative reste indépendant.
