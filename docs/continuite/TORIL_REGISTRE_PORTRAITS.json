@@ -2767,11 +2767,18 @@
       "nom": "Gandalug Battlehammer",
       "faction": "Clan Battlehammer",
       "rarete": "Légendaire",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "validation": "Utilisateur, 11 décembre 2026 : « Validé »",
+      "integration": "Original identifié et vérifié dans la conversation ; conversion et intégration à réaliser.",
+      "affichageTelephoneConfirme": null,
+      "descriptionValidee": "La pierre se souvient : Gandalug âgé, barbe grise et cuivrée, couronne à la main, touche une marque de tailleur de pierre dans Castelmithral, marteau au sol, émotion visible ; scène originale TORIL.",
+      "dimensionsOriginal": "1016 × 1548",
+      "formatCible": "WebP 504 × 768 qualité 90",
+      "fichierCible": "portrait-22-09.webp",
+      "generationId": "7e8b4178-8182-44f3-85f4-23872c9e16ac",
+      "originalFileId": "file_000000000d508210a807cd2bc870d1f8",
+      "originalSHA256": "b6a829405a560fb0e89630fd4c96144995443cec4f33f6b9278f45838d223044"
     },
     {
       "id": "22-10",
