@@ -1,5 +1,5 @@
 {
-  "status": "Plafonds de design TORIL inspirés de BG2 et des ajustements de D&D 3.5, pas des blocs officiels. Les humains, y compris les Élus et personnages épiques, ne dépassent jamais 18. Pour les morts-vivants CON représente la cohésion surnaturelle. Les races non confirmées sont limitées comme des humains par prudence.",
+  "status": "Plafonds de design TORIL pour les profils sans bloc officiel. 18 est la référence exceptionnelle humaine naturelle, non un maximum absolu des PNJ. Les blocs officiels documentés priment sur les plafonds de design. Les morts-vivants utilisent une cohésion surnaturelle pour les PV; races non confirmées limitées comme humains par prudence.",
   "references": [
     "https://gibberlings3.github.io/iesdp/files/2da/2da_tob/abracerq.htm",
     "https://www.gamebanshee.com/baldursgateii/races.php",
@@ -1581,6 +1581,25 @@
         21,
         21
       ]
+    }
+  },
+  "officialOverrides": {
+    "01-01": {
+      "stats": [
+        13,
+        18,
+        24,
+        24,
+        18,
+        17
+      ],
+      "source": {
+        "title": "Forgotten Realms Campaign Setting",
+        "edition": "D&D 3e",
+        "year": 2001,
+        "url": "https://www.realmshelps.net/npc/elminster.shtml",
+        "note": "Bloc officiel : Élu de Mystra, Constitution et Intelligence renforcées."
+      }
     }
   }
 }
