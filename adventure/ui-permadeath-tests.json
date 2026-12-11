@@ -1,0 +1,20 @@
+{
+  "method": "Mock DOM, localStorage and timer; UI logic tested, not visual browser",
+  "passed": [
+    "Eligible faction",
+    "Four allies and enemies",
+    "No automatically chosen ally",
+    "Any chosen ally and target",
+    "Player strike and AI turn",
+    "AI can choose and turn returns",
+    "Same attacker remains available",
+    "Dead recorded",
+    "Survivor count shown",
+    "No resurrection at next act",
+    "Original company locked",
+    "Fallen shown in chronicle",
+    "Save resumes with death persistent",
+    "Less than four blocked",
+    "Dead attackers rejected by engine"
+  ]
+}
