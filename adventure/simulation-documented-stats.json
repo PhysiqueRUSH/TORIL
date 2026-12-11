@@ -1,0 +1,97 @@
+{
+  "seed": 20261211,
+  "method": "60 fixed random groups and 10 elite repetitions per difficulty and campaign; deterministic combat seeds; AI level 4 for player",
+  "total": 3948,
+  "report": {
+    "1": {
+      "novice": {
+        "randomWins": 51,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 341
+      },
+      "normal": {
+        "randomWins": 40,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 328
+      },
+      "hard": {
+        "randomWins": 36,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 322
+      },
+      "legend": {
+        "randomWins": 36,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 321
+      }
+    },
+    "15": {
+      "novice": {
+        "randomWins": 59,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 350
+      },
+      "normal": {
+        "randomWins": 48,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 344
+      },
+      "hard": {
+        "randomWins": 46,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 341
+      },
+      "legend": {
+        "randomWins": 25,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 302
+      }
+    },
+    "22": {
+      "novice": {
+        "randomWins": 60,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 350
+      },
+      "normal": {
+        "randomWins": 49,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 347
+      },
+      "hard": {
+        "randomWins": 49,
+        "randomN": 60,
+        "eliteWins": 10,
+        "eliteN": 10,
+        "battles": 346
+      },
+      "legend": {
+        "randomWins": 5,
+        "randomN": 60,
+        "eliteWins": 3,
+        "eliteN": 10,
+        "battles": 256
+      }
+    }
+  }
+}
