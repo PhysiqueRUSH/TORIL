@@ -18,13 +18,13 @@ export const profiles={
     "price": 80000,
     "talent": "Maîtrise de la Trame",
     "portrait": "elminster.webp",
-    "review": "caractéristiques officielles vérifiées — D&D 3e",
+    "review": "bloc publié documenté — D&D 3e",
     "statSource": {
       "title": "Forgotten Realms Campaign Setting",
       "edition": "D&D 3e",
       "year": 2001,
       "url": "https://www.realmshelps.net/npc/elminster.shtml",
-      "note": "Bloc officiel : Élu de Mystra, Constitution et Intelligence renforcées."
+      "note": "Élu de Mystra et maître de la Trame; valeurs publiées, confirmées par le joueur."
     }
   },
   "01-02": {
@@ -34,18 +34,25 @@ export const profiles={
     "race": "Élue humaine",
     "affinity": "mixte",
     "stats": [
-      14,
-      16,
+      18,
+      18,
+      26,
       15,
       16,
-      17,
       18
     ],
     "rarity": "Légendaire",
     "price": 16900,
     "talent": "Chant de la liberté",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "bloc publié documenté — D&D 3e",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://studylib.net/doc/25910329/forgotten-realms-campaign-setting",
+      "note": "Élue de Mystra, bonus de Constitution de +10; p. 139–140."
+    }
   },
   "01-03": {
     "id": "01-03",
@@ -54,18 +61,25 @@ export const profiles={
     "race": "Élue humaine",
     "affinity": "physique",
     "stats": [
+      17,
       16,
+      25,
       18,
-      16,
-      12,
-      16,
-      13
+      17,
+      16
     ],
     "rarity": "Légendaire",
     "price": 17100,
     "talent": "Flèche de la protectrice",
     "portrait": "portrait-01-03.webp",
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "bloc publié documenté — AD&D 2e",
+    "statSource": {
+      "title": "Heroes' Lorebook",
+      "edition": "AD&D 2e",
+      "year": 1996,
+      "url": "https://dokumen.pub/heroes-lorebook-0786904127-9780786904129.html",
+      "note": "Bloc AD&D 2e, p. 40; Constitution surnaturelle 25 (13 entre parenthèses). Référence temporaire faute de bloc 3e complet confirmé."
+    }
   },
   "01-04": {
     "id": "01-04",
@@ -74,18 +88,25 @@ export const profiles={
     "race": "Élue humaine",
     "affinity": "arcane",
     "stats": [
-      8,
-      14,
-      12,
-      18,
+      11,
+      16,
+      23,
+      20,
       17,
-      18
+      17
     ],
     "rarity": "Légendaire",
     "price": 15400,
     "talent": "Diplomatie de Lunargent",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "bloc publié documenté — D&D 3e",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://mail.realmshelps.net/npc/alustriel.shtml",
+      "note": "Élue de Mystra; Constitution renforcée et maîtrise de la magie."
+    }
   },
   "01-05": {
     "id": "01-05",
@@ -654,18 +675,25 @@ export const profiles={
     "race": "Humain épique",
     "affinity": "arcane",
     "stats": [
-      13,
-      12,
+      14,
       16,
-      15,
-      18,
-      18
+      16,
+      14,
+      21,
+      24
     ],
     "rarity": "Mythique",
     "price": 48500,
     "talent": "Anathème de Baine",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "bloc publié documenté — D&D 3e",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://www.realmshelps.net/npc/fzoul.shtml",
+      "note": "Élu de Baine; sagesse et charisme surnaturellement renforcés."
+    }
   },
   "06-02": {
     "id": "06-02",
@@ -674,18 +702,25 @@ export const profiles={
     "race": "Humain épique",
     "affinity": "arcane",
     "stats": [
-      8,
-      14,
-      14,
-      18,
+      10,
       16,
-      17
+      18,
+      23,
+      16,
+      19
     ],
     "rarity": "Légendaire",
     "price": 16600,
     "talent": "Éveil du clone",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "bloc publié documenté — D&D 3e",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://realmshelps.net/npc/manshoon.shtml",
+      "note": "Archimage, intelligence renforcée et expérience épique."
+    }
   },
   "06-03": {
     "id": "06-03",
@@ -695,37 +730,51 @@ export const profiles={
     "affinity": "arcane",
     "stats": [
       9,
-      13,
-      14,
+      15,
+      10,
+      20,
       18,
-      17,
-      16
+      18
     ],
     "rarity": "Légendaire",
     "price": 16600,
     "talent": "Retraite de Château-Zhentil",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "bloc publié documenté — D&D 3e",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://www.realmshelps.net/npc/sememmon.shtml",
+      "note": "Magicien expérimenté; le bloc indique aussi des souhaits ayant renforcé sagesse et charisme."
+    }
   },
   "06-04": {
     "id": "06-04",
     "faction": 6,
     "name": "Ashemmi",
-    "race": "Humain",
+    "race": "Elfe",
     "affinity": "arcane",
     "stats": [
-      8,
+      10,
+      17,
       12,
-      11,
-      16,
-      13,
-      13
+      17,
+      12,
+      15
     ],
     "rarity": "Rare",
     "price": 2050,
     "talent": "Contre-sort marchand",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés"
+    "review": "bloc publié documenté — D&D 3e",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://www.realmshelps.net/npc/ashemmi.shtml",
+      "note": "Le bloc reproduit précise elfe lunaire, magicienne 11. Le FRCS confirme sa race et sa classe."
+    }
   },
   "06-05": {
     "id": "06-05",
@@ -4173,19 +4222,31 @@ export const profiles={
     "race": "Drow épique",
     "affinity": "arcane",
     "stats": [
-      8,
-      17,
-      15,
+      9,
       20,
-      17,
-      17
+      18,
+      30,
+      20,
+      14
     ],
     "rarity": "Légendaire",
     "price": 16000,
     "talent": "Archimage de Menzoberranzan",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés",
-    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise"
+    "review": "bloc publié documenté — D&D 3e",
+    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise",
+    "statSource": {
+      "title": "Dragon #302 — War of the Spider Queen",
+      "edition": "D&D 3e",
+      "year": 2002,
+      "url": "https://www.realmshelps.net/npc/gromph_baenre.shtml",
+      "note": "Bloc équipé publié. Gants DEX +4, brassards CON +6, bandeau INT +6 déjà compris; ne pas les cumuler une seconde fois dans TORIL.",
+      "includedEquipmentBonuses": {
+        "DEX": 4,
+        "CON": 6,
+        "INT": 6
+      }
+    }
   },
   "21-03": {
     "id": "21-03",
@@ -4194,19 +4255,30 @@ export const profiles={
     "race": "Drow épique",
     "affinity": "arcane",
     "stats": [
-      11,
-      17,
-      16,
-      17,
+      20,
       18,
+      16,
+      16,
+      26,
       19
     ],
     "rarity": "Légendaire",
     "price": 16500,
     "talent": "Faveur de Quenthel",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés",
-    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise"
+    "review": "bloc publié documenté — D&D 3e",
+    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise",
+    "statSource": {
+      "title": "Dragon #302 — War of the Spider Queen",
+      "edition": "D&D 3e",
+      "year": 2002,
+      "url": "https://www.realmshelps.net/npc/quenthel_baenre.shtml",
+      "note": "Bloc équipé publié; les objets du bloc ne doivent pas être appliqués une seconde fois. L'anneau Arach-Tinilith apporte CON +6 et CHA +2.",
+      "includedEquipmentBonuses": {
+        "CON": 6,
+        "CHA": 2
+      }
+    }
   },
   "21-04": {
     "id": "21-04",
@@ -4215,19 +4287,30 @@ export const profiles={
     "race": "Draegloth",
     "affinity": "physique",
     "stats": [
-      23,
-      14,
-      20,
-      8,
-      10,
+      32,
+      24,
+      22,
+      12,
+      13,
       9
     ],
     "rarity": "Épique",
     "price": 5950,
     "talent": "Fureur du draegloth",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés",
-    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise"
+    "review": "bloc publié documenté — D&D 3e",
+    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise",
+    "statSource": {
+      "title": "Dragon #302 — War of the Spider Queen",
+      "edition": "D&D 3e",
+      "year": 2002,
+      "url": "https://www.realmshelps.net/npc/jeggred.shtml",
+      "note": "Bloc équipé hors rage; ceinture de puissance FOR +4, DEX +4 comprise. Ne pas cumuler avec un second bonus identique.",
+      "includedEquipmentBonuses": {
+        "FOR": 4,
+        "DEX": 4
+      }
+    }
   },
   "21-05": {
     "id": "21-05",
@@ -4363,18 +4446,25 @@ export const profiles={
     "affinity": "physique",
     "stats": [
       18,
+      10,
+      22,
+      15,
       13,
-      19,
-      13,
-      16,
-      16
+      13
     ],
     "rarity": "Mythique",
     "price": 53000,
     "talent": "Hache de Castelmithral",
     "portrait": "bruenor-battlehammer.webp",
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés",
-    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise"
+    "review": "bloc publié documenté — D&D 3e",
+    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise",
+    "statSource": {
+      "title": "Silver Marches",
+      "edition": "D&D 3e",
+      "year": 2002,
+      "url": "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Silver%20Marches.pdf#page=78",
+      "note": "Bloc p. 77; guerrier nain d'écu, CON exceptionnelle. Gantelets de puissance d'ogre présents dans l'équipement publié; ne pas cumuler sans vérification."
+    }
   },
   "22-02": {
     "id": "22-02",
@@ -4467,19 +4557,26 @@ export const profiles={
     "race": "Humain épique",
     "affinity": "physique",
     "stats": [
-      18,
-      14,
+      19,
+      15,
       17,
-      8,
       13,
-      14
+      12,
+      13
     ],
     "rarity": "Légendaire",
     "price": 15500,
     "talent": "Aegis-fang",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés",
-    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise"
+    "review": "bloc publié documenté — D&D 3e",
+    "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise",
+    "statSource": {
+      "title": "Silver Marches",
+      "edition": "D&D 3e",
+      "year": 2002,
+      "url": "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Silver%20Marches.pdf#page=97",
+      "note": "Bloc p. 96; FOR 19 hors rage. FOR 23 et CON 21 pendant la rage, non intégrées au permanent."
+    }
   },
   "22-07": {
     "id": "22-07",
@@ -6525,20 +6622,27 @@ export const profiles={
     "race": "Drow épique",
     "affinity": "physique",
     "stats": [
-      14,
-      20,
-      16,
       13,
-      16,
-      15
+      20,
+      15,
+      17,
+      17,
+      14
     ],
     "rarity": "Mythique",
     "price": null,
     "talent": "Lames jumelles",
     "portrait": null,
-    "review": "revu individuellement v2 — adaptation TORIL, lore et race à confirmer si non documentés",
+    "review": "bloc publié documenté — D&D 3e",
     "raceStatus": "drow confirmé par le catalogue",
-    "eligibility": "hors campagne de faction"
+    "eligibility": "hors campagne de faction",
+    "statSource": {
+      "title": "Forgotten Realms Campaign Setting",
+      "edition": "D&D 3e",
+      "year": 2001,
+      "url": "https://www.realmshelps.net/npc/drizzt.shtml",
+      "note": "Valeurs hors rage; rage temporaire FOR 17 et CON 19 non incorporée aux valeurs permanentes."
+    }
   }
 };
 export const campaign={
