@@ -28147,7 +28147,18 @@
         "noteArt": "Arche naturelle interprétée, herbes étincelantes, aucun centaure ni bâtiment. Ne pas régénérer.",
         "integrationCodeVersion": "0.10.12",
         "gitBlobSHA": "447a0d608c254029a130237788328d75b9b36680",
-        "versionPresentation": "0.10.13"
+        "versionPresentation": "0.10.13",
+        "musique": {
+          "titre": "Charge of the Fangshields",
+          "fichier": "Charge of the Fangshields.mp3",
+          "versionIntegration": "0.10.18",
+          "dureeSecondes": 173.976,
+          "octets": 3743719,
+          "sha256": "c47ac19a87ab1fdab6fba332e03a5afb5a7f75960a55b27721ae00d45da71732",
+          "gitBlobSHA": "1ce3ed9071bc4e5f079cb9ffe1e453f2ae510b57",
+          "statut": "Fichier fourni par le joueur et présent dans main, code intégré ; écoute Android à confirmer",
+          "lecture": "Boucle sur champ 24 en solo et duel amical, option globale persistante, activée par défaut ; volume HTML audio 50 % si pris en charge."
+        }
       },
       {
         "factionId": 25,
