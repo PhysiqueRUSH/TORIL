@@ -6510,6 +6510,28 @@ export const profiles={
     "portrait": "portrait-31-10.webp",
     "review": "provisoire",
     "raceStatus": "inférée du catalogue ou connue, vérification individuelle requise"
+  },
+  "00-01": {
+    "id": "00-01",
+    "faction": 0,
+    "name": "Drizzt Do'Urden",
+    "race": "Drow épique",
+    "affinity": "physique",
+    "stats": [
+      17,
+      25,
+      22,
+      17,
+      21,
+      19
+    ],
+    "rarity": "Mythique",
+    "price": null,
+    "talent": "Lames jumelles",
+    "portrait": null,
+    "review": "provisoire",
+    "raceStatus": "drow confirmé par le catalogue",
+    "eligibility": "hors campagne de faction"
   }
 };
 export const campaign={
@@ -7104,3 +7126,121 @@ export const sources=[
   "https://www.d20srd.org/srd/monsters/intro.htm",
   "https://baldursgate.fandom.com/wiki/Ability_Scores"
 ];
+export const campaigns={
+  "1": {
+    "faction": 1,
+    "title": "La Harpe sans cordes",
+    "start": "Berdusk — Twilight Hall",
+    "mapType": "schéma de progression, non cartographique",
+    "prologue": "À Twilight Hall, les cloches de Déneïr ont cessé de sonner. Dans la salle des archives, une novice découvre cinq lettres portant toutes la signature d’un agent qui n’est jamais revenu des Collines du Serpent. Ces lettres sont des copies exactes de messages que les Ménestrels n’ont pas encore envoyés. Leurs destinataires — passeurs, guérisseurs et refuges clandestins — disparaissent l’un après l’autre. Quelqu’un déchiffre un ancien réseau de communication anaurien et s’en sert pour anticiper les déplacements des agents. Quatre compagnons quittent Berdusk. Ils ne savent pas encore si leur ennemi lit l’avenir ou fabrique les événements qui lui ressemblent.",
+    "acts": [
+      {
+        "enemy": 6,
+        "place": "Fort-Ténèbres",
+        "region": "Collines Lointaines",
+        "title": "Les lettres de cendre",
+        "story": "Sur la route des caravanes, un messager agonisant remet à la compagnie une plaque de cuivre dont les encoches reproduisent celles des lettres. Au pied de Fort-Ténèbres, un relais du Réseau Noir contrôle le trafic des courriers. Les agents zhents ont intercepté une livraison et vendent les itinéraires des réfugiés à des acheteurs inconnus. La compagnie doit prendre le registre avant que ses gardiens ne le brûlent.",
+        "after": "Dans les cendres subsiste une empreinte de serpent. Le registre ne désigne pas un acheteur, mais un passage vers une tombe anaurienne."
+      },
+      {
+        "enemy": 15,
+        "place": "Collines du Serpent",
+        "region": "Najara",
+        "title": "Le prix d’un passage",
+        "story": "Au bord des marécages, les eaux se retirent d’une tombe anaurienne. Des sentinelles de Najara protègent ses seuils, car leur cour a compris que le réseau peut révéler l’accès à ses sanctuaires. L’émissaire refuse de laisser repartir les intrus avec la plaque. Il faut briser le blocus, sans déclarer la guerre à tout le royaume.",
+        "after": "L’inscription restaurée indique un ancien point d’ancrage elfique aux abords d’Evereska. La plaque ne lit pas l’avenir : elle transmet des messages d’un sanctuaire à un autre."
+      },
+      {
+        "enemy": 3,
+        "place": "Abords d’Evereska",
+        "region": "Val secret elfique",
+        "title": "Les noms interdits",
+        "story": "Une cellule de l’Eldreth Veluuthra a saisi le relais et le détourne pour traquer les voyageurs non elfes. Les autorités d’Evereska n’ont pas autorisé ces violences. Les fanatiques prétendent que les refuges des Ménestrels menacent les anciennes terres elfiques. Dans une clairière de pierres gravées, ils s’apprêtent à effacer les véritables itinéraires et à condamner plusieurs familles à l’errance.",
+        "after": "Un enfant sauvé de la clairière apporte la dernière lettre. Elle mentionne une lentille noire venue d’Anauroch, capable de falsifier les messages du réseau."
+      },
+      {
+        "enemy": 5,
+        "place": "Anauroch — avant-poste de Shade",
+        "region": "Grand Désert",
+        "title": "Le ciel sans soleil",
+        "story": "Le sable devient froid avant même le crépuscule. Des ouvriers shadovars démontent un ancien observatoire néthérisse pour en emporter les lentilles. Ils ne sont pas les auteurs de toutes les disparitions, mais leur travail a livré à un intermédiaire le moyen de réécrire les messages. La compagnie s’introduit dans la cour de l’observatoire pour détruire la lentille maîtresse avant son départ vers Thultanthar.",
+        "after": "Sous la lentille gît une écaille gravée d’une prophétie de dragons morts. Les courriers falsifiés convergent tous vers le Puits des Dragons."
+      },
+      {
+        "enemy": 14,
+        "place": "Puits des Dragons",
+        "region": "Montagnes du Couchant",
+        "title": "La dernière note",
+        "story": "Les lettres n’annonçaient pas la mort des refuges : elles la préparaient. Un cercle du Culte du Dragon utilise les faux messages pour attirer les protecteurs des routes vers une chambre rituelle et isoler les communautés qu’ils défendent. Au bord de l’ancien volcan, la compagnie doit faire taire le cercle avant que le dernier signal ne condamne les témoins. Le combat ne décide pas du sort de tous les Royaumes, mais de celui de centaines de personnes oubliées.",
+        "after": "Le dernier signal s’éteint. La compagnie récupère les vrais itinéraires et les confie aux agents des Ménestrels."
+      }
+    ],
+    "epilogue": "À Berdusk, les cloches sonnent de nouveau. Les Ménestrels détruisent les copies du réseau et confient les nouveaux itinéraires à des messagers de confiance. Les noms des disparus sont inscrits dans un registre sans titre. La compagnie n’a conquis ni trône ni territoire ; elle a rendu aux voyageurs la possibilité de rentrer chez eux. Dans les tavernes, une mélodie sans paroles rappelle désormais les cinq étapes du périple."
+  },
+  "15": {
+    "faction": 15,
+    "title": "Le royaume aux deux couronnes",
+    "start": "Ss’khanaja — la fosse aux serpents",
+    "mapType": "itinéraire schématique, portails explicités",
+    "era": "1372 CV — cadre narratif ; distribution de cartes transhistorique",
+    "prologue": "La première chose que l'on entendit fut le bruit d'une couronne tombant sur la pierre. Au plus profond de Ss’khanaja, devant le trône d'Ebarnaje, un messager ophidien s'effondra. Ses écailles avaient pris la couleur du lait et les mots qu'il prononça semblaient appartenir à deux voix. « Le Serpent est revenu. Le roi doit se soumettre. » Depuis plusieurs lunes, les prêtres du sud annonçaient l'apparition à Hlondeth d'une créature qu'ils vénéraient comme Sseth réincarné. Des envoyés réclamaient désormais aux sanctuaires de Najara la reconnaissance de cette autorité. Pour les nagas, dont la cour avait survécu à tant de siècles de rivalités, l'enjeu était immense : reconnaître une souveraineté religieuse extérieure revenait à remettre les tunnels, les portails et les vassaux du royaume entre les mains d'étrangers. Une compagnie de quatre serviteurs de Najara reçut une mission discrète. Il ne fallait ni assassiner un dieu ni proclamer un schisme. Il fallait savoir qui prélevait les tributs au nom du Serpent, et pourquoi des œufs consacrés disparaissaient en même temps que les premiers récalcitrants.",
+    "acts": [
+      {
+        "enemy": 1,
+        "place": "Serpent’s Cowl — domaine de Heartwing",
+        "region": "Forêt des Wyrms, Contrées du Mitan occidentales",
+        "title": "La terre qui ne nous appartient plus",
+        "travel": "Par les tunnels de Najara puis les chemins du bord occidental de la Forêt des Wyrms.",
+        "story": "À la lisière des grands séquoias, les compagnons trouvent le chariot de l'émissaire abandonné dans la boue. Les traces ne se dirigent pas vers le sud : elles conduisent au domaine de Heartwing, où des agents des Ménestrels ont recueilli des familles humaines et serpentines fuyant les exigences des nouveaux prêtres. Un témoin possède une bague prélevée sur le corps d'un collecteur de tribut. Lorsque les représentants de Najara réclament le témoin et son bien, les Ménestrels s'y opposent, craignant qu'une cour aussi dangereuse que les fanatiques ne le fasse taire. Les négociations échouent lorsqu'un réfugié reconnaît les insignes du royaume. La compagnie doit l'emporter sur les gardiens sans assimiler toute la population de surface à un ennemi.",
+        "after": "Dans la bague se trouve un message de livraison destiné à la demeure d'un négociant de Port-Crâne. Le témoin, laissé libre, révèle que les œufs sont transportés comme garantie d'un pacte politique. Les compagnons remontent vers le Grand Serpent Pétrifié."
+      },
+      {
+        "enemy": 9,
+        "place": "Port-Crâne — quartier des marchands",
+        "region": "Montprofond, sous Eauprofonde",
+        "title": "Les enfants de la pierre",
+        "travel": "Grand Serpent Pétrifié : portail du crâne activé par un serpent vivant, puis traversée des souterrains de Port-Crâne.",
+        "story": "La lumière verdâtre des lanternes de Port-Crâne révèle des cages de bois mouillé, des quais enfouis sous la montagne et les comptoirs où tout se négocie, jusqu'aux noms des esclaves. Des agents de la guilde de Xanathar ont intercepté une livraison que les yuan-ti de la cité destinaient à leurs alliés. Les caisses renferment des œufs et les sceaux de quatre sanctuaires du nord. La guilde ne connaît pas la portée religieuse de ces objets, mais elle connaît leur valeur pour les émissaires du sud. Elle exige le droit de passage permanent dans les routes secrètes de Najara en échange de leur restitution. Pour la compagnie, un tel prix signifierait livrer les profondeurs du royaume à un tyrannœil. Le marché se transforme en affrontement entre les gardiens de l'entrepôt.",
+        "after": "Les œufs sont confiés à un gardien local sûr. Dans les registres de livraison, le nom de la Fosse des Vipères revient sans cesse. Le réseau yuan-ti du Serpent sinueux permet de rejoindre les Jungles Noires."
+      },
+      {
+        "enemy": 16,
+        "place": "Fosse des Vipères",
+        "region": "Jungles Noires, péninsule de Chult",
+        "title": "Les œufs de l'empire",
+        "travel": "Portails du Serpent sinueux, jusqu'au temple des Jungles Noires.",
+        "story": "L'air brûlant de la jungle semble presque solide après les souterrains humides de Port-Crâne. Sous le sanctuaire de Sseth, les couloirs descendent jusqu'aux salles où des gardiens veillent sur les œufs de leur peuple. La compagnie y découvre une assemblée de prêtres de Se’Sehen convaincus que les lignées du nord doivent être confiées à la nouvelle autorité de la Sibylle. Ils ne souhaitent pas détruire Najara : ils veulent l'intégrer à un empire serpentin, et considèrent le refus d'Ebarnaje comme une insulte au dieu. Un jeune prêtre révèle en secret que des familles ont déjà perdu leurs descendants faute d'avoir juré allégeance. L'ordre est donné d'enfermer les envoyés du roi jusqu'à leur soumission. Le conflit devient une lutte pour le droit de repartir et de porter la vérité devant Hlondeth.",
+        "after": "Une partie des gardiens se retire. Les envoyés obtiennent la preuve que les tributs ont été détournés vers Hlondeth et emportent la liste des familles concernées. Ils empruntent le portail du temple vers le bief de Vilhon."
+      },
+      {
+        "enemy": 17,
+        "place": "Hlondeth — temple de Sseth",
+        "region": "Bief de Vilhon",
+        "title": "Sous le regard de la Sibylle",
+        "travel": "Portail du temple de la Fosse des Vipères vers le temple de Hlondeth.",
+        "story": "Sur les avenues de Hlondeth, les motifs ophidiens ornent les palais tandis que les commerçants discutent du prix du blé et des navires. Derrière cette apparente prospérité, les partisans de la Sibylle cherchent à transformer une ferveur religieuse en autorité politique. Des dignitaires proches des Extaminos refusent de livrer des documents qui pourraient embarrasser la cour, laquelle doit encore définir sa position envers la nouvelle figure sacrée. L'un d'eux propose de rendre les familles à Najara à condition que le royaume cède ses passages. Mais les documents montrent aussi qu'un cercle étranger a acheté la description du réseau des portails anauriens. Des hommes d'armes barrent l'accès aux archives. La compagnie doit s'emparer des preuves avant que la situation ne déclenche une guerre que ni Hlondeth ni Najara n'ont officiellement déclarée.",
+        "after": "Les écrits ne prouvent pas que la Sibylle soit une imposture. Ils révèlent cependant qu'un intermédiaire du Culte du Dragon a financé les enlèvements afin d'obtenir l'accès à une crypte au nord. Le passage de retour vers les Collines du Serpent se trouve près de Surkh."
+      },
+      {
+        "enemy": 14,
+        "place": "Donjon des Épées — tombe de Thausimbel Thardresk",
+        "region": "Collines du Serpent, Najara",
+        "title": "Le trône sans héritier",
+        "travel": "Hlondeth → environs de Surkh → portail vers le Grand Serpent Pétrifié ; réseau de Najara et passage d’Ithkyxan vers le Donjon des Épées.",
+        "story": "La dernière épreuve se déroule non dans une capitale étrangère, mais sous la terre même que les compagnons ont juré de défendre. Dans les cryptes du Donjon des Épées, les cultistes ont assemblé des descriptions volées des passages, des noms de gardiens et des relevés des sanctuaires. Leur projet est d'utiliser les accès souterrains afin de faire circuler des reliques draconiques à l'insu des nagas et de frapper les ennemis du Culte depuis des lieux réputés inaccessibles. Le tribut des familles serpentines n'était qu'un moyen d'obtenir ces secrets pendant que les factions se querellaient. Les compagnons avancent entre les tombeaux et les lames suspendues, jusqu'à la salle où les cultistes tentent d'achever leur relevé. La bataille doit être gagnée avant que leurs cartes ne quittent la crypte.",
+        "after": "Les cartes sont détruites. Les otages encore détenus sont libérés et les passages compromis sont placés sous surveillance. La compagnie ramène les preuves au trône de Najara."
+      }
+    ],
+    "epilogue": "À Ss’khanaja, aucun dieu ne fut déclaré vaincu. Le roi reçut les familles, entendit les rapports et refusa que l'allégeance de son royaume fût imposée par la peur ou des tributs extorqués. Les prêtres favorables à la Sibylle gardèrent leurs croyances ; les passages, eux, demeurèrent sous l'autorité de Najara. Dans les salles du Grand Serpent Pétrifié, les artisans replacèrent sur leurs étagères les sceaux des sanctuaires. Sur les portes du Donjon des Épées, de nouvelles marques furent gravées, non pour annoncer une conquête, mais pour rappeler qu'un royaume peut être menacé autant par les promesses des alliés que par les armes des ennemis. La compagnie avait sauvé l'indépendance du royaume, sans prétendre avoir résolu la nature divine de la Sibylle."
+  }
+};
+export const campaignSources={
+  "15": [
+    "https://www.realmshelps.net/faerun/serpents/najara.shtml",
+    "https://www.realmshelps.net/faerun/portals/serpent/index.shtml",
+    "https://www.realmshelps.net/faerun/portals/serpent/serpent_hills.shtml",
+    "https://www.realmshelps.net/faerun/portals/serpent/skullport.shtml",
+    "https://www.realmshelps.net/faerun/portals/serpent/black_jungle.shtml",
+    "https://www.realmshelps.net/faerun/portals/serpent/hlondeth.shtml"
+  ]
+};
