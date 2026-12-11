@@ -1,536 +1,4 @@
-/* Données de prototype TORIL. Toutes les valeurs sont des adaptations provisoires, pas des blocs officiels. */
-export const factions=[
-  {
-    "id": 1,
-    "name": "Ménestrels",
-    "arena": "Twilight Hall",
-    "cards": [
-      "01-01",
-      "01-02",
-      "01-03",
-      "01-04",
-      "01-05",
-      "01-06",
-      "01-07",
-      "01-08",
-      "01-09",
-      "01-10",
-      "01-11",
-      "01-12"
-    ]
-  },
-  {
-    "id": 2,
-    "name": "Enclave d'Émeraude",
-    "arena": "Oakenhall",
-    "cards": [
-      "02-01",
-      "02-02",
-      "02-03",
-      "02-04",
-      "02-05",
-      "02-06",
-      "02-07",
-      "02-08",
-      "02-09",
-      "02-10"
-    ]
-  },
-  {
-    "id": 3,
-    "name": "Eldreth Veluuthra",
-    "arena": "Cour elfique",
-    "cards": [
-      "03-01",
-      "03-02",
-      "03-03",
-      "03-04",
-      "03-05",
-      "03-06",
-      "03-07",
-      "03-08",
-      "03-09",
-      "03-10"
-    ]
-  },
-  {
-    "id": 4,
-    "name": "Société du Kraken",
-    "arena": "Ascarle",
-    "cards": [
-      "04-01",
-      "04-02",
-      "04-03",
-      "04-04",
-      "04-05",
-      "04-06",
-      "04-07",
-      "04-08",
-      "04-09",
-      "04-10"
-    ]
-  },
-  {
-    "id": 5,
-    "name": "Shadovars",
-    "arena": "Thultanthar",
-    "cards": [
-      "05-01",
-      "05-02",
-      "05-03",
-      "05-04",
-      "05-05",
-      "05-06",
-      "05-07",
-      "05-08",
-      "05-09",
-      "05-10"
-    ]
-  },
-  {
-    "id": 6,
-    "name": "Zhentarim",
-    "arena": "Château-Zhentil",
-    "cards": [
-      "06-01",
-      "06-02",
-      "06-03",
-      "06-04",
-      "06-05",
-      "06-06",
-      "06-07",
-      "06-08",
-      "06-09",
-      "06-10"
-    ]
-  },
-  {
-    "id": 7,
-    "name": "Voleurs de l'Ombre",
-    "arena": "Shadow House",
-    "cards": [
-      "07-01",
-      "07-02",
-      "07-03",
-      "07-04",
-      "07-05",
-      "07-06",
-      "07-07",
-      "07-08",
-      "07-09",
-      "07-10"
-    ]
-  },
-  {
-    "id": 8,
-    "name": "Masques de la Nuit",
-    "arena": "Port-Ponant",
-    "cards": [
-      "08-01",
-      "08-02",
-      "08-03",
-      "08-04",
-      "08-05",
-      "08-06",
-      "08-07",
-      "08-08",
-      "08-09",
-      "08-10"
-    ]
-  },
-  {
-    "id": 9,
-    "name": "Guilde de Xanathar",
-    "arena": "Port-Crâne",
-    "cards": [
-      "09-01",
-      "09-02",
-      "09-03",
-      "09-04",
-      "09-05",
-      "09-06",
-      "09-07",
-      "09-08",
-      "09-09",
-      "09-10"
-    ]
-  },
-  {
-    "id": 10,
-    "name": "Rundeen",
-    "arena": "Tashluta",
-    "cards": [
-      "10-01",
-      "10-02",
-      "10-03",
-      "10-04",
-      "10-05",
-      "10-06",
-      "10-07",
-      "10-08",
-      "10-09",
-      "10-10"
-    ]
-  },
-  {
-    "id": 11,
-    "name": "Magiciens Rouges de Thay",
-    "arena": "Eltabbar",
-    "cards": [
-      "11-01",
-      "11-02",
-      "11-03",
-      "11-04",
-      "11-05",
-      "11-06",
-      "11-07",
-      "11-08",
-      "11-09",
-      "11-10"
-    ]
-  },
-  {
-    "id": 12,
-    "name": "Confrérie des Arcanes",
-    "arena": "Tour des Arcanes",
-    "cards": [
-      "12-01",
-      "12-02",
-      "12-03",
-      "12-04",
-      "12-05",
-      "12-06",
-      "12-07",
-      "12-08",
-      "12-09",
-      "12-10"
-    ]
-  },
-  {
-    "id": 13,
-    "name": "Rune Tordue",
-    "arena": "Calimport Muzad",
-    "cards": [
-      "13-01",
-      "13-02",
-      "13-03",
-      "13-04",
-      "13-05",
-      "13-06",
-      "13-07",
-      "13-08",
-      "13-09",
-      "13-10"
-    ]
-  },
-  {
-    "id": 14,
-    "name": "Culte du Dragon",
-    "arena": "Puits des Dragons",
-    "cards": [
-      "14-01",
-      "14-02",
-      "14-03",
-      "14-04",
-      "14-05",
-      "14-06",
-      "14-07",
-      "14-08",
-      "14-09",
-      "14-10"
-    ]
-  },
-  {
-    "id": 15,
-    "name": "Najara",
-    "arena": "Ss’khanaja",
-    "cards": [
-      "15-01",
-      "15-02",
-      "15-03",
-      "15-04",
-      "15-05",
-      "15-06",
-      "15-07",
-      "15-08",
-      "15-09",
-      "15-10"
-    ]
-  },
-  {
-    "id": 16,
-    "name": "Maison Se'Sehen",
-    "arena": "Fosse des Vipères",
-    "cards": [
-      "16-01",
-      "16-02",
-      "16-03",
-      "16-04",
-      "16-05",
-      "16-06",
-      "16-07",
-      "16-08",
-      "16-10"
-    ]
-  },
-  {
-    "id": 17,
-    "name": "Maison Extaminos",
-    "arena": "Hlondeth",
-    "cards": [
-      "17-01",
-      "17-02",
-      "17-03",
-      "17-04",
-      "17-05",
-      "17-06",
-      "17-07",
-      "17-08",
-      "17-09"
-    ]
-  },
-  {
-    "id": 18,
-    "name": "Poing Enflammé",
-    "arena": "Roc de Dracosire",
-    "cards": [
-      "18-01",
-      "18-02",
-      "18-03",
-      "18-04",
-      "18-05",
-      "18-06",
-      "18-07",
-      "18-08",
-      "18-09",
-      "18-10"
-    ]
-  },
-  {
-    "id": 19,
-    "name": "Dragons Pourpres",
-    "arena": "Citadelle des Dragons Pourpres",
-    "cards": [
-      "19-01",
-      "19-02",
-      "19-03",
-      "19-04",
-      "19-05",
-      "19-06",
-      "19-07",
-      "19-08",
-      "19-09",
-      "19-10"
-    ]
-  },
-  {
-    "id": 20,
-    "name": "Bregan D'aerthe",
-    "arena": "Clawrift",
-    "cards": [
-      "20-01",
-      "20-02",
-      "20-03",
-      "20-04",
-      "20-05",
-      "20-06",
-      "20-07",
-      "20-08",
-      "20-09",
-      "20-10"
-    ]
-  },
-  {
-    "id": 21,
-    "name": "Maison Baenre",
-    "arena": "Qu’ellarz’orl",
-    "cards": [
-      "21-01",
-      "21-02",
-      "21-03",
-      "21-04",
-      "21-05",
-      "21-06",
-      "21-07",
-      "21-08",
-      "21-09",
-      "21-10"
-    ]
-  },
-  {
-    "id": 22,
-    "name": "Clan Battlehammer",
-    "arena": "Castelmithral",
-    "cards": [
-      "22-01",
-      "22-02",
-      "22-03",
-      "22-04",
-      "22-05",
-      "22-06",
-      "22-07",
-      "22-08",
-      "22-09",
-      "22-10"
-    ]
-  },
-  {
-    "id": 23,
-    "name": "Tribu du Loup Gris",
-    "arena": "Raven Rock",
-    "cards": [
-      "23-01",
-      "23-02",
-      "23-03",
-      "23-04",
-      "23-05",
-      "23-06",
-      "23-07",
-      "23-08",
-      "23-09",
-      "23-10"
-    ]
-  },
-  {
-    "id": 24,
-    "name": "Crocs-Boucliers",
-    "arena": "Plaines Étincelantes",
-    "cards": [
-      "24-01",
-      "24-02",
-      "24-03",
-      "24-04",
-      "24-05",
-      "24-06",
-      "24-07",
-      "24-08",
-      "24-09",
-      "24-10",
-      "24-11"
-    ]
-  },
-  {
-    "id": 25,
-    "name": "Ono Kumi",
-    "arena": "Doi No Fugu",
-    "cards": [
-      "25-01",
-      "25-02",
-      "25-03",
-      "25-04",
-      "25-05",
-      "25-06",
-      "25-07",
-      "25-08",
-      "25-09",
-      "25-10"
-    ]
-  },
-  {
-    "id": 26,
-    "name": "Confrérie de la Flamme Véritable",
-    "arena": "Krak al-Mazhar",
-    "cards": [
-      "26-01",
-      "26-02",
-      "26-03",
-      "26-04",
-      "26-05",
-      "26-06",
-      "26-07",
-      "26-08",
-      "26-09",
-      "26-10"
-    ]
-  },
-  {
-    "id": 27,
-    "name": "Les Éternels",
-    "arena": "Sarahin",
-    "cards": [
-      "27-01",
-      "27-02",
-      "27-03",
-      "27-04",
-      "27-05",
-      "27-06",
-      "27-07",
-      "27-08",
-      "27-09",
-      "27-10"
-    ]
-  },
-  {
-    "id": 28,
-    "name": "Légion Dorée",
-    "arena": "Helmsport",
-    "cards": [
-      "28-01",
-      "28-02",
-      "28-03",
-      "28-04",
-      "28-05",
-      "28-06",
-      "28-07",
-      "28-08",
-      "28-09",
-      "28-10"
-    ]
-  },
-  {
-    "id": 29,
-    "name": "Main de Vipère",
-    "arena": "Nexal",
-    "cards": [
-      "29-01",
-      "29-02",
-      "29-03",
-      "29-04",
-      "29-05",
-      "29-06",
-      "29-07",
-      "29-08",
-      "29-09",
-      "29-10",
-      "29-11",
-      "29-12"
-    ]
-  },
-  {
-    "id": 30,
-    "name": "Flotte Impériale Elfique",
-    "arena": "Lionheart",
-    "cards": [
-      "30-01",
-      "30-02",
-      "30-03",
-      "30-04",
-      "30-05",
-      "30-06",
-      "30-07",
-      "30-08",
-      "30-09",
-      "30-10"
-    ]
-  },
-  {
-    "id": 31,
-    "name": "Néogis",
-    "arena": "Journey’s Legg",
-    "cards": [
-      "31-01",
-      "31-02",
-      "31-03",
-      "31-04",
-      "31-05",
-      "31-06",
-      "31-07",
-      "31-08",
-      "31-09",
-      "31-10"
-    ]
-  }
-];
+/* Adaptations RPG provisoires, pas des blocs officiels. */
 export const profiles={
   "01-01": {
     "id": "01-01",
@@ -589,7 +57,7 @@ export const profiles={
     "rarity": "Légendaire",
     "price": 17100,
     "talent": "Flèche de la protectrice",
-    "portrait": null,
+    "portrait": "portrait-01-03.webp",
     "review": "provisoire"
   },
   "01-04": {
@@ -629,7 +97,7 @@ export const profiles={
     "rarity": "Légendaire",
     "price": 16500,
     "talent": "Éveil de la lame de lune",
-    "portrait": null,
+    "portrait": "portrait-01-05.webp",
     "review": "provisoire"
   },
   "01-06": {
@@ -669,7 +137,7 @@ export const profiles={
     "rarity": "Épique",
     "price": 5350,
     "talent": "Anneau de l’Hiver",
-    "portrait": null,
+    "portrait": "portrait-01-07.webp",
     "review": "provisoire"
   },
   "01-08": {
@@ -709,7 +177,7 @@ export const profiles={
     "rarity": "Peu commun",
     "price": 650,
     "talent": "Ballade de la petite barde",
-    "portrait": null,
+    "portrait": "portrait-01-09.webp",
     "review": "provisoire"
   },
   "01-10": {
@@ -729,7 +197,7 @@ export const profiles={
     "rarity": "Commun",
     "price": 250,
     "talent": "Ressort de récupération",
-    "portrait": null,
+    "portrait": "portrait-01-10.webp",
     "review": "provisoire"
   },
   "01-11": {
@@ -1129,7 +597,7 @@ export const profiles={
     "rarity": "Épique",
     "price": 5900,
     "talent": "Vengeance de Néthéril",
-    "portrait": null,
+    "portrait": "portrait-05-08.webp",
     "review": "provisoire"
   },
   "05-09": {
@@ -1149,7 +617,7 @@ export const profiles={
     "rarity": "Épique",
     "price": 5350,
     "talent": "Ascèse du prince ombre",
-    "portrait": null,
+    "portrait": "portrait-05-09.webp",
     "review": "provisoire"
   },
   "05-10": {
@@ -1823,6 +1291,538 @@ export const campaign={
   ],
   "epilogue": "À Berdusk, les cloches sonnent de nouveau. Les Ménestrels détruisent les copies du réseau et confient les nouveaux itinéraires à des messagers de confiance. Les noms des disparus sont inscrits dans un registre sans titre. La compagnie n’a conquis ni trône ni territoire ; elle a rendu aux voyageurs la possibilité de rentrer chez eux. Dans les tavernes, une mélodie sans paroles rappelle désormais les cinq étapes du périple."
 };
+export const factions=[
+  {
+    "id": 1,
+    "name": "Ménestrels",
+    "arena": "Twilight Hall",
+    "cards": [
+      "01-01",
+      "01-02",
+      "01-03",
+      "01-04",
+      "01-05",
+      "01-06",
+      "01-07",
+      "01-08",
+      "01-09",
+      "01-10",
+      "01-11",
+      "01-12"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Enclave d'Émeraude",
+    "arena": "Oakenhall",
+    "cards": [
+      "02-01",
+      "02-02",
+      "02-03",
+      "02-04",
+      "02-05",
+      "02-06",
+      "02-07",
+      "02-08",
+      "02-09",
+      "02-10"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Eldreth Veluuthra",
+    "arena": "Cour elfique",
+    "cards": [
+      "03-01",
+      "03-02",
+      "03-03",
+      "03-04",
+      "03-05",
+      "03-06",
+      "03-07",
+      "03-08",
+      "03-09",
+      "03-10"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Société du Kraken",
+    "arena": "Ascarle",
+    "cards": [
+      "04-01",
+      "04-02",
+      "04-03",
+      "04-04",
+      "04-05",
+      "04-06",
+      "04-07",
+      "04-08",
+      "04-09",
+      "04-10"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Shadovars",
+    "arena": "Thultanthar",
+    "cards": [
+      "05-01",
+      "05-02",
+      "05-03",
+      "05-04",
+      "05-05",
+      "05-06",
+      "05-07",
+      "05-08",
+      "05-09",
+      "05-10"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Zhentarim",
+    "arena": "Château-Zhentil",
+    "cards": [
+      "06-01",
+      "06-02",
+      "06-03",
+      "06-04",
+      "06-05",
+      "06-06",
+      "06-07",
+      "06-08",
+      "06-09",
+      "06-10"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Voleurs de l'Ombre",
+    "arena": "Shadow House",
+    "cards": [
+      "07-01",
+      "07-02",
+      "07-03",
+      "07-04",
+      "07-05",
+      "07-06",
+      "07-07",
+      "07-08",
+      "07-09",
+      "07-10"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Masques de la Nuit",
+    "arena": "Port-Ponant",
+    "cards": [
+      "08-01",
+      "08-02",
+      "08-03",
+      "08-04",
+      "08-05",
+      "08-06",
+      "08-07",
+      "08-08",
+      "08-09",
+      "08-10"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Guilde de Xanathar",
+    "arena": "Port-Crâne",
+    "cards": [
+      "09-01",
+      "09-02",
+      "09-03",
+      "09-04",
+      "09-05",
+      "09-06",
+      "09-07",
+      "09-08",
+      "09-09",
+      "09-10"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Rundeen",
+    "arena": "Tashluta",
+    "cards": [
+      "10-01",
+      "10-02",
+      "10-03",
+      "10-04",
+      "10-05",
+      "10-06",
+      "10-07",
+      "10-08",
+      "10-09",
+      "10-10"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Magiciens Rouges de Thay",
+    "arena": "Eltabbar",
+    "cards": [
+      "11-01",
+      "11-02",
+      "11-03",
+      "11-04",
+      "11-05",
+      "11-06",
+      "11-07",
+      "11-08",
+      "11-09",
+      "11-10"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Confrérie des Arcanes",
+    "arena": "Tour des Arcanes",
+    "cards": [
+      "12-01",
+      "12-02",
+      "12-03",
+      "12-04",
+      "12-05",
+      "12-06",
+      "12-07",
+      "12-08",
+      "12-09",
+      "12-10"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Rune Tordue",
+    "arena": "Calimport Muzad",
+    "cards": [
+      "13-01",
+      "13-02",
+      "13-03",
+      "13-04",
+      "13-05",
+      "13-06",
+      "13-07",
+      "13-08",
+      "13-09",
+      "13-10"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Culte du Dragon",
+    "arena": "Puits des Dragons",
+    "cards": [
+      "14-01",
+      "14-02",
+      "14-03",
+      "14-04",
+      "14-05",
+      "14-06",
+      "14-07",
+      "14-08",
+      "14-09",
+      "14-10"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Najara",
+    "arena": "Ss’khanaja",
+    "cards": [
+      "15-01",
+      "15-02",
+      "15-03",
+      "15-04",
+      "15-05",
+      "15-06",
+      "15-07",
+      "15-08",
+      "15-09",
+      "15-10"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Maison Se'Sehen",
+    "arena": "Fosse des Vipères",
+    "cards": [
+      "16-01",
+      "16-02",
+      "16-03",
+      "16-04",
+      "16-05",
+      "16-06",
+      "16-07",
+      "16-08",
+      "16-10"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Maison Extaminos",
+    "arena": "Hlondeth",
+    "cards": [
+      "17-01",
+      "17-02",
+      "17-03",
+      "17-04",
+      "17-05",
+      "17-06",
+      "17-07",
+      "17-08",
+      "17-09"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Poing Enflammé",
+    "arena": "Roc de Dracosire",
+    "cards": [
+      "18-01",
+      "18-02",
+      "18-03",
+      "18-04",
+      "18-05",
+      "18-06",
+      "18-07",
+      "18-08",
+      "18-09",
+      "18-10"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Dragons Pourpres",
+    "arena": "Citadelle des Dragons Pourpres",
+    "cards": [
+      "19-01",
+      "19-02",
+      "19-03",
+      "19-04",
+      "19-05",
+      "19-06",
+      "19-07",
+      "19-08",
+      "19-09",
+      "19-10"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Bregan D'aerthe",
+    "arena": "Clawrift",
+    "cards": [
+      "20-01",
+      "20-02",
+      "20-03",
+      "20-04",
+      "20-05",
+      "20-06",
+      "20-07",
+      "20-08",
+      "20-09",
+      "20-10"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Maison Baenre",
+    "arena": "Qu’ellarz’orl",
+    "cards": [
+      "21-01",
+      "21-02",
+      "21-03",
+      "21-04",
+      "21-05",
+      "21-06",
+      "21-07",
+      "21-08",
+      "21-09",
+      "21-10"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Clan Battlehammer",
+    "arena": "Castelmithral",
+    "cards": [
+      "22-01",
+      "22-02",
+      "22-03",
+      "22-04",
+      "22-05",
+      "22-06",
+      "22-07",
+      "22-08",
+      "22-09",
+      "22-10"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Tribu du Loup Gris",
+    "arena": "Raven Rock",
+    "cards": [
+      "23-01",
+      "23-02",
+      "23-03",
+      "23-04",
+      "23-05",
+      "23-06",
+      "23-07",
+      "23-08",
+      "23-09",
+      "23-10"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Crocs-Boucliers",
+    "arena": "Plaines Étincelantes",
+    "cards": [
+      "24-01",
+      "24-02",
+      "24-03",
+      "24-04",
+      "24-05",
+      "24-06",
+      "24-07",
+      "24-08",
+      "24-09",
+      "24-10",
+      "24-11"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Ono Kumi",
+    "arena": "Doi No Fugu",
+    "cards": [
+      "25-01",
+      "25-02",
+      "25-03",
+      "25-04",
+      "25-05",
+      "25-06",
+      "25-07",
+      "25-08",
+      "25-09",
+      "25-10"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Confrérie de la Flamme Véritable",
+    "arena": "Krak al-Mazhar",
+    "cards": [
+      "26-01",
+      "26-02",
+      "26-03",
+      "26-04",
+      "26-05",
+      "26-06",
+      "26-07",
+      "26-08",
+      "26-09",
+      "26-10"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Les Éternels",
+    "arena": "Sarahin",
+    "cards": [
+      "27-01",
+      "27-02",
+      "27-03",
+      "27-04",
+      "27-05",
+      "27-06",
+      "27-07",
+      "27-08",
+      "27-09",
+      "27-10"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Légion Dorée",
+    "arena": "Helmsport",
+    "cards": [
+      "28-01",
+      "28-02",
+      "28-03",
+      "28-04",
+      "28-05",
+      "28-06",
+      "28-07",
+      "28-08",
+      "28-09",
+      "28-10"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Main de Vipère",
+    "arena": "Nexal",
+    "cards": [
+      "29-01",
+      "29-02",
+      "29-03",
+      "29-04",
+      "29-05",
+      "29-06",
+      "29-07",
+      "29-08",
+      "29-09",
+      "29-10",
+      "29-11",
+      "29-12"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Flotte Impériale Elfique",
+    "arena": "Lionheart",
+    "cards": [
+      "30-01",
+      "30-02",
+      "30-03",
+      "30-04",
+      "30-05",
+      "30-06",
+      "30-07",
+      "30-08",
+      "30-09",
+      "30-10"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Néogis",
+    "arena": "Journey’s Legg",
+    "cards": [
+      "31-01",
+      "31-02",
+      "31-03",
+      "31-04",
+      "31-05",
+      "31-06",
+      "31-07",
+      "31-08",
+      "31-09",
+      "31-10"
+    ]
+  }
+];
 export const sources=[
   "https://forgottenrealms.fandom.com/wiki/Harpers",
   "https://forgottenrealms.fandom.com/wiki/Darkhold",
