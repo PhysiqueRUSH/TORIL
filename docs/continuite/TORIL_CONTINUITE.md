@@ -1,5 +1,5 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 11 décembre 2026. **V0.10.17 — onze familles de talents exotiques, économie adoucie.**
+Dernière vérification : 11 décembre 2026. **V0.10.18 — première musique de combat, réglage persistant.**
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
@@ -308,3 +308,7 @@ Validation utilisateur à 08 h 45 (heure de Paris), suivie de « Installons la �
 | 25-08 | Ono Minbu | Commun | Comédie du masque | 250 |
 | 26-09 | Samira | Peu commun | Mirages du désert | 650 |
 | 30-01 | Aldyn Leafbower | Mythique | Renversement orbital | 48750 |
+
+
+## V0.10.18 — Première musique de combat : Plaines Étincelantes
+11 décembre 2026 — À la demande du joueur, intégration de « Charge of the Fangshields.mp3 », fichier original à la racine de main, upload utilisateur au commit a65a84db1e026af972b8b67964865061f011adc7. MP3 stéréo 48 kHz, durée 173,976 s, 3 743 719 octets, Git blob 1ce3ed9071bc4e5f079cb9ffe1e453f2ae510b57 (identique au fichier joint), SHA-256 c47ac19a87ab1fdab6fba332e03a5afb5a7f75960a55b27721ae00d45da71732. Aucun changement audio, nom conservé. Table TORIL_ARENA_MUSIC : faction/champ 24 uniquement, chemin encodé ./Charge%20of%20the%20Fangshields.mp3. Lecture en boucle à l'entrée sur le plateau, sans redémarrage lors des rendus de duel ; arrêt sur sortie, désactivation ou résultat, pause hors premier plan. Prise en compte du duel amical et tentative de reprise lors d'une interaction si lecture automatique refusée. Paramètres : bouton Musique activée/désactivée, préférence locale toril-music-enabled, activée par défaut ; volume initial .5 si le navigateur l'autorise. Autres arènes silencieuses. Service worker toril-pwa-v01018-arena-music, MP3 en streaming natif, sans préchargement obligatoire ni garantie hors ligne. Code 9e49e58308e85cad6076504b3f42a60edabbad65 ; SW 57ef623e919c3a7997d0b1ce816766cf24f8bfb3 ; registre 830ea0476bad77b5c75a3de8a76a369784b16403. Syntaxe des scripts et du SW validée ; tests simulés Audio (démarrage, boucle, absence de redémarrage, visibilité, réglage, fin, autre arène, multijoueur) réussis. Lecture réelle sur Android et qualité de jonction de la boucle restent à confirmer. Prochaine piste : ajouter une entrée dans TORIL_ARENA_MUSIC après fourniture du fichier et vérification de son empreinte. Les règles, portraits et illustrations existants sont inchangés.
