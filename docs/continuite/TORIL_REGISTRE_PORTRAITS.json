@@ -4,7 +4,7 @@
   "commitVerifie": "df329344ed2f60ef031b3936b5f821de47b6187e",
   "total": 314,
   "integresDepot": 41,
-  "aCreerOuVerifier": 273,
+  "aCreerOuVerifier": 270,
   "lot1": [
     "24-08",
     "24-10",
@@ -37,7 +37,7 @@
     "integre_depot_historique",
     "affichage_verifie"
   ],
-  "note": "314 cartes, 41 portraits intégrés, 273 à créer ou vérifier. V0.10.5 : icônes de difficulté à uploader, aucun portrait de personnage modifié.",
+  "note": "314 cartes, 41 portraits intégrés, 3 validés en attente, 270 à créer ou vérifier. Validation de Pwent 22-04 le 11 décembre 2026 ; aucun changement du jeu. Compteurs recalculés d’après les statuts individuels.",
   "portraits": [
     {
       "id": "01-01",
@@ -2638,11 +2638,19 @@
       "nom": "Thibbledorf Pwent",
       "faction": "Clan Battlehammer",
       "rarete": "Épique",
-      "statut": "a_creer",
+      "statut": "valide_a_integrer",
       "fichier": null,
-      "validation": null,
-      "integration": null,
-      "affichageTelephoneConfirme": null
+      "validation": "Utilisateur, 2026-12-11, série portraits Battlehammer",
+      "integration": "En attente du lot ; original PNG archivé en bibliothèque, aucun fichier de jeu ajouté.",
+      "affichageTelephoneConfirme": null,
+      "originalFileId": "file_000000005e28821085c473f1cada4a1f",
+      "generationId": "e2ab30c6-97c5-497d-ae6f-66c090767504",
+      "archiveFileId": "file_000000009448821096ef75e18169afa5",
+      "libraryFileId": "libfile_1c98f787e9788191b5a77354a44b46ff",
+      "archivePath": "/TORIL_portrait_22-04_Pwent_VALIDE.png",
+      "descriptionValidee": "Pwent vivant, nain très trapu à barbe noire, casque ouvert à longue pointe sommitale, armure d’acier à arêtes horizontales tranchantes et gantelets à doigts découverts ; rire pendant une démonstration contre un mannequin de bois et cuir devant deux Gutbusters dans une salle de Castelmithral. Aucun emblème, bannière ou arme tenue en main. Scène originale TORIL.",
+      "formatCible": "WebP 504 × 768, qualité 90",
+      "fichierCible": "portrait-22-04.webp"
     },
     {
       "id": "22-05",
@@ -3980,6 +3988,6 @@
       "descriptionProposee": "Portrait vertical individuel à valider : rôdeur drow, cheveux blancs, deux cimeterres et Guenhwyvar, sans emblème de faction."
     }
   ],
-  "validesAIntegrer": 0,
+  "validesAIntegrer": 3,
   "correctionsValideesAIntegrer": 0
 }
