@@ -19084,6 +19084,19 @@
               "rules": "low:p1"
             },
             "divinite": "Tempus"
+          },
+          "jeu_v01028": {
+            "nom": "Wulfgar",
+            "rarete": "Légendaire",
+            "pouvoir": 4,
+            "letalite": 6,
+            "prixPO": 15500,
+            "talent": {
+              "nom": "Aegis-fang",
+              "effet": "Si vous avez moins de points de vie que l’adversaire, vous gagnez 1 point de pouvoir (maximum de 8).",
+              "rules": "low:p1"
+            },
+            "divinite": "Tempus"
           }
         },
         {
