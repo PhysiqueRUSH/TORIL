@@ -1,5 +1,5 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 11 décembre 2026. **V0.10.35 — croix originale restaurée, stabilité graphique.**
+Dernière vérification : 12 décembre 2026. **V0.10.36 — narration synchronisée du voyage vers Mirabar.**
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
@@ -456,3 +456,7 @@ Dagnabbit 22-02 et Banak 22-03 (sans bannière) validés, identifiants originaux
 
 ## V0.10.35 — Rétablissement de la croix validée
 À la demande explicite du joueur, restauration de la croix graphique d’origine `ui-action-close.webp` (repli `ui-action-close.svg`) et de son cadre `ui-button-square.webp`, sans régénération ni modification des assets. Le cadre est carré, non étiré, non compressible et l’icône centrée avec ratio conservé ; règles prioritaires ciblées sur les boutons de fermeture (y compris Aventure), pas les autres boutons. Cache PWA `toril-pwa-v01035-croix-originale`, assets de fermeture précachés. La nouvelle logique de sélection, de narration et de carte V0.10.34 reste intacte. Syntaxe JS vérifiée et comparaison des scripts Aventure inchangés ; rendu Android à confirmer.
+
+
+## V0.10.36 — Narration du voyage vers Mirabar
+Le joueur confirme que les quatre MP3 d’introduction fonctionnent sur son téléphone. Il a téléversé `adventure-22-travel-01.mp3` (143160 octets, blob ac24cff061efb42ed466c6800b6a9135d6e8c07e). La piste est raccordée au trajet Castelmithral → Mirabar : préchargement carte et audio, progression du tracé et de la caméra pilotée par currentTime/duration, arrivée uniquement à la fin effective de la voix, pause/reprise au toucher, relecture intégrale et réessai en cas d’erreur. Le texte, les quatre illustrations, les quatre pistes d’introduction, la croix validée, les coordonnées du parcours et le rendu de la carte restent intacts. Cache toril-pwa-v01036-narration-voyage. Durée réelle déterminée par le navigateur ; test physique Android à effectuer. Aucun combat d’aventure ajouté.
