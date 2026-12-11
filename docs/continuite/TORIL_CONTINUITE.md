@@ -1,5 +1,5 @@
 # TORIL — Les guerres d’allégeance : point de reprise
-Dernière vérification : 10 décembre 2026. **V0.10.5 — icônes de difficulté (WebP à uploader)**.
+Dernière vérification : 11 décembre 2026. **V0.10.17 — onze familles de talents exotiques, économie adoucie.**
 Dépôt : https://github.com/PhysiqueRUSH/TORIL ; branche main ; jeu : https://physiquerush.github.io/TORIL/.
 Dernier commit antérieur à V0.8.3 : `7b2e4dc14f22ce741bba0a547ce75ae454666290`. Déploiement Pages et affichage réel sur téléphone à confirmer.
 
@@ -258,3 +258,53 @@ Validation utilisateur à 08 h 45 (heure de Paris), suivie de « Installons la �
 
 ## V0.10.15 — Référencement de Thultanthar (Shadovars)
 11 décembre 2026 — À la demande du joueur, ajout de l’arène 05 dans TORIL_ARENA_ART, TORIL_ARENA_ALT et ARENA_ASSETS ; version affichée 0.10.15, cache toril-pwa-v01015-thultanthar. Code : 6e4642a96f1f9d446a9700cf4787f9a4e797a4b8 ; service worker : 40bb94b78d5e08b9d2b5f8a1a94c91d0fb6e1b38. Correspondances et version relues dans main. Illustration validée renvoyée par le joueur, WebP 857 × 1835, SHA-256 7494f2127250291f5e57d2fdd5916c59a6d0be7932664494d663256e091488bf ; aucune retouche. Fichier arena-05-thultanthar.webp toujours absent du dépôt lors du contrôle : code prêt, upload à la racine nécessaire. Le cache facultatif ne bloque pas l’installation PWA en cas d’absence ; le fichier sera récupéré à la demande après upload et déploiement. Aucun changement du moteur, des sauvegardes ni des autres arènes. Rendu Android non vérifié.
+
+
+## 11 décembre 2026 — V0.10.17 : talents exotiques et économie
+- Validation utilisateur des familles 2, 3, 4, 5, 11, 13, 14, 15, 16, 17, 18. Mise en œuvre des onze familles pour 30 personnages, avec noms et explications longues contextualisées ; une seule action par nouveau talent. Lore et adaptation ludique distingués. Nécromancie : rappel d’un personnage de même faction déjà joué contre sacrifice d’un disponible, y compris si plus fort ; dans ce dernier cas talent et bonus neutralisés pour le reste du combat. Une seule résurrection par camp. Portail : renfort du deck non tiré, même faction, total P+L inférieur ou égal, aucune acquisition. Mirage : une seule modification après révélation de la carte adverse, mise adverse secrète, faveur verrouillée. Interdit : aucune situation sans mise légale. Vacuité : zéro permis au prochain duel, réserve des futurs duels conservée. Déphasage : échéance avant verdict. Ancre : une fois par camp. Conversion : au moins un dégât direct, réserve obligatoire protégée, maximum plutôt que cumul du même effet.
+- Néogis : **Asservissement mental** remplace Venin paralysant, conversion de 1 dégât direct en perte d’énergie adverse en cas de victoire avant le quatrième duel. Les trente autres bonus de faction sont conservés.
+- Économie : 313 personnages vendables recalculés d’après rareté, caractéristiques, talent et bonus de faction, paliers adoucis. Elminster reste à 6/6, Maîtrise de la Trame (+4 Pouvoir, plafond 10), prix maximal 80 000 PO. Drizzt demeure exclusif à la Lampe de Malaaq, sans prix d’achat. Aucune modification des ressources sauvegardées, des portraits, des raretés ou des biographies.
+- Tests : deux campagnes de 1 000 puis 1 200 combats aléatoires (3 904 puis 4 682 duels), vérification de 19 cas ciblés et des dix niveaux IA ; réducteur LAN Mirage testé, confidentialité des mises. Ces tests vérifient l’intégrité du moteur ; ils ne constituent pas une mesure exhaustive de l’équilibre compétitif ni un test sur deux téléphones. Coefficients de prix indicatifs.
+- Moteur : commit f35762528f8ec2527245b53c50996b44cadf026f ; cache PWA 35b0f208f3258c6086c9bcc1cad914a1f93d5959 ; version de protocole LAN toril-lan-7. Déploiement Pages et rendu Android à vérifier.
+
+| Rareté | Nombre vendable | Minimum PO | Maximum PO | Moyenne PO |
+|---|---:|---:|---:|---:|
+| Commun | 49 | 200 | 300 | 250 |
+| Peu commun | 38 | 600 | 700 | 667 |
+| Rare | 102 | 1650 | 2400 | 2070 |
+| Épique | 51 | 4900 | 6400 | 5770 |
+| Légendaire | 42 | 14000 | 18300 | 16276 |
+| Mythique | 31 | 48000 | 80000 | 53895 |
+
+| ID | Personnage | Rareté | Nouveau talent | Prix PO |
+|---|---|---|---|---:|
+| 01-06 | Danilo Thann | Rare | Feinte du barde | 1950 |
+| 03-02 | Ysuran Auondril | Épique | Rappel des défunts | 5500 |
+| 03-09 | Ganethra Elderwand | Peu commun | Interdit d’Elderwand | 600 |
+| 04-10 | Vestress | Épique | Prison de l’esprit | 5550 |
+| 05-01 | Telamont Tanthul | Mythique | Corps de ténèbres | 48250 |
+| 05-02 | Rivalen Tanthul | Légendaire | Oubli de Shar | 15400 |
+| 05-07 | Melegaunt Tanthul | Légendaire | Retrait dans la Trame d’Ombre | 15200 |
+| 05-09 | Yder Tanthul | Épique | Ascèse du prince ombre | 5350 |
+| 06-01 | Fzoul Chembryl | Mythique | Anathème de Baine | 48500 |
+| 06-02 | Manshoon | Légendaire | Éveil du clone | 16600 |
+| 08-02 | Tebryn Dhialael | Légendaire | Forme brumeuse | 15800 |
+| 09-03 | Nihiloor | Épique | Dévoration de l’intellect | 5900 |
+| 11-01 | Szass Tam | Mythique | Légions de l’outre-tombe | 48000 |
+| 11-05 | Nevron | Épique | Conjuration de Nevron | 4900 |
+| 11-06 | Mythrell'aa | Légendaire | Miroirs de Mythrell’aa | 16900 |
+| 11-07 | Lauzoril | Légendaire | Suggestion impérieuse | 14000 |
+| 13-04 | Rhangaun | Épique | Survie du phylactère | 5000 |
+| 13-08 | Jhaniloth Puiral | Rare | Sceau funéraire | 1650 |
+| 13-09 | Ralayan | Légendaire | Portail de Stardock | 15600 |
+| 14-07 | Kaela Ulsant | Peu commun | Injonction de Baine | 650 |
+| 14-09 | Winn Kardzen | Rare | Rite de Kardzen | 1850 |
+| 15-08 | Yuan-tillithid | Rare | Faim de l’âme serpentine | 1850 |
+| 21-05 | Yvonnel Baenre | Légendaire | Disgrâce de la Mère matrone | 15500 |
+| 21-09 | Methil El-Viddenvelp | Rare | Prélèvement psionique | 1900 |
+| 23-04 | Clovis Greenteeth | Rare | Méditation du loup | 1950 |
+| 24-09 | Borrin | Rare | Voie de la paix | 1950 |
+| 24-10 | Pell | Commun | Sentier illusoire | 250 |
+| 25-08 | Ono Minbu | Commun | Comédie du masque | 250 |
+| 26-09 | Samira | Peu commun | Mirages du désert | 650 |
+| 30-01 | Aldyn Leafbower | Mythique | Renversement orbital | 48750 |
