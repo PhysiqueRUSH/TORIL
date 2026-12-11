@@ -966,6 +966,10 @@ function deckSummary(){const m={};state.deck.forEach(id=>m[BY[id].f]=(m[BY[id].f
 
 /* TORIL 0.10.20 — musique dès la présentation de l’arène, continue pendant le combat. */
 const TORIL_MUSIC_KEY='toril-music-enabled';
+const TORIL_MAIN_MUSIC='./Toril%20%E2%80%94%20Wars%20of%20Allegiance.mp3';
+const TORIL_MENU_MUSIC_SCREENS=new Set(['home','encyclopedia','deck','battle','history','settings','multiplayer','collection']);
+const TORIL_BAZAAR_MUSIC='';
+let torilMainMusicTime=0;
 const TORIL_ARENA_MUSIC={5:'./Thultanthar%2C%20City%20of%20Shade.mp3',9:'./Skullport%20Undercurrent.mp3',24:'./Charge%20of%20the%20Fangshields.mp3'};
 let torilMusicEnabled=true;
 try{torilMusicEnabled=localStorage.getItem(TORIL_MUSIC_KEY)!=='0'}catch(e){}
@@ -973,18 +977,20 @@ let torilMusicAudio=null,torilMusicPath='',torilMusicPending=null,torilMusicBloc
 function torilMusicTrack(){
  if(!torilMusicEnabled)return '';
  const g=screen==='battle'?game:screen==='multiplayer'?torilMPMusicGame():null;
- if(!g)return '';
- return TORIL_ARENA_MUSIC[g.arena]||'';
+ if(screen==='shop')return TORIL_BAZAAR_MUSIC;
+ if(g)return TORIL_ARENA_MUSIC[g.arena]||TORIL_MAIN_MUSIC;
+ return TORIL_MENU_MUSIC_SCREENS.has(screen)?TORIL_MAIN_MUSIC:'';
 }
 function torilSyncMusic(retry=false){
  const path=torilMusicTrack();
  if(path!==torilMusicPath){
-  if(torilMusicAudio){torilMusicAudio.pause();try{torilMusicAudio.currentTime=0}catch(e){}}
+  if(torilMusicAudio){if(torilMusicPath===TORIL_MAIN_MUSIC&&Number.isFinite(torilMusicAudio.currentTime))torilMainMusicTime=torilMusicAudio.currentTime;torilMusicAudio.pause();try{torilMusicAudio.currentTime=0}catch(e){}}
   torilMusicPath=path;torilMusicPending=null;torilMusicBlocked=false;
   if(path){
    try{
     if(!torilMusicAudio){torilMusicAudio=new Audio();torilMusicAudio.loop=true;torilMusicAudio.preload='none';torilMusicAudio.volume=.5}
     if(torilMusicAudio.getAttribute('src')!==path)torilMusicAudio.src=path;
+    if(path===TORIL_MAIN_MUSIC&&torilMainMusicTime>0){try{torilMusicAudio.currentTime=torilMainMusicTime}catch(e){}}
    }catch(e){torilMusicPath='';return}
   }
  }
@@ -1007,11 +1013,11 @@ function torilSetMusic(v){
  torilSyncMusic(true);render();
 }
 function torilMusicSwitch(compact=false){
- if(compact)return '<button type="button" class="toril-music-toggle toril-music-compact" role="switch" aria-label="Musique des champs de bataille" aria-checked="'+torilMusicEnabled+'" title="Musique '+(torilMusicEnabled?'activée':'désactivée')+'" onclick="torilSetMusic('+(!torilMusicEnabled)+')"><span aria-hidden="true">♫</span><span class="toril-music-switch" aria-hidden="true"><i></i></span></button>';
- return '<button type="button" class="toril-music-toggle" role="switch" aria-label="Musique des champs de bataille" aria-checked="'+torilMusicEnabled+'" onclick="torilSetMusic('+(!torilMusicEnabled)+')"><span class="toril-music-symbol" aria-hidden="true">♫</span><span class="toril-music-copy"><b>Musique</b><small>'+ (torilMusicEnabled?'Activée':'Désactivée') +'</small></span><span class="toril-music-switch" aria-hidden="true"><i></i></span></button>';
+ if(compact)return '<button type="button" class="toril-music-toggle toril-music-compact" role="switch" aria-label="Musique du jeu" aria-checked="'+torilMusicEnabled+'" title="Musique '+(torilMusicEnabled?'activée':'désactivée')+'" onclick="torilSetMusic('+(!torilMusicEnabled)+')"><span aria-hidden="true">♫</span><span class="toril-music-switch" aria-hidden="true"><i></i></span></button>';
+ return '<button type="button" class="toril-music-toggle" role="switch" aria-label="Musique du jeu" aria-checked="'+torilMusicEnabled+'" onclick="torilSetMusic('+(!torilMusicEnabled)+')"><span class="toril-music-symbol" aria-hidden="true">♫</span><span class="toril-music-copy"><b>Musique</b><small>'+ (torilMusicEnabled?'Activée':'Désactivée') +'</small></span><span class="toril-music-switch" aria-hidden="true"><i></i></span></button>';
 }
 function torilMusicSettings(){
- return '<div class="panel"><h2>Musique</h2>'+torilMusicSwitch()+'<p>La musique commence dès la présentation du champ de bataille et continue après le résultat, jusqu’à ce que tu quittes le combat. Ton choix est mémorisé sur cet appareil.</p></div>';
+ return '<div class="panel"><h2>Musique</h2>'+torilMusicSwitch()+'<p>Le thème principal accompagne les menus. La musique propre à une arène prend le relais dès sa présentation et continue jusqu’à la sortie du combat. Le Bazaar possède une ambiance musicale distincte. Ton choix est mémorisé sur cet appareil.</p></div>';
 }
 document.addEventListener('visibilitychange',()=>torilSyncMusic(!document.hidden));
 document.addEventListener('click',()=>torilSyncMusic(true));
@@ -1026,7 +1032,7 @@ function torilArenaArt(g){return g&&Object.hasOwn(TORIL_ARENA_ART,g.arena)?TORIL
 function torilHasArenaPreview(g){return !!(g&&(torilArenaArt(g)||TORIL_ARENA_MUSIC[g.arena]))}
 function torilOpenArena(){if(game&&phase!=='anim'&&torilHasArenaPreview(game)){torilArenaPreviewGame=game;render()}}
 function torilCloseArena(){torilArenaPreviewGame=null;if(screen==='battle'&&game)render()}
-function torilArenaPreview(){const f=F[game.arena],art=torilArenaArt(game);return `<section class="arena-preview ${art?'':'arena-preview-fallback'}" style="--arena:${f.color}" aria-label="Présentation du champ de bataille">${art?`<img class="arena-preview-art" src="${art}" alt="${esc(TORIL_ARENA_ALT[game.arena]||f.arena||f.name)}" onerror="this.hidden=true;this.parentElement.classList.add('arena-preview-fallback')">`: ''}<div class="arena-preview-heading"><h1>${esc(f.arena||f.name)}</h1><p>${esc(f.name)}</p></div><div class="arena-preview-footer">${TORIL_ARENA_MUSIC[game.arena]?torilMusicSwitch(true):''}<button class="primary" onclick="torilCloseArena()">${game.round===0&&phase==='choose'?'Entrer sur le champ de bataille':'Retour au combat'}</button></div></section>`}
+function torilArenaPreview(){const f=F[game.arena],art=torilArenaArt(game);return `<section class="arena-preview ${art?'':'arena-preview-fallback'}" style="--arena:${f.color}" aria-label="Présentation du champ de bataille">${art?`<img class="arena-preview-art" src="${art}" alt="${esc(TORIL_ARENA_ALT[game.arena]||f.arena||f.name)}" onerror="this.hidden=true;this.parentElement.classList.add('arena-preview-fallback')">`: ''}<div class="arena-preview-heading"><h1>${esc(f.arena||f.name)}</h1><p>${esc(f.name)}</p></div><div class="arena-preview-footer">${torilMusicSwitch(true)}<button class="primary" onclick="torilCloseArena()">${game.round===0&&phase==='choose'?'Entrer sur le champ de bataille':'Retour au combat'}</button></div></section>`}
 function start(){if(state.needsFactionChoice||state.starterPacks){go("home");return}if(state.deck.length<10||!AI_LEVELS.some(x=>x[0]===mode))return;phase='choose';const fs=shuffle(DATA).slice(0,2),pool=CARDS.filter(c=>fs.some(f=>f.id===c.f));let enemy=shuffle(pool).slice(0,10);game=makeGame(state.deck.map(id=>BY[id]),enemy,Math.random,torilArenaChoice);game.level=mode;torilArenaPreviewGame=torilHasArenaPreview(game)?game:null;state.needsFactionChoice=false;save();aiPending=game.first===1?aiMove(game,mode):null;selected=null;bid=bidPick(game,0,1);torilFavor=false;torilEnergyTouched=false;last=null;screen='battle';render()}
 let phase='choose';
 let torilEnergyTouched=false,torilFavor=false;
@@ -1333,7 +1339,7 @@ const priorListArt=listPage;
 listPage=function(){
  if(screen==='encyclopedia')return '<h1>'+ico('encyclopedia')+' Encyclopédie</h1><p>'+CARDS.length+' personnages · '+DATA.length+' factions</p>'+(TORIL_ART?'<img class="card-back-preview" src="./ui-card-back.webp" alt="Dos des cartes TORIL">':'')+DATA.map(torilEncyclopediaFaction).join('')+'<details class="panel encyclopedia-faction"><summary>Personnages indépendants</summary><p>Sans faction · recrutement spécial</p><button class="primary toril-roster-open" onclick="torilFactionRoster(0)">Voir les '+INDEPENDENTS.length+' membres</button></details>';
  if(screen==='multiplayer')return '<h1>'+ico('multiplayer')+' Multijoueur</h1><div class="panel">Le mode local entre deux téléphones est prévu mais pas encore disponible.</div><button onclick="go(\'battle\')">Combat contre l’ordinateur</button>';
- if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div>'+torilMusicSettings()+torilNameSettings()+'<div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.10.24 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
+ if(screen==='settings')return '<h1>'+ico('settings')+' Paramètres</h1><div class="panel"><h2>Police Sherwood</h2><p>Police officielle de TORIL, chargée automatiquement par le jeu sur tous les appareils.</p><small>Une police de secours est utilisée si Sherwood est indisponible.</small></div><div class="panel"><h2>Vitesse des combats</h2><p>Règle le rythme des animations et le temps de lecture des effets.</p>'+torilChoiceButton('speed')+'</div>'+torilMusicSettings()+torilNameSettings()+'<div class="panel"><h2>Sauvegarde</h2><button onclick="exportSave()">Exporter</button> <button onclick="document.getElementById(\'import\').click()">Importer</button><input id="import" type="file" accept="application/json" hidden onchange="importSave(this)"></div><div class="panel"><h2>Recommencer une partie</h2><p>Efface la collection, les ressources et la progression. Les préférences sont conservées.</p>'+factionSelect('reset-faction')+'<button class="confirm-danger" onclick="resetProgress()">Recommencer une partie</button></div><small>TORIL v0.10.25 · '+(saveOK?'Sauvegarde locale':'Stockage indisponible')+'</small>';
  if(screen==='history')return torilHistoryPageHTML();if(screen==='deck'||screen==='collection')return torilDeckPage();if(screen==='shop')return malaaqShop();return priorListArt();
 };
 async function torilLoadArt(){try{const r=await fetch('./ui-ready.json',{cache:'no-cache'});if(!r.ok)return;const pack=await r.json();if(pack.version!=='0.6.0'||!Array.isArray(pack.assets)||pack.assets.length!==39)return;const checks=await Promise.all(pack.assets.map(path=>new Promise(resolve=>{if(!/^ui-[a-z-]+\.webp$/.test(path)){resolve(false);return}const img=new Image();img.onload=()=>resolve(true);img.onerror=()=>resolve(false);img.src='./'+path})));if(checks.some(x=>!x))return;TORIL_ART=true;document.documentElement.classList.add('toril-ui');if(!game)render()}catch(e){console.warn('Pack graphique TORIL non installé',e)}}
