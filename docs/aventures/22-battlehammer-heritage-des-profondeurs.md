@@ -47,7 +47,39 @@ Le Zhentarim avait su reconnaître cette faiblesse.
 
 Sous couvert d'accords commerciaux, ses agents avaient tissé un réseau d'informateurs parmi les marchands les plus ambitieux.
 
-Dans une auberge fréquentée par les caravaniers, les compagnons retrouvèrent la piste du fugitif. Il avait été payé pour dérober les tablettes et devait rejoindre un entrepôt isolé, à proximité des quais du Mirar.
+Le jour déclinait lorsque les compagnons franchirent les lourdes portes de cuivre de l'auberge du Marteau de forge, non loin de la porte du Fleuve.
+
+Une chaleur réconfortante les enveloppa aussitôt. L'odeur du sanglier rôti, des épices et du bois brûlé leur fit presque oublier le froid mordant des routes du Nord.
+
+Dans la pénombre de la salle commune, des caravaniers partageaient leur repas, des mineurs se réchauffaient les mains autour de chopes fumantes et quelques marchands réglaient à voix basse les affaires de la journée.
+
+Mais les compagnons n'étaient pas venus chercher le repos.
+
+Avant de quitter Castelmithral, ils avaient recueilli auprès des gardes une description du marchand disparu. Un homme d'une quarantaine d'années, au visage maigre, dont la main gauche portait les anciennes traces d'une brûlure.
+
+Ils interrogèrent discrètement les voyageurs, passant de table en table. La plupart ne purent leur apporter aucune information. D'autres semblèrent soudain beaucoup plus intéressés par le contenu de leur assiette.
+
+Ce fut finalement un vieux caravanier qui reconnut leur description.
+
+L'homme avait voyagé avec le marchand durant les derniers jours de leur route vers Mirabar. Il se souvenait de lui parce qu'il refusait obstinément de confier ses bagages aux muletiers, quitte à les porter lui-même jusque dans sa chambre.
+
+Le caravanier hésita avant de poursuivre. Il jeta un regard vers les autres tables, puis se pencha vers les compagnons.
+
+La veille au soir, le marchand avait reçu la visite d'un homme. Leur conversation, d'abord courtoise, avait rapidement tourné à la dispute.
+
+Il était question d'une somme d'argent qui lui avait été promise, et d'une livraison qui devait impérativement avoir lieu avant le départ d'un convoi.
+
+Le caravanier n'avait pu entendre le reste. Mais en quittant l'auberge, les deux hommes avaient évoqué un ancien entrepôt de pierre, reconnaissable à son grand treuil de bois, près des quais du Mirar.
+
+Soudain, le vieil homme se tut.
+
+À l'autre extrémité de la salle, un voyageur venait de déposer quelques pièces sur sa table. Il se leva, enfila son manteau et disparut dans le passage menant à la sortie.
+
+Le caravanier pâlit.
+
+Il murmura aux compagnons qu'ils feraient bien de se hâter. L'homme qui venait de partir était celui-là même qui avait rendu visite au marchand.
+
+Le temps des questions était révolu.
 
 Lorsqu'ils atteignirent le bâtiment, les hommes du Réseau Noir s'apprêtaient à faire disparaître les dernières preuves de leur transaction.
 
