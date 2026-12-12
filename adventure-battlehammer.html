@@ -24,7 +24,7 @@ let scene=0,token=0,timer=0,watch=0,mode='idle',paused=false,finished=false,inMa
 $('art').src=IMAGES[0];
 function clearTimers(){clearTimeout(timer);clearTimeout(watch)}
 function cancel(){token++;clearTimers();cancelAnimationFrame(travelFrame);travelFrame=0;if(audio){audio.onended=audio.onerror=audio.onplaying=null;audio.pause();audio=null}if(synth)try{synth.cancel();synth.resume()}catch{}utterance=null;mode='idle'}
-function controls(on){$('controls').hidden=!on;$('close').hidden=!(on||inMap||!started);$('previous').hidden=inMap||scene===0;$('next').hidden=inMap;$('next').setAttribute('aria-label',scene===3?'Entamer le voyage':'Tableau suivant');$('repeat').setAttribute('aria-label',inMap?'Rejouer le trajet':'Rejouer')}
+function controls(on){$('controls').hidden=!on;$('close').hidden=!(on||inMap||!started);$('previous').hidden=inMap||scene===0;$('next').hidden=inMap&&(!arrived||!new URLSearchParams(location.search).has('campaign'));$('next').setAttribute('aria-label',inMap?'Tester le combat de Mirabar':scene===3?'Entamer le voyage':'Tableau suivant');$('repeat').setAttribute('aria-label',inMap?'Rejouer le trajet':'Rejouer')}
 async function immerse(){try{if(!document.fullscreenElement&&$('stage').requestFullscreen)await $('stage').requestFullscreen()}catch{}try{await screen.orientation?.lock?.('landscape')}catch{}}
 function voice(){const voices=synth?.getVoices?.()||[],fr=voices.filter(v=>/^fr[-_]/i.test(v.lang)||v.lang==='fr');return fr.find(v=>/Thomas|Henri|Paul|Guillaume|Français.*homme|male/i.test(v.name))||fr.find(v=>v.localService)||fr[0]||null}
 function fail(t){if(t!==token)return;cancel();paused=false;finished=false;controls(false);$('art').hidden=true;$('audio-error').hidden=false;$('close').hidden=false}
@@ -75,7 +75,7 @@ $('map').srcdoc=MAP;
 $('travel-touch').onclick=toggleTravel;
 $('begin').onclick=()=>{if(started)return;started=true;$('welcome').hidden=true;immerse();show(0)};
 $('art').onclick=toggle;$('art').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();toggle()}};
-$('previous').onclick=()=>{if(finished&&!inMap)show(scene-1)};$('next').onclick=()=>{if(!finished||inMap)return;if(scene===3)travel();else show(scene+1)};
+$('previous').onclick=()=>{if(finished&&!inMap)show(scene-1)};$('next').onclick=()=>{if(inMap){if(arrived&&new URLSearchParams(location.search).has('campaign')){cancel();try{screen.orientation?.unlock?.()}catch{}location.href='./adventure-mirabar-combat.html?v=01038'}return}if(!finished)return;if(scene===3)travel();else show(scene+1)};
 $('repeat').onclick=()=>{if(inMap){if(arrived)startTravel()}else if(finished)startPlayback()};
 $('retry').onclick=()=>{if(inMap){if(!ready)$('map').srcdoc=MAP;startTravel()}else startPlayback()};
 function close(){cancel();try{screen.orientation?.unlock?.()}catch{}if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});if(inMap&&ready)$('map').contentWindow.postMessage('toril-travel-stop','*');location.replace('./index.html')}
