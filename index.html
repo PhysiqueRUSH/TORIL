@@ -1908,7 +1908,7 @@ async function launch(preview,combatTest=false){
  try{
  const response=await fetch(combatTest?'./adventure-mirabar-combat.html':'./adventure-battlehammer.html',{method:'HEAD',cache:'no-store'});if(!response.ok)throw Error('Fichier indisponible');
  if(!preview){sessionStorage.setItem('toril-adventure-preview-v1',JSON.stringify({faction:22,difficulty,party:[...picked].map(id=>({id,name:BY[id].name}))}));sessionStorage.removeItem('toril-adventure-mirabar-test-v1');}
- location.href=combatTest?'./adventure-mirabar-combat.html?v=01039':'./adventure-battlehammer.html?v=01039&'+(preview?'preview=1':'campaign=22');
+ location.href=combatTest?'./adventure-mirabar-combat.html?v=01040':'./adventure-battlehammer.html?v=01039&'+(preview?'preview=1':'campaign=22');
  }catch(e){error.textContent='Cinématique indisponible. Recharge le jeu.';opening=false}
 }
 function display(){

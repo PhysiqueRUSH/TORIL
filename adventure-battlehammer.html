@@ -64,7 +64,7 @@ function playActPart(t){if(t!==token||!audio)return;const track=audio,x=ACT_ONE[
  track.onplaying=()=>{if(t===token){clearTimeout(watch);cancelAnimationFrame(actFrame);trackAct(t)}};track.onerror=()=>actError(t);track.ontimeupdate=()=>actCut(t);track.onwaiting=()=>{if(t===token&&!paused)armWatch(t,30000)};track.onstalled=()=>{if(t===token&&!paused&&track.readyState<3)armWatch(t,30000)};
  armWatch(t,20000);track.play().catch(()=>actError(t))}
 function startActPlayback(){cancel();paused=false;finished=false;part=0;cutShown=false;$('audio-error').hidden=true;$('art').hidden=false;setActArt(ACT_ONE[actIndex].art);controls(false);audio=new Audio();playActPart(token)}
-function enterBattle(){cancel();try{screen.orientation?.unlock?.()}catch{}if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});location.href='./adventure-mirabar-combat.html?v=01039'}
+function enterBattle(){cancel();try{screen.orientation?.unlock?.()}catch{}if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});location.href='./adventure-mirabar-combat.html?v=01040'}
 function toggle(){if(!started||inMap||finished||!$('audio-error').hidden)return;
  if(mode==='mp3'&&audio){if(paused){paused=false;const t=token;armWatch(t,15000);audio.play().catch(()=>fail(t));if(actOne){cancelAnimationFrame(actFrame);trackAct(t)}}else{paused=true;clearTimers();cancelAnimationFrame(actFrame);actFrame=0;audio.pause()}return}
  if(mode!=='speech')return;
