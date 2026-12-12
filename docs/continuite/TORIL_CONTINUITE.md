@@ -533,3 +533,5 @@ Décision utilisateur : six caractéristiques visibles pour chaque personnage s�
 
 ## V0.10.46 — Sélecteurs de difficulté Aventure et test
 Demande utilisateur : difficulté indépendante du combat de test et présentation identique au combat classique. Réutilisation du composant torilChoiceButton/torilOpenChoice, des dix icônes existantes, libellés, classes CSS et navigation clavier du mode classique, avec configuration indépendante campagne/test (Troll initial pour chacun). Ouverture du menu puis restauration de la sélection de quatre personnages et position de défilement, sans modifier la difficulté classique. Lancement de test enregistre testDifficulty, campagne enregistre difficulty ; transition automatique de 5 s inchangée. Aucun asset ni règle de combat modifié. Vérification syntaxique de 6 scripts index, moteur et SW. Rendu Android à confirmer. Cache V0.10.46.
+
+Tests complémentaires : 9 assertions en DOM simulé, dont icônes initiales, dix options, choix distincts, restauration équipe et scroll, annulation, transmission des niveaux au lancement et sélecteur classique inchangé. Alignement du libellé identique au classique.
