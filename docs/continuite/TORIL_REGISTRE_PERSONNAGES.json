@@ -28525,5 +28525,357 @@
       "reducteurLANMirage": "test réussi, confidentialité de la mise",
       "surTelephone": "à vérifier"
     }
+  },
+  "aventure_v01047": {
+    "version": "0.10.47",
+    "source": "adventure-profiles.js",
+    "rules": "adventure-combat-engine.js",
+    "date": "2026-12-13",
+    "note": "Profils combat aventure uniquement, caractéristiques inchangées ; aucune modification du catalogue classique. Classes de rôle ou attestées selon classReview.",
+    "profiles": [
+      {
+        "id": "06-01",
+        "nom": "Fzoul Chembryl",
+        "classes": [
+          "Clerc"
+        ],
+        "stats": [
+          14,
+          16,
+          16,
+          14,
+          21,
+          24
+        ],
+        "energie": 24,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "06-02",
+        "nom": "Manshoon",
+        "classes": [
+          "Magicien"
+        ],
+        "stats": [
+          10,
+          16,
+          18,
+          23,
+          16,
+          19
+        ],
+        "energie": 19,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "06-03",
+        "nom": "Sememmon",
+        "classes": [
+          "Magicien"
+        ],
+        "stats": [
+          9,
+          15,
+          10,
+          20,
+          18,
+          18
+        ],
+        "energie": 18,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "06-04",
+        "nom": "Ashemmi",
+        "classes": [
+          "Magicien"
+        ],
+        "stats": [
+          10,
+          17,
+          12,
+          17,
+          12,
+          15
+        ],
+        "energie": 15,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "06-05",
+        "nom": "Scyllua Darkhope",
+        "classes": [
+          "Rôdeur",
+          "Chevalier noir"
+        ],
+        "stats": [
+          17,
+          14,
+          16,
+          12,
+          14,
+          15
+        ],
+        "energie": 15,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "06-06",
+        "nom": "Teldorn Darkhope",
+        "classes": [
+          "Clerc"
+        ],
+        "stats": [
+          12,
+          11,
+          13,
+          12,
+          16,
+          14
+        ],
+        "energie": 14,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "06-07",
+        "nom": "Xulla",
+        "classes": [
+          "Créature monstrueuse"
+        ],
+        "stats": [
+          8,
+          12,
+          16,
+          16,
+          13,
+          15
+        ],
+        "energie": 15,
+        "classReview": "Créature monstrueuse, pas de classe de lanceur de sorts inventée."
+      },
+      {
+        "id": "06-08",
+        "nom": "Jamna Gleamsilver",
+        "classes": [
+          "Roublard",
+          "Magicien"
+        ],
+        "stats": [
+          8,
+          15,
+          10,
+          12,
+          9,
+          10
+        ],
+        "energie": 10,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "06-09",
+        "nom": "Ziraj",
+        "classes": [
+          "Rôdeur",
+          "Roublard"
+        ],
+        "stats": [
+          17,
+          14,
+          14,
+          9,
+          12,
+          9
+        ],
+        "energie": 9,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "06-10",
+        "nom": "Skath",
+        "classes": [
+          "Guerrier"
+        ],
+        "stats": [
+          12,
+          12,
+          11,
+          10,
+          9,
+          9
+        ],
+        "energie": 9,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "22-01",
+        "nom": "Bruenor Battlehammer",
+        "classes": [
+          "Guerrier"
+        ],
+        "stats": [
+          18,
+          10,
+          22,
+          15,
+          13,
+          13
+        ],
+        "energie": 13,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "22-02",
+        "nom": "Dagnabbit",
+        "classes": [
+          "Guerrier"
+        ],
+        "stats": [
+          15,
+          12,
+          15,
+          10,
+          11,
+          11
+        ],
+        "energie": 11,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "22-03",
+        "nom": "Banak Brawnanvil",
+        "classes": [
+          "Guerrier"
+        ],
+        "stats": [
+          17,
+          13,
+          18,
+          12,
+          15,
+          14
+        ],
+        "energie": 14,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "22-04",
+        "nom": "Thibbledorf Pwent",
+        "classes": [
+          "Barbare"
+        ],
+        "stats": [
+          18,
+          12,
+          19,
+          8,
+          10,
+          10
+        ],
+        "energie": 10,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "22-05",
+        "nom": "Catti-brie",
+        "classes": [
+          "Guerrier"
+        ],
+        "stats": [
+          14,
+          18,
+          15,
+          13,
+          15,
+          15
+        ],
+        "energie": 15,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "22-06",
+        "nom": "Wulfgar",
+        "classes": [
+          "Barbare"
+        ],
+        "stats": [
+          19,
+          15,
+          17,
+          13,
+          12,
+          13
+        ],
+        "energie": 13,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "22-07",
+        "nom": "Régis",
+        "classes": [
+          "Roublard"
+        ],
+        "stats": [
+          8,
+          16,
+          12,
+          12,
+          12,
+          16
+        ],
+        "energie": 16,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      },
+      {
+        "id": "22-08",
+        "nom": "Dagna",
+        "classes": [
+          "Guerrier"
+        ],
+        "stats": [
+          14,
+          11,
+          15,
+          11,
+          13,
+          11
+        ],
+        "energie": 11,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "22-09",
+        "nom": "Gandalug Battlehammer",
+        "classes": [
+          "Guerrier"
+        ],
+        "stats": [
+          17,
+          12,
+          19,
+          14,
+          16,
+          16
+        ],
+        "energie": 16,
+        "classReview": "Adaptation de rôle TORIL, pas de bloc 3.5 certifié."
+      },
+      {
+        "id": "22-10",
+        "nom": "Stumpet Rakingclaw",
+        "classes": [
+          "Clerc"
+        ],
+        "stats": [
+          9,
+          10,
+          15,
+          12,
+          16,
+          11
+        ],
+        "energie": 11,
+        "classReview": "Classe principale documentée, niveaux et classes de prestige non reproduits."
+      }
+    ]
   }
 }

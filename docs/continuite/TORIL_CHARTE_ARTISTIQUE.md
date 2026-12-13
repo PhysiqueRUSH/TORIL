@@ -86,3 +86,7 @@ Interface de combat aérienne V0.10.9 validée par le joueur sur Android : déco
 
 ## V0.10.35 — Rétablissement de la croix validée
 À la demande explicite du joueur, restauration de la croix graphique d’origine `ui-action-close.webp` (repli `ui-action-close.svg`) et de son cadre `ui-button-square.webp`, sans régénération ni modification des assets. Le cadre est carré, non étiré, non compressible et l’icône centrée avec ratio conservé ; règles prioritaires ciblées sur les boutons de fermeture (y compris Aventure), pas les autres boutons. Cache PWA `toril-pwa-v01035-croix-originale`, assets de fermeture précachés. La nouvelle logique de sélection, de narration et de carte V0.10.34 reste intacte. Syntaxe JS vérifiée et comparaison des scripts Aventure inchangés ; rendu Android à confirmer.
+
+
+## V0.10.47 — Interface Aventure V7
+Classes sous les cartes et dans la sélection, quatre actions universelles, capacités regroupées dans un menu dédié, effets persistants en petites icônes avec explications, défense groupée et feinte verrouillée. Réemploi des assets et palette validés ; aucun portrait régénéré. Schéma fonctionnel contrôlé en DOM simulé, rendu réel Android à valider.
