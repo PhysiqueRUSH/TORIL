@@ -1,0 +1,15 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const source = fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
+const start = source.indexOf('function migrateEconomy(');
+const end = source.indexOf('function blockProfileLoad()',start);
+assert.ok(start>=0 && end>start);
+const CARDS=[{id:'16-01',f:16},{id:'16-02',f:16,leader:true}];
+const api=new Function('CARDS','BY','LEGACY_ITEM_PRICES','rarity','price',source.slice(start,end)+';return {prepareSavedProfile}')(CARDS,Object.fromEntries(CARDS.map(c=>[c.id,c])),{},()=> 'Commun',()=>250);
+const p={version:2,economyVersion:7,owned:['16-09','16-09','17-10'],deck:['16-09'],gold:100,sapphire:0,wins:0,losses:0,draws:0,played:0};
+const a=api.prepareSavedProfile(p);
+assert.equal(a.gold,350);
+assert.deepEqual(a.owned,['16-01']);
+assert.deepEqual(a.deck,['16-01']);
+assert.deepEqual(api.prepareSavedProfile(JSON.parse(JSON.stringify(a))),a);
+console.log('Retired card regression passed');
