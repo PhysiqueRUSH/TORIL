@@ -13,9 +13,18 @@ function mookAwaiting(){return false}function torilPlayLive(){return Promise.res
 \n`+get('function fight(){','async function abandon()')+get('function torilFinishDuel(){','function torilInspect(');
 vm.runInContext(harness+'\n'+scripts.at(-1),context);
 const policies=['minimum','balanced','maximum'];
+const levels=vm.runInContext('AI_LEVELS.map(x=>x[0])',context);
+const level=process.env.TORIL_LEVEL||'novice';
+assert.ok(levels.includes(level),'Unknown difficulty');
+const seed=Number(process.env.TORIL_SEED||'20261222');
+assert.ok(Number.isInteger(seed)&&seed>=0&&seed<=0xffffffff,'Invalid seed');
+const offset=Number(process.env.TORIL_PARTY_OFFSET||0);
+assert.ok(Number.isInteger(offset)&&offset>=0,'Invalid party offset');
 for(const policy of policies){
+ storage.clear();
+ vm.runInContext(`{let rng=${seed}>>>0;Math.random=()=>{rng=(Math.imul(1664525,rng)+1013904223)>>>0;return rng/4294967296}}`,context);
 const result=vm.runInContext(`(()=>{
-const sel={faction:22,difficulty:'novice',test:true,party:state.owned.slice(0,4).map(id=>({id}))};sessionStorage.setItem(TORIL_ADVENTURE_SELECTION,JSON.stringify(sel));torilStartAdventure(false);
+const sel={faction:22,difficulty:${JSON.stringify(level)},test:true,party:Array.from({length:4},(_,i)=>({id:state.owned[(${offset}+i)%state.owned.length]}))};sessionStorage.setItem(TORIL_ADVENTURE_SELECTION,JSON.stringify(sel));torilStartAdventure(false);
 let errors=[];const check=(x,s)=>{if(!x)errors.push(s)};
 check(screen==='battle'&&phase==='choose'&&game.s[0].hp===30,'start');
 const profileBefore=JSON.stringify(state);
@@ -28,6 +37,6 @@ for(let n=0;n<40&&!game.ended;n++){
  else torilFinishDuel();
  if(n===3&&!game.ended){const before=JSON.stringify(game.s.map(s=>[s.hp,s.en]));game=null;torilStartAdventure(true);check(phase==='result'&&game.round===0&&JSON.stringify(game.s.map(s=>[s.hp,s.en]))===before,'resume after fourth duel');}
 }
-check(game.ended,'fight reaches KO');check(JSON.stringify(state)===profileBefore,'classic profile unchanged');const duels=game.log.length;torilEndAdventure();check(screen==='home'&&!game&&torilAdventureCanResume(),'exit and retain result');return {duels,errors}})()`,context,{timeout:120000});
-assert.deepEqual(Array.from(result.errors),[]);console.log(JSON.stringify({policy,...result}));
+check(game.ended,'fight reaches KO');check(JSON.stringify(state)===profileBefore,'classic profile unchanged');const duels=game.log.length;const hp=game.s.map(s=>s.hp);const party=sel.party.map(c=>c.id);torilEndAdventure();check(screen==='home'&&!game&&torilAdventureCanResume(),'exit and retain result');return {duels,hp,party,errors}})()`,context,{timeout:120000});
+assert.deepEqual(Array.from(result.errors),[]);console.log(JSON.stringify({level,seed,offset,policy,...result}));
 }
