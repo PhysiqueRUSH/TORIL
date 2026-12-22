@@ -20,3 +20,23 @@ jobs:
       - name: Energy strategies
         if: ${{ !cancelled() }}
         run: node tests/adventure-strategies.cjs
+  statistics-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Statistical smoke test (30 combats)
+        env:
+          TORIL_RUNS: '1'
+          TORIL_REPORT: adventure-statistics.json
+        run: node tests/adventure-statistics.cjs
+      - name: Preserve statistical report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: adventure-statistics-smoke
+          path: adventure-statistics.json
+          if-no-files-found: warn
