@@ -28,15 +28,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Statistical smoke test (30 combats)
+      - name: Statistical pilot (300 combats)
         env:
-          TORIL_RUNS: '1'
+          TORIL_RUNS: '10'
           TORIL_REPORT: adventure-statistics.json
         run: node tests/adventure-statistics.cjs
       - name: Preserve statistical report
         if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with:
-          name: adventure-statistics-smoke
+          name: adventure-statistics-pilot-300
           path: adventure-statistics.json
-          if-no-files-found: warn
+          if-no-files-found: error
