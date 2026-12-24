@@ -12,7 +12,7 @@ function render(){} function go(s){screen=s} function torilNotice(a,b){throw Err
 function mookAwaiting(){return false}function torilPlayLive(){return Promise.resolve()}
 \n`+get('function fight(){','async function abandon()')+get('function torilFinishDuel(){','function torilInspect(');
 vm.runInContext(harness+'\n'+scripts.at(-1),context);
-const policies=['minimum','balanced','maximum'];
+const policies=process.env.TORIL_TACTICAL==='1'?['tactical']:['minimum','balanced','maximum'];
 const levels=vm.runInContext('AI_LEVELS.map(x=>x[0])',context);
 const level=process.env.TORIL_LEVEL||'novice';
 assert.ok(levels.includes(level),'Unknown difficulty');
@@ -30,7 +30,7 @@ check(screen==='battle'&&phase==='choose'&&game.s[0].hp===30,'start');
 const profileBefore=JSON.stringify(state);
 for(let n=0;n<40&&!game.ended;n++){
  if(phase==='result'){for(const i of [...(game.pendingBlockade||[])]){const opts=blockTargets(game,i);if(opts.length)resolveBlockade(game,i,opts[0].id)}autoExotic(game,0);phase='choose';aiPending=game.first===1?aiMove(game,mode):null}
- selected=playableCards(game,0)[0].id;const bids=legalBids(game,0);bid=${JSON.stringify(policy)}==='minimum'?bids[0]:${JSON.stringify(policy)}==='maximum'?bids.at(-1):nearestBid(bids,Math.floor(game.s[0].en/Math.max(1,4-game.round)));torilFavor=false;fight();
+ selected=playableCards(game,0)[0].id;const bids=legalBids(game,0);bid=${JSON.stringify(policy)}==='minimum'?bids[0]:${JSON.stringify(policy)}==='maximum'?bids.at(-1):nearestBid(bids,Math.floor(game.s[0].en/Math.max(1,4-game.round)));torilFavor=false;if(${JSON.stringify(policy)}==='tactical'){const before=JSON.stringify(game);const move=aiChoose(game,0,AI_LEVELS[6][0],()=>.5,game.first===1?aiPending?.c:null);check(JSON.stringify(game)===before,'tactical preview does not mutate game');check(playableCards(game,0).some(c=>c.id===move.c.id)&&legalBids(game,0,!!move.favor).includes(move.m),'tactical move legal');selected=move.c.id;bid=move.m;torilFavor=!!move.favor;}fight();
  if(phase==='choose'&&game.mirage)fight();
  check(phase==='anim','fight calls original duel');
  if(n===0){const before=game.log.length;game=null;torilStartAdventure(true);check(phase==='result'&&game.log.length===before,'resume mid animation');}
