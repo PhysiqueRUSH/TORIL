@@ -40,3 +40,26 @@ jobs:
           name: adventure-statistics-pilot-300
           path: adventure-statistics.json
           if-no-files-found: error
+  tactical-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tactical pilot (10 difficulties)
+        env:
+          TORIL_TACTICAL: '1'
+        run: |
+          set -euo pipefail
+          for level in easy novice scout normal veteran champion expert paragon archmage demigod; do
+            TORIL_LEVEL="$level" node tests/adventure-strategies.cjs | tee -a tactical-pilot.jsonl
+          done
+      - name: Preserve tactical report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: adventure-tactical-pilot-10
+          path: tactical-pilot.jsonl
+          if-no-files-found: error
