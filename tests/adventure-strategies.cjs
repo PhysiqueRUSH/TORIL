@@ -2,7 +2,17 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const h=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8'),scripts=Array.from(h.matchAll(/<script>([\s\S]*?)<\/script>/g),m=>m[1]);
 const storage=new Map(),sessionStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,String(v)),removeItem:k=>storage.delete(k)};
 const context=vm.createContext({console,sessionStorage,URLSearchParams,location:{search:''},history:{replaceState(){}},window:{torilAdventureOpen(){}},document:{querySelectorAll:()=>[]}});
-vm.runInContext(scripts[0]+'\n'+scripts[1],context);
+// Opt-in calibration experiment; production HTML remains untouched.
+const variant=process.env.TORIL_CALIBRATION||'baseline';
+assert.ok(['baseline','troll-v1','illithid-v1'].includes(variant),'Unknown calibration variant');
+let engine=scripts[0]+'\n'+scripts[1];
+function replaceOnce(from,to){
+ assert.equal(engine.split(from).length,2,'Calibration anchor changed');
+ engine=engine.replace(from,to);
+}
+if(variant==='troll-v1')replaceOnce('rank===3?[min,avg,max]','rank===3?[min,avg,avg+2,max]');
+if(variant==='illithid-v1')replaceOnce('rank===9?1/(1+Math.abs(e.m-g.s[1-i].en/left)*.22):1','rank===4?1/(1+Math.abs(e.m-g.s[1-i].en/left)*.5):rank===9?1/(1+Math.abs(e.m-g.s[1-i].en/left)*.22):1');
+vm.runInContext(engine,context);
 let ui=scripts[2];const get=(start,end)=>ui.slice(ui.indexOf(start),ui.indexOf(end,ui.indexOf(start)));
 const harness=`
 const CARDS=DATA.flatMap(f=>f.cards.map(c=>({...c,f:f.id}))),BY=Object.fromEntries(CARDS.map(c=>[c.id,c]));
@@ -38,5 +48,5 @@ for(let n=0;n<40&&!game.ended;n++){
  if(n===3&&!game.ended){const before=JSON.stringify(game.s.map(s=>[s.hp,s.en]));game=null;torilStartAdventure(true);check(phase==='result'&&game.round===0&&JSON.stringify(game.s.map(s=>[s.hp,s.en]))===before,'resume after fourth duel');}
 }
 check(game.ended,'fight reaches KO');check(JSON.stringify(state)===profileBefore,'classic profile unchanged');const duels=game.log.length;const hp=game.s.map(s=>s.hp);const party=sel.party.map(c=>c.id);torilEndAdventure();check(screen==='home'&&!game&&torilAdventureCanResume(),'exit and retain result');return {duels,hp,party,errors}})()`,context,{timeout:120000});
-assert.deepEqual(Array.from(result.errors),[]);console.log(JSON.stringify({level,seed,offset,policy,...result}));
+assert.deepEqual(Array.from(result.errors),[]);console.log(JSON.stringify({level,seed,offset,policy,variant,...result}));
 }
