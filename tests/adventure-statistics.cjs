@@ -5,9 +5,11 @@ const levels=['easy','novice','scout','normal','veteran','champion','expert','pa
 const policies=['minimum','balanced','maximum','tactical'];
 const count=Number(process.env.TORIL_RUNS||10);
 if(!Number.isInteger(count)||count<1||count>1000)throw Error('TORIL_RUNS must be 1..1000');
+const shard=Number(process.env.TORIL_SEED_OFFSET||0);
+if(!Number.isInteger(shard)||shard<0||shard>10000)throw Error('Invalid seed shard');
 const rows=[], failures=[];
 for(const level of levels)for(let i=0;i<count;i++){
- const seed=(20261222+i)>>>0,offset=i%10;
+ const seed=(20261222+shard*count+i)>>>0,offset=i%10;
  for(const tactical of [false,true]){
  const expectedPolicies=tactical?['tactical']:policies.slice(0,3);
  const r=spawnSync(process.execPath,[path.join(__dirname,'adventure-strategies.cjs')],{encoding:'utf8',timeout:420000,env:{...process.env,TORIL_TACTICAL:tactical?'1':'0',TORIL_LEVEL:level,TORIL_SEED:String(seed),TORIL_PARTY_OFFSET:String(offset)}});
@@ -24,6 +26,6 @@ const summary=levels.flatMap(level=>policies.map(policy=>{
  const wins=a.filter(x=>x.hp[0]>0&&x.hp[1]<=0).length,losses=a.filter(x=>x.hp[0]<=0&&x.hp[1]>0).length;
  return {level,policy,n,wins,losses,other:n-wins-losses,winRate:n?wins/n:null,meanDuels:n?a.reduce((s,x)=>s+x.duels,0)/n:null};
 }));
-const report={version:2,expected:levels.length*count*policies.length,completed:rows.length,summary,failures,rows};
+const report={version:3,shard,expected:levels.length*count*policies.length,completed:rows.length,summary,failures,rows};
 fs.writeFileSync(process.env.TORIL_REPORT||'adventure-statistics.json',JSON.stringify(report,null,2));
 console.table(summary);if(failures.length||rows.length!==report.expected||summary.some(x=>x.other))process.exitCode=1;
