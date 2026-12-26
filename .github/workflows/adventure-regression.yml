@@ -87,3 +87,40 @@ jobs:
           name: adventure-expanded-${{ matrix.shard }}
           path: expanded.json
           if-no-files-found: error
+  calibration-paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - level: normal
+            variant: troll-v1
+          - level: veteran
+            variant: illithid-v1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Paired calibration (100 pairs)
+        env:
+          TORIL_TACTICAL: '1'
+          TORIL_LEVEL: ${{ matrix.level }}
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          set -euo pipefail
+          for i in $(seq 0 99); do
+            for variant in baseline "$VARIANT"; do
+              TORIL_CALIBRATION="$variant" TORIL_SEED="$((20261222+i))" TORIL_PARTY_OFFSET="$((i%10))" node tests/adventure-strategies.cjs >> calibration.jsonl
+            done
+          done
+          node -e 'const a=require("fs").readFileSync("calibration.jsonl","utf8").trim().split(/\r?\n/).map(JSON.parse);const assert=require("node:assert/strict");assert.equal(a.length,200);let base=0,trial=0,gained=0,lost=0;const win=x=>Number(x.hp[0]>0&&x.hp[1]<=0);for(let i=0;i<200;i+=2){const [b,t]=a.slice(i,i+2);assert.equal(b.variant,"baseline");assert.equal(t.variant,process.env.VARIANT);assert.equal(b.seed,20261222+i/2);assert.equal(b.seed,t.seed);assert.equal(b.offset,t.offset);assert.deepEqual(b.party,t.party);for(const x of [b,t]){assert.equal(x.level,process.env.TORIL_LEVEL);assert.equal(x.policy,"tactical");assert.equal(x.errors.length,0);assert.ok(x.hp[0]>0&&x.hp[1]<=0||x.hp[1]>0&&x.hp[0]<=0)}base+=win(b);trial+=win(t);gained+=Number(!win(b)&&win(t));lost+=Number(win(b)&&!win(t))}const summary={pairs:100,base,trial,gained,lost,deltaPoints:trial-base};require("fs").writeFileSync("calibration-summary.json",JSON.stringify(summary,null,2));console.log(summary)'
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: calibration-${{ matrix.variant }}
+          path: |
+            calibration.jsonl
+            calibration-summary.json
+          if-no-files-found: error
